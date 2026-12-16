@@ -1,0 +1,2953 @@
+skid,celltype,lineage,hemisphere,known_sign,p_excitatory,p_inhibitory,p_modulatory,predicted_sign
+29,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+8419602,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+9469519,MBON,BLVa34,right,inhibitory,0.0303,0.9694,0.0003,inhibitory
+15458316,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+4393049,PN,BAmv3,right,,0.9995,0.0004,0.0,excitatory
+4679139,PN,BAmv3,right,,0.9902,0.0097,1e-04,excitatory
+15592696,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+17327188,unlabeled,BAlc post,right,,0.9802,0.0197,1e-04,excitatory
+15653288,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+10158972,DN-SEZ,BAmas12_ven,right,,0.4218,0.5777,0.0005,inhibitory
+12842593,PN,unk ventral  4,right,,0.999,0.0006,0.0004,excitatory
+3844799,PN,BAlp4,right,,0.9969,0.0029,1e-04,excitatory
+37365,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+2200028,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+8700125,LN,OLP,left,inhibitory,0.0081,0.9915,0.0004,inhibitory
+9927082,PN,BLAd-OL,left,,0.9996,0.0003,0.0,excitatory
+40045,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+8877971,LN,BAla12,left,inhibitory,0.0165,0.9832,0.0003,inhibitory
+5030808,LN,unk,left,inhibitory,0.0124,0.9873,0.0003,inhibitory
+7865652,PN,BAmv3,left,excitatory,0.9996,0.0004,0.0,excitatory
+7941652,LN,BAlc ant,left,inhibitory,0.0257,0.9723,0.002,inhibitory
+40152,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+1414206,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15997645,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15998100,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15997692,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+8980589,MBON,unk,right,excitatory,0.22,0.7793,0.0007,inhibitory
+8274902,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+15587166,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+10263287,DN-SEZ,BAmas12_ven,right,,0.2716,0.728,0.0004,inhibitory
+15567466,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+12335381,DN-SEZ,BAmas12_ven,right,,0.9617,0.0381,1e-04,excitatory
+12740290,PN,BAmas12_ven,left,,0.9955,0.004,0.0005,excitatory
+992646,DN-SEZ,BAmas12_ven,left,,0.9097,0.0901,0.0002,excitatory
+1419315,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15983156,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+1351125,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+3946166,DN-VNC,DPMl_ant_dor,left,,0.9673,0.0273,0.0054,excitatory
+16751955,MB-FFN,unk,right,,0.0784,0.921,0.0005,inhibitory
+7335439,DN-VNC,DPMpl12,left,,0.1428,0.8569,0.0003,inhibitory
+9842383,DN-SEZ,unk,left,,0.0352,0.9646,0.0002,inhibitory
+1347886,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+7160160,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+17698681,DN-SEZ,BAmas12_dor,right,,0.8931,0.1067,0.0002,excitatory
+17360254,PN-somato,DALv1,left,,0.0139,0.8503,0.1358,inhibitory
+17378483,pre-DN-VNC,unk,right,,0.0221,0.0086,0.9693,modulatory
+17732031,pre-DN-VNC,DPLal1-3,left,,0.0751,0.0268,0.8981,modulatory
+6604203,DN-SEZ,CM4-vm,left,,0.0158,0.984,0.0002,inhibitory
+17729088,LHN,BLVp1,left,,0.1747,0.178,0.6473,modulatory
+17360038,pre-DN-VNC,DPlal1-3_lat,left,,0.0697,0.0148,0.9155,modulatory
+17165429,unlabeled,BLAd,left,,0.0986,0.9012,0.0003,inhibitory
+5865628,unlabeled,DALv1,left,,0.5203,0.4794,0.0004,excitatory
+16490014,PN-somato,BLVa34,left,,0.1115,0.8882,0.0003,inhibitory
+5691934,PN-somato,CPf,left,,0.9982,0.0017,1e-04,excitatory
+10609443,DN-VNC,CM4-dm,left,,0.9987,0.0012,0.0,excitatory
+16541149,PN-somato,BLAv12_post,left,,0.0633,0.9364,0.0003,inhibitory
+1690576,ascending,unk,right,,0.0451,0.943,0.0119,inhibitory
+3093284,ascending,unk,right,,0.0129,0.9868,0.0003,inhibitory
+6723364,PN-somato,BLAd,left,,0.0361,0.9637,0.0002,inhibitory
+11263687,PN-somato,BLAv12_ant,left,,0.0287,0.9711,0.0002,inhibitory
+12325227,PN-somato,BLVa_t,left,,0.0562,0.9436,0.0002,inhibitory
+16594752,PN-somato,BLAv12_post,left,,0.2696,0.7299,0.0006,inhibitory
+7766016,ascending,unk,left,,0.083,0.6767,0.2403,inhibitory
+2772093,pre-DN-VNC,BLVa12,right,,0.9974,0.0025,1e-04,excitatory
+3009700,DN-VNC,DPMl_ant_dor,right,,0.9928,0.007,1e-04,excitatory
+9530532,PN-somato,BLAv12_post,right,,0.2514,0.7481,0.0004,inhibitory
+18639459,pre-DN-VNC,unk,right,,0.0037,0.0038,0.9925,modulatory
+11271082,pre-DN-VNC,BLAv12_lat,right,,0.9467,0.0529,0.0004,excitatory
+8979434,pre-DN-SEZ,unk,right,,0.1474,0.0536,0.799,modulatory
+14762026,PN-somato,DALl1,right,,0.6536,0.346,0.0004,excitatory
+11081239,pre-DN-VNC,unk,right,,0.0864,0.0149,0.8987,modulatory
+8697453,PN-somato,BLAvm ant,right,,0.5814,0.4178,0.0008,excitatory
+10982951,PN-somato,BLAvm ant,left,,0.1375,0.8609,0.0017,inhibitory
+1042538,ascending,unk,left,,0.0499,0.8918,0.0583,inhibitory
+8805777,PN-somato,BLDc,right,,0.2038,0.7958,0.0004,inhibitory
+7340629,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+19017854,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15995327,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+19470184,DN-SEZ,BAmas12_dor,left,,0.0561,0.9437,0.0002,inhibitory
+1924051,DN-SEZ,BAmas12_dor,left,,0.5495,0.4502,0.0003,excitatory
+15983225,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+17951049,DN-SEZ,BAmas12_ven,left,,0.1107,0.889,0.0003,inhibitory
+2432564,PN,BAmas12_ven,right,,0.9989,0.0011,0.0,excitatory
+15543394,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+17951153,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+15564807,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15564782,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15546924,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+18231999,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+16405545,CN,DPMpm1,right,excitatory,0.0217,0.9781,0.0003,inhibitory
+9234420,DN-SEZ,BLAv12_post,right,,0.0539,0.9455,0.0006,inhibitory
+15599768,DN-SEZ,BAmas12_ven,right,,0.9968,0.0032,0.0,excitatory
+1415168,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15770945,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15995404,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+13833814,DN-SEZ,BAmas12_dor,left,,0.0103,0.9896,1e-04,inhibitory
+9589146,PN,BAmv3,left,,0.7472,0.2479,0.005,excitatory
+1375101,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+17176866,PN,BAmas12_dor,left,,0.5457,0.4513,0.003,excitatory
+3436420,DN-SEZ,unk,right,,0.0172,0.9793,0.0035,inhibitory
+1435466,sensory,unk,left,excitatory,0.9999,0.0,0.0,excitatory
+4523584,RGN,Dilp,left,,0.1616,0.8381,0.0003,inhibitory
+10202724,PN,BAmas12_ven,left,excitatory,0.9995,0.0005,0.0,excitatory
+16911458,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+4595609,ascending,unk,left,,0.0057,0.9942,0.0002,inhibitory
+19120772,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+7012280,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+7571966,DN-VNC,CPe,right,,0.999,0.001,0.0,excitatory
+5617164,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+3915835,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+7568455,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+8124177,PN,OLP,right,,0.9995,0.0004,0.0,excitatory
+7897051,LN,OLP,right,inhibitory,0.0215,0.9782,0.0003,inhibitory
+8480418,LN,OLP,right,,0.0068,0.9931,1e-04,inhibitory
+7874184,PN,BLAd-OL,right,,0.9994,0.0005,0.0,excitatory
+8717219,PN,BLAd-OL,right,excitatory,0.9998,0.0002,0.0,excitatory
+8247641,LN,OLP,right,excitatory,0.0206,0.979,0.0004,inhibitory
+8270683,PN,BLAd-OL,right,excitatory,0.9998,1e-04,0.0,excitatory
+2775707,PN,BLAd-OL,right,,0.9995,0.0004,0.0,excitatory
+7555968,PN,BLAd-OL,right,excitatory,0.9999,1e-04,0.0,excitatory
+2512602,PN,BLAd-OL,right,,0.9653,0.0346,1e-04,excitatory
+2775943,PN,BLAd-OL,right,,0.9996,0.0004,0.0,excitatory
+9539868,PN,BLAd-OL,right,excitatory,0.9999,1e-04,0.0,excitatory
+8271034,LN,BLAd-OL,right,,0.9575,0.0424,0.0002,excitatory
+7555204,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+8447845,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+2544902,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+2532841,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+7566199,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+900032,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+1856512,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+3865952,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+8199671,LN,BAla12,right,inhibitory,0.0272,0.9725,0.0003,inhibitory
+6557581,LN,BAlc ant,right,inhibitory,0.0162,0.9835,0.0003,inhibitory
+8245869,PN,BAmv3,right,excitatory,0.9998,0.0002,0.0,excitatory
+8198317,LN,BAlc ant,right,inhibitory,0.0156,0.9842,0.0002,inhibitory
+15997929,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+3736500,unlabeled,unk,left,,0.7413,0.258,0.0007,excitatory
+13380660,DN-SEZ,BAmas12_ven,left,,0.0437,0.956,0.0003,inhibitory
+15681740,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+10990803,PN,unk,right,,0.1839,0.0142,0.802,modulatory
+12225666,PN,BAlc post,left,,0.9873,0.0122,0.0005,excitatory
+5261424,PN,BAmv3,left,,0.9846,0.0152,1e-04,excitatory
+15688358,sensory,unk,left,,0.9997,0.0002,0.0,excitatory
+8012953,PN,BAmv3,left,,0.9993,0.0007,0.0,excitatory
+11656349,PN,BAmas12_ven,left,,0.9988,0.001,0.0002,excitatory
+15677323,sensory,unk,left,,0.9997,0.0002,0.0,excitatory
+11067379,PN,BAmv3,left,,0.9989,0.001,0.0,excitatory
+3650006,PN,BAla34,left,,0.9991,0.0008,0.0,excitatory
+11105182,DN-SEZ,BAmv12_ven,left,,0.0085,0.9913,0.0002,inhibitory
+9119558,PN,unk,left,modulatory,0.9984,0.0016,0.0,excitatory
+17814107,DN-SEZ,BAla34,left,,0.0323,0.9675,0.0002,inhibitory
+18934019,sensory,unk,left,,0.9997,0.0002,0.0,excitatory
+946481,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+16014701,PN-somato,BLP12,left,,0.9197,0.0801,0.0002,excitatory
+19919566,PN-somato,BLP12,left,,0.9887,0.0112,1e-04,excitatory
+8257672,ascending,unk,right,,0.2541,0.7455,0.0004,inhibitory
+1395971,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+4400767,RGN,Dilp,left,,0.1768,0.8229,0.0004,inhibitory
+11146422,PN,BAmv3,left,,0.9987,0.0012,1e-04,excitatory
+15996160,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+17423125,DN-SEZ,BAmas12_ven,left,,0.9524,0.0475,1e-04,excitatory
+3234817,LN,BLVa34,right,inhibitory,0.0088,0.9907,0.0005,inhibitory
+677717,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+8559607,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+9809626,KC,MBNB C,right,excitatory,1.0,0.0,0.0,excitatory
+9707941,KC,MBNB C,right,excitatory,0.9999,1e-04,0.0,excitatory
+4230061,KC,MBNB A,right,excitatory,0.9999,0.0,0.0,excitatory
+9889095,KC,MBNB C,right,excitatory,0.9999,1e-04,0.0,excitatory
+8140109,PN,BAmv3,right,excitatory,0.9997,0.0002,0.0,excitatory
+8427677,KC,MBNB A,right,excitatory,1.0,0.0,0.0,excitatory
+16625432,KC,MBNB B,right,excitatory,0.9996,0.0003,0.0,excitatory
+5051342,KC,MBNB A,right,excitatory,0.9999,0.0,0.0,excitatory
+9730873,KC,MBNB C,right,excitatory,0.9999,1e-04,0.0,excitatory
+15617305,MBON,CPb,right,excitatory,0.9772,0.0206,0.0022,excitatory
+10163418,MBON,CPb,right,excitatory,0.9499,0.0466,0.0035,excitatory
+8924186,KC,MBNB D,right,excitatory,1.0,0.0,0.0,excitatory
+8245513,PN,BAmv3,right,excitatory,0.9995,0.0005,0.0,excitatory
+7786053,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+7828725,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+7690945,KC,MBNB C,right,excitatory,0.9999,1e-04,0.0,excitatory
+9525492,KC,MBNB C,right,excitatory,0.9999,1e-04,0.0,excitatory
+5836197,KC,MBNB C,right,excitatory,1.0,0.0,0.0,excitatory
+10169396,KC,MBNB B,right,excitatory,0.9999,1e-04,0.0,excitatory
+4414426,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+4651929,PN,BAmv3,right,excitatory,0.9994,0.0006,0.0,excitatory
+5836163,KC,MBNB A,right,excitatory,0.9999,0.0,0.0,excitatory
+4982172,KC,MBNB C,right,excitatory,0.9999,0.0,0.0,excitatory
+8504660,KC,MBNB B,right,excitatory,0.9999,1e-04,0.0,excitatory
+3813487,unlabeled,unk,center,modulatory,0.0873,0.1903,0.7224,modulatory
+8413663,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+3587612,KC,MBNB B,right,excitatory,0.9999,0.0,0.0,excitatory
+7196392,KC,MBNB B,right,excitatory,0.9999,1e-04,0.0,excitatory
+8997281,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+16588928,DN-SEZ,BAla34,left,,0.7185,0.2812,0.0003,excitatory
+15984797,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15994926,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15724636,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+15725127,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+15637893,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15638520,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+16362243,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15612241,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15639275,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+13830600,DN-SEZ,BAmas12_dor,left,,0.7581,0.2416,0.0002,excitatory
+17740547,DN-SEZ,DPMpl12,left,,0.0098,0.9901,1e-04,inhibitory
+18440675,DN-SEZ,BAmas12_ven,left,,0.9078,0.092,0.0002,excitatory
+3420915,PN,unk,right,,0.9967,0.003,0.0002,excitatory
+3797420,DN-SEZ,BAmas12_ven,left,,0.8257,0.174,0.0003,excitatory
+8154054,DN-SEZ,BAmas12_dor,left,,0.0205,0.9794,1e-04,inhibitory
+7778722,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+3622234,PN,unk,left,,0.6164,0.376,0.0077,excitatory
+5558724,DN-SEZ,BAmas12_ven,right,,0.9648,0.035,1e-04,excitatory
+17355892,DN-SEZ,BAla34,right,,0.8429,0.1568,0.0002,excitatory
+15748726,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+945309,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+2284021,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+867393,PN,BAmas12_dor,right,,0.6432,0.3565,0.0003,excitatory
+5560620,PN,BAmas12_dor,right,,0.9549,0.0449,0.0002,excitatory
+15250080,DN-SEZ,BAmas12_ven,right,,0.8721,0.1276,0.0003,excitatory
+5480553,PN,BAmas12_ven,right,excitatory,0.9995,0.0004,1e-04,excitatory
+13744425,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15564706,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+13751194,RGN,Dilp,right,,0.024,0.9758,0.0002,inhibitory
+15575327,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+6883831,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+891237,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+19037563,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+19120853,ascending,unk,right,,0.0049,0.995,1e-04,inhibitory
+17176882,PN,BAmas12_dor,right,,0.9435,0.0562,0.0003,excitatory
+6445994,DN-SEZ,DPMm2,left,,0.0038,0.9955,0.0007,inhibitory
+2659386,RGN,Dilp,right,,0.2772,0.7224,0.0004,inhibitory
+15575232,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+11941255,DN-SEZ,BAmas12_ven,right,,0.44,0.5595,0.0005,inhibitory
+766246,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+8276782,PN,BAlc post,left,,0.9563,0.0135,0.0303,excitatory
+2123422,ascending,unk,left,,0.9567,0.0432,1e-04,excitatory
+10929797,ascending,unk,left,,0.5166,0.4822,0.0012,excitatory
+11455472,ascending,unk,left,,0.2192,0.7805,0.0003,inhibitory
+18833414,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+3562954,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+5343578,ascending,unk,left,,0.005,0.9947,0.0004,inhibitory
+18655517,PN-somato,BLVp1,right,,0.1568,0.8428,0.0004,inhibitory
+4128002,PN-somato,BLP34,right,,0.8563,0.1364,0.0073,excitatory
+9513911,unlabeled,BLDc,right,,0.4366,0.563,0.0004,inhibitory
+11029851,PN-somato,BLVp1,right,,0.6524,0.3437,0.0039,excitatory
+10198121,PN-somato,BLDc,right,,0.0163,0.9835,0.0002,inhibitory
+6692908,PN-somato,BLAv12_ant,right,,0.084,0.9157,0.0003,inhibitory
+9856062,unlabeled,unk,right,,0.4614,0.5382,0.0004,inhibitory
+15517247,pre-DN-VNC,DALcm12-m,left,,0.0093,0.0597,0.931,modulatory
+18861011,unlabeled,BAla34,right,,0.9075,0.0921,0.0004,excitatory
+8065771,LHN,CPf,right,,0.9447,0.015,0.0403,excitatory
+9621307,PN-somato,BLDc,right,,0.3769,0.6226,0.0005,inhibitory
+2511238,ascending,unk,left,,0.0235,0.9723,0.0042,inhibitory
+20443420,PN-somato,BLP34,right,,0.9737,0.0228,0.0036,excitatory
+8880781,DN-VNC,DPMpm1,right,,0.9972,0.0028,0.0,excitatory
+17654624,PN-somato,BLVa34,right,,0.079,0.9207,0.0003,inhibitory
+1141813,PN-somato,BLVa34,right,,0.4433,0.5562,0.0005,inhibitory
+9637388,LHN,BLVp1,right,,0.8694,0.1154,0.0152,excitatory
+10079731,PN-somato,BLAv12_ant,right,,0.8537,0.1456,0.0006,excitatory
+8821758,PN-somato,BLVa34,right,,0.2304,0.7692,0.0004,inhibitory
+9103710,unlabeled,BLVp1,right,,0.7416,0.2576,0.0009,excitatory
+17654634,LN,BLVa34,right,,0.0079,0.992,1e-04,inhibitory
+8826198,PN-somato,CPf,right,,0.8907,0.109,0.0003,excitatory
+11361875,PN-somato,DPMpl3,right,,0.1565,0.8428,0.0007,inhibitory
+3272218,unlabeled,DALl1,right,,0.7554,0.2435,0.0011,excitatory
+9051500,PN-somato,BLAv12_post,right,,0.2214,0.7779,0.0007,inhibitory
+4393350,PN-somato,DALv1,right,,0.0136,0.9862,0.0002,inhibitory
+14759661,pre-DN-SEZ,DALl1,right,,0.3473,0.6523,0.0004,inhibitory
+10945795,DN-VNC,BLVp2,right,,0.9987,0.0013,0.0,excitatory
+16347476,pre-DN-VNC,DPMl12_post,right,,0.9982,0.0018,0.0,excitatory
+20344845,unlabeled,BLP12,right,,0.772,0.2277,0.0003,excitatory
+10403609,PN-somato,DALv1,right,,0.1368,0.8629,0.0003,inhibitory
+21591317,unlabeled,BLP12,right,,0.0704,0.9293,0.0002,inhibitory
+8412625,PN-somato,BLAv12_ant,right,,0.9902,0.0094,0.0004,excitatory
+1805406,unlabeled,BLP34,right,,0.9942,0.0057,1e-04,excitatory
+5478818,DN-SEZ,BAmas12_dor,right,,0.0246,0.9753,1e-04,inhibitory
+1137946,PN-somato,BLP12,right,,0.3714,0.6282,0.0004,inhibitory
+2911847,PN-somato,unk,right,,0.7259,0.2719,0.0022,excitatory
+20278329,PN-somato,BLP12,right,,0.9466,0.0533,0.0002,excitatory
+2885630,PN-somato,BLDc,right,,0.5724,0.427,0.0006,excitatory
+8641784,PN-somato,BLP12,right,,0.9363,0.0633,0.0004,excitatory
+16574328,PN-somato,BLP12,right,,0.9393,0.0605,0.0002,excitatory
+9698907,unlabeled,unk,right,,0.2179,0.7815,0.0007,inhibitory
+21591033,PN-somato,BLP12,right,,0.9944,0.0056,1e-04,excitatory
+6219445,DN-SEZ,unk,right,,0.3939,0.6058,0.0004,inhibitory
+865151,DN-SEZ,BAmas12_ven,right,,0.987,0.0129,1e-04,excitatory
+8057753,ascending,unk,left,,0.7927,0.2071,0.0003,excitatory
+3729496,DN-SEZ,BAmd2_v,left,,0.0038,0.9961,1e-04,inhibitory
+15678833,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15766999,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15575052,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+9820270,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+3732322,DN-SEZ,BAmas12_dor,right,,0.1451,0.8547,0.0002,inhibitory
+15574941,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15542354,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15576194,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15564882,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15717426,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+9787859,DN-SEZ,BAmas12_ven,left,,0.4659,0.5336,0.0005,inhibitory
+15770032,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+1391179,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+10563755,RGN,Dilp,left,,0.3563,0.6432,0.0004,inhibitory
+10418394,RGN,Dilp,left,,0.3196,0.6799,0.0004,inhibitory
+1367171,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+3945232,PN,DAMv12_lat,left,,0.9631,0.0363,0.0006,excitatory
+9787592,DN-SEZ,BAmas12_ven,left,,0.9515,0.0483,1e-04,excitatory
+15982306,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+1428271,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15769680,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15770904,sensory,unk,left,excitatory,0.9999,0.0,0.0,excitatory
+12634154,RGN,Dilp,left,,0.0108,0.989,1e-04,inhibitory
+1429969,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+10459723,RGN,Dilp,left,,0.0119,0.9879,1e-04,inhibitory
+1377586,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+3281684,RGN,Dilp,left,,0.0907,0.909,0.0003,inhibitory
+1406463,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+3945454,PN,DAMv12_med,left,,0.0408,0.959,0.0002,inhibitory
+1398253,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+1392771,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15769419,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+1405493,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+1400725,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+1432836,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+1427012,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+17380936,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+1431256,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15984231,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+9795662,DN-SEZ,BAmas12_ven,left,,0.5446,0.455,0.0004,excitatory
+8480221,PN,BAla34,left,,0.9916,0.0083,1e-04,excitatory
+15997807,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15998469,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+10555409,LN,BAla12,left,inhibitory,0.0088,0.9909,0.0003,inhibitory
+4991243,DN-SEZ,DPMpl12,left,,0.0049,0.995,1e-04,inhibitory
+15996518,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+3486950,unlabeled,unk,left,,0.0094,0.9905,0.0002,inhibitory
+8509534,PN,BAla12,left,,0.1126,0.8867,0.0007,inhibitory
+15995929,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+16316916,PN,BAmas12_dor,left,,0.893,0.0358,0.0712,excitatory
+18740553,PN,BAlp_ant,left,,0.994,0.0059,1e-04,excitatory
+11671564,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+3048606,DN-VNC,DPMl_ant_dor,left,,0.9971,0.0028,1e-04,excitatory
+7587948,DN-VNC,CPf,right,,0.9993,0.0007,0.0,excitatory
+17654638,PN-somato,BLAvm ant,right,,0.6791,0.3204,0.0005,excitatory
+14760757,pre-DN-VNC,DALl1,right,,0.4762,0.0701,0.4538,excitatory
+10922928,pre-DN-VNC,BAla34,left,,0.003,0.0046,0.9925,modulatory
+5134110,pre-DN-VNC,BLAv12_ant,right,,0.013,0.0083,0.9787,modulatory
+17658978,DN-VNC,CPf,right,,0.9991,0.0009,0.0,excitatory
+8709865,pre-DN-VNC,BLAv12_ant,right,,0.2666,0.7327,0.0007,inhibitory
+4901087,pre-DN-VNC,DAMv12_lat,left,,0.008,0.9917,0.0002,inhibitory
+7184082,ascending,unk,right,,0.0032,0.9966,0.0002,inhibitory
+2816457,ascending,unk,left,,0.0243,0.9742,0.0015,inhibitory
+15564911,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15543068,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+13173311,PN,BAlp_ant,right,,0.9996,0.0003,0.0,excitatory
+9716858,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15574328,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15559195,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+16442344,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+16223688,pre-DN-VNC,CPa,right,,0.9609,0.0389,0.0002,excitatory
+9116228,pre-DN-VNC,DPMpl12,right,,0.0082,0.9881,0.0037,inhibitory
+18098174,MB-FFN,CPf,right,,0.9552,0.0379,0.0069,excitatory
+3166836,unlabeled,BLVa34,right,,0.0342,0.9656,0.0002,inhibitory
+7227010,DN-VNC,CM4-vm,left,,0.9994,0.0005,0.0,excitatory
+17942676,LHN,BLDc,right,,0.554,0.4454,0.0006,excitatory
+4114133,MB-FBN,CPb,right,,0.3832,0.6148,0.002,inhibitory
+9585036,LHN,BLDc,right,,0.7064,0.2931,0.0004,excitatory
+17784367,MB-FBN,CPc,right,,0.757,0.049,0.194,excitatory
+17437719,MB-FBN,DPMpm1,right,,0.9793,0.0205,1e-04,excitatory
+8184598,CN,CPf,right,,0.9863,0.0134,0.0003,excitatory
+15488316,MB-FBN,BAmd1,left,,0.0172,0.9779,0.005,inhibitory
+19046339,pre-DN-VNC,unk,right,,0.6733,0.2512,0.0755,excitatory
+8203947,LHN,CM4-dm,left,,0.002,0.0059,0.9921,modulatory
+17438424,CN,CM13_lat,right,,0.7124,0.2819,0.0057,excitatory
+4067286,LHN,CM13_lat,right,,0.0056,0.0069,0.9875,modulatory
+5369028,pre-DN-VNC,DPLc_post_med,right,,0.8268,0.1728,0.0004,excitatory
+17038587,LHN,unk,left,,0.0126,0.0072,0.9802,modulatory
+17913199,PN-somato,DPMpl12,right,,0.0098,0.99,0.0002,inhibitory
+13081886,DN-VNC,CM4-dm,right,,0.9963,0.0037,1e-04,excitatory
+5783868,CN,DALcm12-v,right,,0.1111,0.8886,0.0003,inhibitory
+15610774,pre-DN-VNC,BAmd2_v,right,,0.063,0.9351,0.0019,inhibitory
+7977834,LHN,DPLm1,right,,0.422,0.5424,0.0357,inhibitory
+3764792,DN-VNC,BLVp2,right,,0.9889,0.0109,0.0002,excitatory
+20443571,pre-DN-VNC,BLP34,right,,0.9096,0.0902,0.0002,excitatory
+12474815,pre-DN-VNC,CPf,right,,0.9939,0.0042,0.002,excitatory
+12990900,pre-DN-SEZ,DPMl34_post,right,,0.6887,0.311,0.0003,excitatory
+9720614,PN-somato,BLAv12_ant,right,,0.3529,0.6441,0.003,inhibitory
+17247877,pre-DN-SEZ,DALcm12-v,right,,0.8913,0.1084,0.0003,excitatory
+17647621,DN-VNC,CM4-dm,right,,0.9989,0.001,1e-04,excitatory
+1622901,DN-VNC,DALd,left,,0.9757,0.0242,1e-04,excitatory
+16952691,DN-VNC,DALd,left,,0.9989,0.001,1e-04,excitatory
+18232369,DN-SEZ,DPMl_ant_ven,right,,0.0244,0.9753,0.0003,inhibitory
+6611100,CN,DALcm12-m,right,,0.0051,0.9948,1e-04,inhibitory
+16856539,MB-FBN,CM13_med,right,,0.0034,0.9963,0.0002,inhibitory
+9057043,MB-FBN,DALcl12-v,right,,0.0564,0.9423,0.0013,inhibitory
+17448356,pre-DN-VNC,BAla34,left,,0.6542,0.3432,0.0025,excitatory
+16547281,pre-DN-VNC,BAmv12_dor,left,,0.0914,0.1079,0.8006,modulatory
+15513540,pre-DN-VNC,DALcm12-v,left,,0.0764,0.9233,0.0003,inhibitory
+9423829,MB-FBN,DALcl12-v,left,,0.1195,0.8674,0.0131,inhibitory
+16667592,DN-VNC,DALd,left,,0.9994,0.0006,0.0,excitatory
+16670540,DN-VNC,DALd,left,,0.9978,0.0022,0.0,excitatory
+16545113,pre-DN-VNC,BAmv12_ven,left,,0.0953,0.9043,0.0004,inhibitory
+16561284,PN-somato,DALv3,left,,0.0218,0.0282,0.9499,modulatory
+8698941,LHN,unk,right,,0.2147,0.7767,0.0086,inhibitory
+4408397,MB-FBN,CPf,left,,0.9844,0.0119,0.0036,excitatory
+18500988,pre-DN-SEZ,DPMm2,left,,0.0084,0.149,0.8426,modulatory
+15623649,PN,BLP12,left,,0.0153,0.007,0.9777,modulatory
+9109799,MBON,DAMd1,left,,0.0024,0.9975,1e-04,inhibitory
+17813457,pre-DN-VNC,CM13_med,left,,0.013,0.0513,0.9358,modulatory
+12866697,unlabeled,unk,left,,0.06,0.0133,0.9267,modulatory
+17177005,MB-FBN,CM13_med,left,,0.0024,0.9973,0.0003,inhibitory
+3979181,DN-VNC,DPMl_ant_ven,left,,0.9914,0.0086,1e-04,excitatory
+16851496,DN-VNC,DALd,left,,0.9912,0.0087,1e-04,excitatory
+14999928,pre-DN-VNC,CM4-vm,left,,0.0232,0.0744,0.9024,modulatory
+9594273,pre-DN-VNC,unk ventral  2,left,,0.0091,0.9879,0.0031,inhibitory
+7065182,LN,DALcm12-m,right,,0.0018,0.998,0.0002,inhibitory
+9965610,unlabeled,CM4-vm,left,,0.0104,0.9394,0.0502,inhibitory
+8271875,pre-DN-VNC,DALcm12-m,right,,0.0044,0.0166,0.979,modulatory
+1646076,pre-DN-VNC,DALd,left,,0.0084,0.005,0.9866,modulatory
+14214039,CN,DALcm12-m,right,inhibitory,0.2552,0.2968,0.4481,modulatory
+16852589,pre-DN-SEZ,DALcm12-m,left,,0.008,0.9918,0.0002,inhibitory
+11476614,MB-FBN,unk,left,,0.0988,0.901,0.0002,inhibitory
+18551732,pre-DN-VNC,DALcm12-v,left,,0.0111,0.0491,0.9398,modulatory
+9612903,pre-DN-SEZ,DALcl12-v,left,,0.0075,0.9846,0.0079,inhibitory
+15810983,MBON,BAmd2_d,left,,0.0107,0.9892,1e-04,inhibitory
+17165755,DN-VNC,unk ventral  2,left,,0.8516,0.1481,0.0003,excitatory
+1679034,pre-DN-VNC,BAlp_ant,left,,0.9963,0.0037,1e-04,excitatory
+17340955,unlabeled,DALcl12-v,left,,0.0033,0.9965,1e-04,inhibitory
+8019816,MB-FBN,CM13_med,right,,0.0029,0.9968,0.0003,inhibitory
+17280216,MB-FBN,DALv23,left,,0.016,0.9838,0.0002,inhibitory
+16540741,pre-DN-VNC,CPf,right,,0.9921,0.0071,0.0008,excitatory
+15525794,pre-DN-VNC,DALcl12-v,left,,0.0245,0.968,0.0075,inhibitory
+16562142,DN-VNC,unk ventral  2,left,,0.7356,0.264,0.0004,excitatory
+16667306,DN-VNC,DALd,left,,0.9938,0.0061,1e-04,excitatory
+17067625,pre-DN-VNC,DPMl12,left,,0.9934,0.0065,1e-04,excitatory
+6623089,pre-DN-VNC,BLAv12_ant,left,,0.0181,0.9818,1e-04,inhibitory
+16934932,pre-DN-VNC,unk ventral  2,right,,0.0055,0.9943,0.0002,inhibitory
+10784285,unlabeled,DALcl12-v,right,,0.0031,0.9967,1e-04,inhibitory
+17383431,pre-DN-VNC,BAlp_ant,left,,0.9914,0.0086,1e-04,excitatory
+10237401,unlabeled,CM13_lat,left,,0.1849,0.8148,0.0003,inhibitory
+8864785,MB-FBN,CPf,left,excitatory,0.0683,0.9309,0.0008,inhibitory
+16545264,pre-DN-VNC,BAmv12_dor,left,,0.9954,0.0027,0.0019,excitatory
+17110024,PN-somato,DALcl12-v,left,,0.0103,0.9896,1e-04,inhibitory
+12736001,pre-DN-VNC,BAlp_ant,left,,0.9803,0.0196,1e-04,excitatory
+17110189,PN-somato,DALcl12-v,left,,0.0065,0.9934,1e-04,inhibitory
+18106257,PN-somato,BAlp_ant,left,,0.9767,0.023,0.0002,excitatory
+15556861,ascending,unk,right,,0.0289,0.9709,0.0002,inhibitory
+10553248,DN-VNC,CM4-dm,left,,0.9703,0.0295,0.0003,excitatory
+17809869,DN-SEZ,BAlp_ant,left,,0.011,0.9889,1e-04,inhibitory
+15005403,DN-VNC,unk ventral  2,left,,0.821,0.1787,0.0003,excitatory
+10581624,pre-DN-VNC,DPMm1,left,,0.1379,0.8433,0.0188,inhibitory
+18545747,pre-DN-VNC,CM13_med,right,,0.0204,0.0154,0.9642,modulatory
+8025665,pre-DN-VNC,DALcl12-v,left,,0.0391,0.9513,0.0095,inhibitory
+15514582,PN-somato,CPf,left,,0.9725,0.0274,1e-04,excitatory
+17324711,DN-SEZ,DPMm1,right,,0.0538,0.9459,0.0003,inhibitory
+11625573,pre-DN-VNC,CM13_med,left,,0.0492,0.1243,0.8266,modulatory
+3886356,MBIN,CPb,left,modulatory,0.0145,0.0028,0.9826,modulatory
+5734134,unlabeled,BAmd1,right,,0.9835,0.0162,0.0003,excitatory
+16353832,MBIN,DPLd,right,,0.0023,0.0048,0.9929,modulatory
+8752697,MB-FBN,DPMpl12,right,,0.0031,0.9967,1e-04,inhibitory
+4617479,MB-FBN,CPf,right,excitatory,0.0813,0.9181,0.0006,inhibitory
+10018260,LHN,CM4-dm,left,,0.0018,0.0032,0.9949,modulatory
+15606239,pre-DN-SEZ,BLAl,right,,0.5597,0.4368,0.0035,excitatory
+16713231,unlabeled,CM4-dm,right,,0.4584,0.5411,0.0004,inhibitory
+9753530,CN,CPf,right,,0.9671,0.0326,0.0003,excitatory
+17379360,DN-SEZ,CM4-dm,right,,0.0619,0.9378,0.0003,inhibitory
+16335254,pre-DN-VNC,DALcm12-m,right,,0.3136,0.4928,0.1936,inhibitory
+12868041,CN,DPLc5,left,,0.0993,0.86,0.0407,inhibitory
+17380319,pre-DN-VNC,CM13_lat,right,,0.0647,0.136,0.7992,modulatory
+16931001,pre-DN-VNC,BLAv12_ant,left,,0.0913,0.9075,0.0012,inhibitory
+4234559,unlabeled,CM13_lat,right,,0.0293,0.9702,0.0005,inhibitory
+17454636,pre-DN-VNC,DALcm12-v,left,,0.0543,0.2603,0.6854,modulatory
+1678567,DN-VNC,DALd,left,,0.9358,0.064,0.0002,excitatory
+4591713,pre-DN-VNC,unk,right,,0.0103,0.0381,0.9515,modulatory
+17110007,pre-DN-VNC,DALcl12-v,left,,0.0279,0.1931,0.779,modulatory
+16886842,unlabeled,DALcl12-v,left,,0.0026,0.9973,1e-04,inhibitory
+9069084,pre-DN-VNC,DALcl12-v,right,,0.0073,0.9913,0.0015,inhibitory
+17109286,pre-DN-SEZ,DALcl12-v,left,,0.0047,0.9951,0.0002,inhibitory
+19881737,PN-somato,CPd,left,,0.027,0.9728,0.0002,inhibitory
+16578252,pre-DN-VNC,CM13_lat,right,,0.1082,0.1654,0.7264,modulatory
+4966994,pre-DN-VNC,unk,left,,0.0229,0.0458,0.9314,modulatory
+11003551,PN-somato,DPMpl12,left,,0.0028,0.9971,1e-04,inhibitory
+10728328,DN-VNC,DPMm1,left,excitatory,0.9992,0.0007,0.0,excitatory
+13557064,DN-VNC,DPMm1,right,excitatory,0.9997,0.0003,0.0,excitatory
+10870424,pre-DN-VNC,CPd,right,,0.3298,0.6693,0.0009,inhibitory
+15431795,unlabeled,CPa,right,,0.5348,0.4647,0.0005,excitatory
+8559525,unlabeled,unk,right,,0.4692,0.5298,0.001,inhibitory
+8253620,pre-DN-VNC,DPlal1-3_ant,left,,0.0044,0.0233,0.9723,modulatory
+3620633,DN-VNC,DPMl_ant_dor,right,,0.9718,0.015,0.0132,excitatory
+16356967,PN-somato,CPbl,left,,0.0527,0.846,0.1013,inhibitory
+17897230,pre-DN-VNC,BLAv12_ant,right,,0.1112,0.8884,0.0004,inhibitory
+14757050,pre-DN-VNC,DALv1,right,,0.286,0.7135,0.0005,inhibitory
+10319019,PN-somato,BLP12,right,,0.0212,0.9784,0.0004,inhibitory
+19508873,DN-VNC,CPe,right,,0.998,0.002,0.0,excitatory
+17804729,pre-DN-VNC,BLVp1,left,,0.9117,0.0807,0.0075,excitatory
+13722516,LHN,BLAv12_ant,right,,0.131,0.8685,0.0005,inhibitory
+18248435,unlabeled,BLAv12_post,right,,0.0983,0.9013,0.0003,inhibitory
+15638906,pre-DN-VNC,DPLal1-3,right,,0.0147,0.0112,0.9741,modulatory
+8546775,pre-DN-SEZ,DPLam,right,,0.9924,0.0075,1e-04,excitatory
+11464638,CN,DPMpl12,right,,0.0118,0.988,0.0002,inhibitory
+7429933,pre-DN-VNC,DPLam,right,,0.9965,0.0033,0.0002,excitatory
+17328632,pre-DN-SEZ,BLAl,right,,0.1574,0.8423,0.0004,inhibitory
+7422253,pre-DN-VNC,DPLam,right,,0.9966,0.0033,1e-04,excitatory
+5656152,unlabeled,CPe,right,,0.9815,0.0183,0.0002,excitatory
+5791548,CN,DALcm12-v,right,,0.2441,0.7555,0.0004,inhibitory
+8319311,MBIN,DPLd,right,,0.0013,0.0033,0.9954,modulatory
+17729110,LHN,BLAvm ant,left,,0.0493,0.9485,0.0023,inhibitory
+16841026,unlabeled,BLAl,right,,0.0848,0.9149,0.0003,inhibitory
+17354414,pre-DN-VNC,DPMl_ant_dor,left,,0.0092,0.293,0.6978,modulatory
+16594509,MB-FBN,DPMpl12,right,,0.0215,0.9783,0.0002,inhibitory
+20443501,pre-DN-VNC,BLP34,right,,0.1824,0.0575,0.7601,modulatory
+11037238,LHN,BLDd,left,,0.0728,0.0279,0.8994,modulatory
+9753418,PN-somato,BLP34,right,,0.4151,0.5692,0.0157,inhibitory
+4228119,unlabeled,DALcm12-m,right,,0.078,0.0664,0.8556,modulatory
+9643439,pre-DN-VNC,DPlal1-3_lat,right,,0.0208,0.0042,0.975,modulatory
+14034206,DN-VNC,DPMl_ant_dor,right,,0.9942,0.0057,1e-04,excitatory
+20479959,unlabeled,BLP34,right,,0.8926,0.107,0.0003,excitatory
+8696919,pre-DN-VNC,DPlal1-3_lat,right,,0.9907,0.0092,1e-04,excitatory
+2878185,unlabeled,BLAv12_lat,right,,0.4212,0.5784,0.0004,inhibitory
+2963280,LHN,DPLp,right,,0.3149,0.6832,0.0019,inhibitory
+6699205,MBON,BAmd2_d,right,,0.0233,0.9765,0.0002,inhibitory
+17176927,pre-DN-SEZ,DALcm12-v,right,,0.4428,0.5503,0.0069,inhibitory
+17854345,MB-FBN,CM13_med,right,,0.682,0.2924,0.0256,excitatory
+13803032,LHN,BLAv12_lat,right,,0.2,0.7979,0.0021,inhibitory
+13988443,CN,BAmd1,left,,0.1015,0.8684,0.0301,inhibitory
+16846805,MBON,DAMd1,left,inhibitory,0.009,0.9907,0.0003,inhibitory
+14206030,CN,DPMpm2,right,,0.0217,0.978,0.0002,inhibitory
+16987409,MB-FBN,DPMpl12,right,inhibitory,0.9152,0.0847,1e-04,excitatory
+14756061,pre-DN-VNC,DALv1,right,,0.5437,0.2304,0.2259,excitatory
+9848760,MB-FBN,CPd,right,,0.7727,0.1699,0.0574,excitatory
+5794678,DN-VNC,DPMl_ant_ven,right,,0.9976,0.0023,1e-04,excitatory
+18133444,pre-DN-VNC,DAMv12_med,right,,0.0076,0.9922,1e-04,inhibitory
+10449035,pre-DN-VNC,CPa,left,,0.2176,0.7819,0.0005,inhibitory
+13763548,DN-VNC,BAmd2_v,right,,0.9719,0.0279,1e-04,excitatory
+14158399,MB-FBN,CPc,left,,0.2234,0.0578,0.7188,modulatory
+4022539,MBON,DALcm12-m,right,inhibitory,0.0148,0.9846,0.0006,inhibitory
+7980189,CN,DALcm12-m,right,,0.0035,0.9963,0.0002,inhibitory
+9870483,CN,CM4-vm,left,,0.0111,0.9887,0.0002,inhibitory
+16444548,unlabeled,unk,left,,0.0391,0.0108,0.9501,modulatory
+9141404,MB-FBN,DALcm12-v,left,,0.0032,0.9966,0.0002,inhibitory
+8052161,MB-FBN,DALv23,left,,0.0328,0.967,0.0002,inhibitory
+17276867,CN,DALcm12-m,left,,0.0305,0.9692,0.0003,inhibitory
+9103732,MB-FBN,ni-neurons MB,right,inhibitory,0.0552,0.9445,0.0004,inhibitory
+4381377,MBIN,CPb,left,modulatory,0.0044,0.0016,0.994,modulatory
+8802069,MB-FFN,BAlp_ant,left,,0.5718,0.4275,0.0007,excitatory
+10234576,pre-DN-VNC,CM13_lat,left,,0.9834,0.0165,1e-04,excitatory
+12935696,CN,CM4-dm,right,,0.2474,0.752,0.0006,inhibitory
+17300165,MB-FBN,CPd,left,,0.3974,0.3738,0.2287,excitatory
+16345627,pre-DN-VNC,unk ventral  2,left,,0.0059,0.9932,0.0009,inhibitory
+17177419,pre-DN-VNC,CM13_med,left,,0.0486,0.9513,0.0002,inhibitory
+16347283,PN-somato,CM13_lat,right,,0.9912,0.0084,0.0004,excitatory
+16617920,pre-DN-VNC,BLP12,right,,0.9459,0.0521,0.002,excitatory
+16347786,DN-VNC,DPMl12_post,right,,0.9946,0.0053,1e-04,excitatory
+15467736,pre-DN-VNC,DALcm12-v,right,,0.8864,0.0626,0.051,excitatory
+8710444,pre-DN-VNC,BLAv12_ant,right,,0.5759,0.377,0.0471,excitatory
+19048289,pre-DN-VNC,BAla34,right,,0.5432,0.4558,0.001,excitatory
+4206755,ascending,unk,left,,0.0227,0.9772,1e-04,inhibitory
+18464581,DN-VNC,DPMm1,right,excitatory,0.999,0.0009,1e-04,excitatory
+17537254,DN-VNC,CM4-vm,right,,0.9945,0.0054,1e-04,excitatory
+13834125,pre-DN-VNC,BAmd2_v,right,,0.3264,0.5014,0.1722,inhibitory
+17053270,DN-VNC,BAmv12_dor,left,,0.9937,0.0062,1e-04,excitatory
+15525711,pre-DN-VNC,DALcl12-v,left,,0.0048,0.995,0.0002,inhibitory
+5745929,pre-DN-VNC,BLP12,left,,0.3297,0.0584,0.6119,modulatory
+4408362,unlabeled,BAmd2_d,left,,0.0592,0.9406,0.0002,inhibitory
+10882750,pre-DN-VNC,DALl1,right,,0.7713,0.0895,0.1392,excitatory
+4127926,pre-DN-VNC,BLP34,right,,0.1067,0.0233,0.87,modulatory
+10945111,DN-VNC,BLVp2,right,,0.9991,0.0008,0.0,excitatory
+21136945,PN-somato,BLAv12_post,left,,0.4963,0.4531,0.0506,excitatory
+15590555,pre-DN-SEZ,CPf,right,,0.9637,0.0098,0.0265,excitatory
+7719118,LHN,BLDd,right,,0.4051,0.054,0.5409,modulatory
+3862443,PN-somato,CPf,right,,0.9981,0.0017,0.0002,excitatory
+5038920,DN-SEZ,CPd,right,,0.0051,0.9948,1e-04,inhibitory
+3814853,LHN,BLAvm post,right,,0.0639,0.0139,0.9221,modulatory
+3945136,pre-DN-VNC,DAMv12_lat,left,,0.0069,0.9929,0.0002,inhibitory
+16115575,DN-VNC,CM4-dm,right,,0.9997,0.0002,1e-04,excitatory
+9753494,pre-DN-VNC,CM13_lat,right,,0.0061,0.9937,0.0002,inhibitory
+12813847,LHN,BLAl,right,,0.1893,0.7799,0.0308,inhibitory
+3765735,pre-DN-VNC,BLAl,right,,0.3587,0.6202,0.0211,inhibitory
+6143930,pre-DN-VNC,BAlc post,right,modulatory,0.0152,0.0222,0.9625,modulatory
+10013517,PN,BAla12,right,,0.476,0.5236,0.0004,inhibitory
+6446394,DN-VNC,ni-neurons MB,left,excitatory,0.9878,0.0121,1e-04,excitatory
+18644088,pre-DN-SEZ,DPLc5,right,,0.918,0.0746,0.0075,excitatory
+8118947,MB-FBN,BAmd2_d,left,,0.0041,0.9957,1e-04,inhibitory
+19088042,CN,BLAv12_lat,left,,0.1442,0.8553,0.0004,inhibitory
+15588620,MB-FBN,CPd,left,,0.0357,0.9598,0.0045,inhibitory
+4409374,unlabeled,CM13_lat,left,,0.0136,0.9858,0.0006,inhibitory
+12299647,unlabeled,unk,left,,0.031,0.016,0.953,modulatory
+16444552,CN,unk,left,,0.1406,0.8569,0.0025,inhibitory
+7910624,MBON,BLAv12_post,left,,0.0382,0.9615,0.0003,inhibitory
+17016974,MBON,DALcm12-m,left,inhibitory,0.0168,0.9818,0.0014,inhibitory
+5321459,MB-FBN,BAmd1,right,,0.0299,0.9503,0.0198,inhibitory
+6298455,pre-DN-VNC,DALcl12-d,left,,0.0243,0.0333,0.9424,modulatory
+10673895,MBIN,CPb,right,modulatory,0.005,0.0016,0.9933,modulatory
+12789813,CN,DPMpm1,left,,0.6492,0.3504,0.0005,excitatory
+17000062,pre-DN-VNC,DAMd23,left,,0.3228,0.677,0.0003,inhibitory
+12869029,unlabeled,DAMd23,left,,0.0381,0.9617,0.0002,inhibitory
+15571194,LN,BLVa34,left,inhibitory,0.0089,0.9905,0.0007,inhibitory
+8078096,MB-FBN,BAmd2_d,left,,0.0295,0.9702,0.0003,inhibitory
+15592096,MBIN,CPb,left,modulatory,0.0399,0.002,0.958,modulatory
+14073503,CN,DALcm12-m,left,,0.0021,0.9977,0.0002,inhibitory
+12233237,MB-FBN,DPLl,left,,0.1029,0.8966,0.0004,inhibitory
+17140424,CN,CPf,left,,0.9758,0.024,0.0002,excitatory
+4234009,MBON,CPb,right,,0.0144,0.985,0.0006,inhibitory
+14891367,unlabeled,BAmd1,left,,0.0086,0.9913,1e-04,inhibitory
+14539753,DN-SEZ,CM4-dm,left,,0.0216,0.9775,0.0009,inhibitory
+17176911,CN,BAmd1,left,,0.0403,0.9593,0.0004,inhibitory
+15974183,CN,DALcl12-v,left,,0.0018,0.998,1e-04,inhibitory
+6317793,DN-SEZ,DPMl_ant_ven,right,,0.0032,0.9958,0.001,inhibitory
+8069365,LHN,BLAd-OL,right,,0.4847,0.0194,0.4959,modulatory
+11714576,pre-DN-VNC,BAlc post,right,,0.9939,0.0019,0.0042,excitatory
+20443544,unlabeled,BLP34,right,,0.2405,0.7591,0.0004,inhibitory
+1869592,unlabeled,unk,right,inhibitory,0.9998,1e-04,0.0,excitatory
+16952665,DN-VNC,DALd,left,,0.9982,0.0018,0.0,excitatory
+16547252,unlabeled,BAmv12_dor,left,,0.4942,0.5053,0.0005,inhibitory
+18076102,DN-VNC,BAlp_ant,left,,0.9985,0.0014,0.0,excitatory
+11362334,pre-DN-VNC,DPMpl3,right,,0.0234,0.2176,0.759,modulatory
+14726069,pre-DN-VNC,BAlp_ant,left,,0.0053,0.0034,0.9913,modulatory
+16851718,pre-DN-VNC,DPlal1-3_ant,left,,0.3116,0.6157,0.0727,inhibitory
+14586769,pre-DN-VNC,BAla34,left,,0.8465,0.1532,0.0003,excitatory
+15997666,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+1011675,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+4401350,MBON,DALv23,left,inhibitory,0.0239,0.976,1e-04,inhibitory
+3931398,PN-somato,CPd,left,,0.0174,0.9823,0.0003,inhibitory
+18035864,MB-FBN,DAMd1,left,,0.0032,0.9966,1e-04,inhibitory
+4199033,MB-FBN,CPf,right,,0.9946,0.0045,0.0009,excitatory
+14541927,MBIN,BAmv12_ven,left,,0.0433,0.0481,0.9086,modulatory
+11017761,MBON,DALcm12-v,left,,0.004,0.9959,1e-04,inhibitory
+7980369,MB-FBN,DALcm12-m,right,inhibitory,0.0165,0.9826,0.0008,inhibitory
+18570360,unlabeled,DAMd1,right,,0.0227,0.9771,0.0002,inhibitory
+8132513,unlabeled,CM4-vm,right,,0.0034,0.9962,0.0004,inhibitory
+9057998,CN,DALcm12-m,left,inhibitory,0.4914,0.284,0.2246,excitatory
+7026287,MB-FBN,DALcm12-m,left,inhibitory,0.0137,0.9853,0.001,inhibitory
+16868923,MBON,CPbl,left,,0.0055,0.9943,0.0003,inhibitory
+17083341,pre-DN-VNC,CM13_med,right,,0.0053,0.0092,0.9856,modulatory
+17356454,DN-SEZ,BAla34,left,,0.1514,0.8483,0.0003,inhibitory
+1706716,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+9787933,PN,BAmas12_dor,left,,0.9915,0.0085,1e-04,excitatory
+12617396,PN,BAlp4,left,,0.9981,0.0018,1e-04,excitatory
+15998782,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15997983,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+11853038,PN,unk ventral  4,left,,0.9771,0.0032,0.0197,excitatory
+5462159,DN-VNC,CM4-dm,right,excitatory,0.9857,0.0141,1e-04,excitatory
+5769582,PN-somato,BLP34,left,,0.1464,0.8507,0.0029,inhibitory
+5680013,DN-VNC,CPf,left,,0.9977,0.0023,0.0,excitatory
+5746180,pre-DN-VNC,BLP34,left,,0.0046,0.0047,0.9908,modulatory
+5747036,unlabeled,BLP34,left,,0.068,0.9317,0.0002,inhibitory
+17379420,DN-VNC,CM4-vm,right,,0.9893,0.0103,0.0004,excitatory
+15998261,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+8102935,LN,BAla12,left,inhibitory,0.0122,0.9877,1e-04,inhibitory
+7873135,PN,BAmv3,left,excitatory,0.9999,1e-04,0.0,excitatory
+8311264,LN,BAlc ant,left,inhibitory,0.0153,0.9844,0.0003,inhibitory
+3543931,PN,BAmas12_dor,left,,0.854,0.143,0.003,excitatory
+1715990,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+2619565,ascending,unk,right,,0.0168,0.983,0.0003,inhibitory
+3882998,DN-SEZ,CPe,left,,0.9284,0.0715,0.0002,excitatory
+17380080,pre-DN-VNC,DPLl,right,,0.9906,0.0093,1e-04,excitatory
+5762666,LHN,BLVp1,left,,0.3982,0.0752,0.5266,modulatory
+4127938,unlabeled,BLP34,right,,0.8312,0.1685,0.0003,excitatory
+8461082,pre-DN-VNC,BLAvm post,right,,0.0618,0.0103,0.9278,modulatory
+16399845,LHN,BLAvm ant,right,,0.0454,0.0148,0.9398,modulatory
+9422291,PN-somato,BLAvm post,right,,0.9437,0.0439,0.0124,excitatory
+7449767,pre-DN-VNC,BLAvm post,right,,0.3424,0.0258,0.6318,modulatory
+8715940,unlabeled,BLAv12_lat,right,,0.3849,0.6147,0.0004,inhibitory
+17777259,LHN,BLVp1,right,,0.5815,0.1167,0.3018,excitatory
+5700090,pre-DN-VNC,BLAvm post,right,,0.8712,0.0307,0.0981,excitatory
+15587533,PN-somato,BLVp1,left,,0.5732,0.4255,0.0012,excitatory
+9202326,PN-somato,BLAv12_ant,right,,0.6869,0.3116,0.0015,excitatory
+10725068,pre-DN-VNC,BLVa12,right,,0.9916,0.008,0.0004,excitatory
+3251140,unlabeled,BLVp1,right,,0.7466,0.253,0.0003,excitatory
+17123466,LHN,BLDd,right,,0.82,0.0542,0.1258,excitatory
+8939384,PN-somato,BLP34,right,,0.4424,0.5423,0.0153,inhibitory
+18656202,PN-somato,BLVp1,left,,0.0858,0.914,0.0002,inhibitory
+12884490,PN-somato,BLVa_t,right,,0.1539,0.8458,0.0003,inhibitory
+15023987,pre-DN-VNC,BLAvm post,right,,0.0247,0.0091,0.9662,modulatory
+9161929,PN-somato,BLVa34,right,,0.0389,0.9609,0.0002,inhibitory
+15679639,PN-somato,DPLal1-3,right,,0.0714,0.9283,0.0003,inhibitory
+18149325,pre-DN-VNC,DALv1,left,,0.0299,0.9699,0.0002,inhibitory
+10378182,unlabeled,CM4-vm,left,,0.0216,0.9781,0.0002,inhibitory
+20151537,pre-DN-VNC,CPf,left,,0.9396,0.0203,0.0401,excitatory
+18500915,CN,BLVa12,left,,0.9948,0.0049,0.0002,excitatory
+5684940,DN-SEZ,CPf,left,,0.8572,0.1426,0.0003,excitatory
+5745110,pre-DN-VNC,BLP34,left,,0.029,0.0286,0.9424,modulatory
+16713227,DN-SEZ,CM4-dm,left,,0.0245,0.9753,0.0002,inhibitory
+6572414,DN-VNC,CM4-dm,left,,0.9909,0.009,1e-04,excitatory
+3149791,pre-DN-VNC,BAla34,right,,0.0043,0.0033,0.9925,modulatory
+8313802,unlabeled,BLDc,right,,0.4197,0.5798,0.0005,inhibitory
+14319498,LHN,BLDc,left,,0.802,0.1975,0.0005,excitatory
+21300466,pre-DN-SEZ,DPLc5,left,,0.4286,0.5707,0.0007,inhibitory
+13714311,pre-DN-VNC,BLAv12_ant,left,,0.2628,0.7312,0.0059,inhibitory
+20443598,PN-somato,CPbl,right,,0.0076,0.9915,0.0008,inhibitory
+10447988,pre-DN-VNC,CPf,left,,0.9949,0.0048,0.0003,excitatory
+6114695,DN-VNC,unk,right,,0.9988,0.0011,0.0,excitatory
+5033480,pre-DN-VNC,BLAvm post,left,,0.2856,0.0338,0.6806,modulatory
+7467027,pre-DN-VNC,DPLl,right,,0.3288,0.6263,0.0449,inhibitory
+10947427,DN-SEZ,BLVp1,right,,0.0206,0.9793,0.0002,inhibitory
+6125806,DN-VNC,unk,right,,0.9941,0.0059,1e-04,excitatory
+5512988,DN-VNC,CPd,right,,0.9984,0.0015,1e-04,excitatory
+13210358,MB-FBN,DPLam,right,excitatory,0.0708,0.9289,0.0003,inhibitory
+2854715,unlabeled,DPLam,right,,0.9824,0.0174,0.0002,excitatory
+17384874,pre-DN-SEZ,CPd,right,,0.1461,0.8272,0.0267,inhibitory
+2655798,DN-SEZ,DPMm1,right,,0.4465,0.5531,0.0003,inhibitory
+17827115,unlabeled,BLDd,right,,0.0068,0.9931,1e-04,inhibitory
+18264509,CN,CM4-vm,right,,0.0883,0.9114,0.0003,inhibitory
+15048530,pre-DN-SEZ,BLAl,right,,0.0635,0.936,0.0005,inhibitory
+7573476,DN-SEZ,CPf,right,,0.3228,0.6768,0.0004,inhibitory
+11905911,DN-VNC,CM4-dm,right,,0.9995,0.0004,0.0,excitatory
+3762317,DN-SEZ,BAmd2_v,right,,0.0062,0.9937,1e-04,inhibitory
+7431625,LHN,DPLam,right,,0.997,0.0028,0.0002,excitatory
+8034919,LHN,DPLc_ant_lat,right,,0.014,0.004,0.9819,modulatory
+9606496,unlabeled,BLP12,right,,0.5292,0.4704,0.0004,excitatory
+18058644,PN-somato,BLP34,left,,0.0071,0.9927,0.0002,inhibitory
+16846902,CN,BLVa12,right,,0.9987,0.0013,1e-04,excitatory
+11291653,PN-somato,BLAv12_ant,left,,0.4178,0.4073,0.1749,excitatory
+15684934,PN-somato,BLAv12_ant,right,,0.285,0.7124,0.0026,inhibitory
+17654645,pre-DN-VNC,BLAvm ant,right,,0.61,0.0382,0.3518,excitatory
+19045334,LHN,BLDc,left,,0.8738,0.126,0.0002,excitatory
+10209260,MB-FBN,DPMpm1,left,,0.97,0.0298,0.0002,excitatory
+16544462,unlabeled,BAmv12_ven,left,,0.0553,0.9444,0.0003,inhibitory
+18527962,DN-VNC,CPe,left,,0.9989,0.0011,0.0,excitatory
+17937986,pre-DN-VNC,BLVp1,right,,0.0462,0.0078,0.946,modulatory
+6111289,unlabeled,unk,right,,0.012,0.9878,1e-04,inhibitory
+12390459,PN-somato,BAla12,left,,0.009,0.9909,1e-04,inhibitory
+11359482,PN-somato,CM4-dm,right,,0.6809,0.3175,0.0016,excitatory
+12195879,PN-somato,CPbl,left,,0.0057,0.9941,0.0002,inhibitory
+18035063,pre-DN-VNC,BLVp1,left,,0.0532,0.034,0.9127,modulatory
+14755393,pre-DN-VNC,DALv1,right,,0.0432,0.9524,0.0043,inhibitory
+9409359,CN,DALcm12-v,left,,0.006,0.9939,1e-04,inhibitory
+4130960,PN-somato,BLAd-OL,right,,0.9973,0.0027,1e-04,excitatory
+8229118,PN-somato,BLAv12_post,right,,0.0663,0.9312,0.0025,inhibitory
+16422727,pre-DN-VNC,unk,left,,0.9235,0.0763,0.0002,excitatory
+18302665,pre-DN-VNC,BLVa_t,right,,0.4851,0.5145,0.0004,inhibitory
+14270761,unlabeled,BLVp1,left,,0.7468,0.2526,0.0006,excitatory
+14492757,pre-DN-VNC,BAlp_ant,left,,0.0247,0.0069,0.9684,modulatory
+13191017,DN-SEZ,BAmas12_ven,right,,0.9899,0.01,1e-04,excitatory
+6653450,pre-DN-SEZ,DALcl12-v,right,,0.0037,0.9962,1e-04,inhibitory
+16937395,pre-DN-VNC,ni-neurons 2 MB,left,,0.9138,0.086,0.0002,excitatory
+17306107,unlabeled,CM4-vm,left,,0.0076,0.9923,1e-04,inhibitory
+10918898,pre-DN-VNC,DPMpm2,left,,0.0942,0.9034,0.0024,inhibitory
+15539984,pre-DN-VNC,DALcm12-m,left,,0.0055,0.0206,0.9738,modulatory
+14726012,pre-DN-VNC,ni-neurons 2 MB,left,,0.9997,0.0003,0.0,excitatory
+12252572,pre-DN-VNC,BLAv12_post,left,,0.9994,0.0005,0.0,excitatory
+9034378,pre-DN-VNC,ni-neurons MB,right,,0.0351,0.0216,0.9433,modulatory
+18538744,pre-DN-VNC,CM4-dm,left,,0.0019,0.0081,0.99,modulatory
+19786464,CN,BAlp_ant,right,,0.1948,0.8044,0.0009,inhibitory
+16753901,unlabeled,CM4-dm,left,,0.1827,0.8024,0.0149,inhibitory
+9068346,pre-DN-VNC,DALcl12-v,right,,0.0043,0.9955,0.0002,inhibitory
+19101351,PN,BLVp1,left,,0.9982,0.0018,1e-04,excitatory
+20106468,unlabeled,BLVp1,right,,0.0456,0.954,0.0003,inhibitory
+17108278,PN-somato,BLAv12_post,left,,0.0641,0.9355,0.0003,inhibitory
+4408369,unlabeled,BAmv12_ven,left,,0.0163,0.0216,0.9621,modulatory
+7020344,PN,unk,right,,0.9992,0.0006,0.0002,excitatory
+4152020,unlabeled,DPMm2,right,,0.0396,0.9602,0.0003,inhibitory
+9747710,PN,unk,right,,0.3959,0.0143,0.5898,modulatory
+17434825,LN,BLVa12,left,,0.9479,0.0451,0.007,excitatory
+16933362,MB-FFN,DPLal1-3,left,,0.7121,0.2874,0.0005,excitatory
+5186443,unlabeled,DALcm12-v,left,,0.0156,0.9842,1e-04,inhibitory
+16823703,MB-FBN,DPMpm2,right,,0.0399,0.5093,0.4508,inhibitory
+17373283,CN,DPMpm1,left,,0.98,0.0199,1e-04,excitatory
+4433197,unlabeled,DALcl12-v,left,,0.0031,0.9967,1e-04,inhibitory
+16884962,DN-SEZ,DPMpl3,right,,0.0332,0.9666,0.0002,inhibitory
+16735586,PN,BAlp4,right,,0.9968,0.003,0.0002,excitatory
+1591351,PN,unk,right,,0.075,0.0097,0.9153,modulatory
+3487306,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+3690921,PN,BAla12,right,,0.8918,0.1078,0.0003,excitatory
+16463097,DN-SEZ,BAlc post,right,,0.16,0.8397,0.0003,inhibitory
+3002410,PN,BAla12,right,,0.9545,0.0454,0.0002,excitatory
+3869488,PN,BAmv3,right,,0.9959,0.004,1e-04,excitatory
+3991518,PN,unk,left,,0.9618,0.0044,0.0337,excitatory
+15404207,MBIN,unk ventral  2,right,,0.0037,0.0064,0.9899,modulatory
+6290724,MB-FBN,DALcl12-d,right,,0.0028,0.997,0.0002,inhibitory
+11600886,CN,DALcm12-m,left,,0.0024,0.9972,0.0004,inhibitory
+16699958,MB-FBN,DALcm12-m,right,inhibitory,0.0476,0.9523,0.0002,inhibitory
+10100020,pre-DN-VNC,CPd,left,,0.0062,0.0104,0.9834,modulatory
+1868538,pre-DN-VNC,CPd,right,,0.1567,0.0577,0.7856,modulatory
+8792477,MB-FBN,CM13_lat,right,,0.005,0.9948,0.0002,inhibitory
+10612630,MB-FFN,CPb,right,,0.9995,0.0005,0.0,excitatory
+9051960,CN,DALcm12-m,left,,0.0132,0.9863,0.0005,inhibitory
+9714476,pre-DN-VNC,BAmd1,left,,0.0031,0.0054,0.9916,modulatory
+15605297,unlabeled,DALcl12-v,right,,0.0056,0.9942,0.0002,inhibitory
+16758011,unlabeled,BAmv12_ven,right,,0.0127,0.0226,0.9647,modulatory
+17813499,unlabeled,DALcl12-v,left,,0.0042,0.9957,1e-04,inhibitory
+14071449,CN,DAMd23,left,,0.0061,0.9925,0.0014,inhibitory
+16910799,pre-DN-VNC,CM13_med,right,,0.0162,0.0125,0.9713,modulatory
+14329745,CN,TRdl post,left,,0.0134,0.9864,0.0002,inhibitory
+14495367,CN,BAlp_ant,right,,0.0378,0.962,0.0003,inhibitory
+7056904,pre-DN-SEZ,DALcm12-v,left,,0.0165,0.9789,0.0046,inhibitory
+19175973,unlabeled,DALcm12-m,left,,0.0036,0.9962,0.0002,inhibitory
+20443457,PN,BLP12,right,,0.0195,0.0062,0.9743,modulatory
+9083312,MB-FBN,DPMl_ant_dor,left,,0.111,0.8881,0.0009,inhibitory
+5326407,pre-DN-SEZ,CPb,right,,0.9291,0.0082,0.0627,excitatory
+18566361,pre-DN-VNC,ni-neurons MB,left,,0.0141,0.9843,0.0016,inhibitory
+14241490,pre-DN-VNC,CM13_med,left,,0.0064,0.1396,0.854,modulatory
+8357933,DN-SEZ,BAmd2_v,left,inhibitory,0.9833,0.0166,1e-04,excitatory
+16635345,pre-DN-VNC,CM13_lat,left,,0.0102,0.3391,0.6507,modulatory
+9238937,MB-FBN,ni-neurons MB,left,inhibitory,0.0106,0.9883,0.0012,inhibitory
+17357979,pre-DN-VNC,DPMm2,right,,0.005,0.0072,0.9878,modulatory
+11102156,CN,BAlp_ant,right,,0.5639,0.4308,0.0053,excitatory
+9062992,MB-FBN,CM13_lat,left,,0.0022,0.9975,0.0003,inhibitory
+4311241,pre-DN-VNC,CM4-dm,right,,0.0145,0.0067,0.9788,modulatory
+17867309,pre-DN-SEZ,CPb,right,,0.0179,0.0049,0.9771,modulatory
+9061235,CN,BAmd2_v,left,,0.0082,0.9916,1e-04,inhibitory
+11841664,pre-DN-VNC,CM13_lat,left,,0.0036,0.031,0.9654,modulatory
+10682660,MB-FBN,CM13_med,left,,0.0024,0.9972,0.0004,inhibitory
+13953546,CN,DAMd23,right,,0.0211,0.9785,0.0004,inhibitory
+7700444,pre-DN-VNC,CM13_med,left,,0.0084,0.0079,0.9837,modulatory
+18058793,DN-VNC,unk ventral  3,left,,0.9961,0.0038,1e-04,excitatory
+16883909,MBON,CPb,left,,0.0127,0.987,0.0003,inhibitory
+8993049,pre-DN-SEZ,CPb,left,,0.004,0.0043,0.9917,modulatory
+14540633,MB-FBN,DALcm12-m,left,,0.0054,0.9944,0.0002,inhibitory
+16560178,pre-DN-VNC,DALcl12-v,left,,0.0946,0.4255,0.4799,modulatory
+12871993,MBIN,DALcm12-m,left,modulatory,0.0132,0.0033,0.9835,modulatory
+16445338,pre-DN-VNC,BAla34,left,,0.1299,0.834,0.0361,inhibitory
+10964258,pre-DN-VNC,DPMm2,left,,0.0048,0.0081,0.9871,modulatory
+14260575,MB-FBN,DPMpl12,left,inhibitory,0.988,0.0119,1e-04,excitatory
+18084995,MB-FBN,unk,right,,0.2451,0.7545,0.0004,inhibitory
+12805363,MBIN,unk,right,modulatory,0.0032,0.003,0.9938,modulatory
+11525714,MBIN,unk,left,modulatory,0.005,0.0075,0.9875,modulatory
+12962772,DN-SEZ,CM4-dm,right,,0.0266,0.9731,0.0003,inhibitory
+17315288,pre-DN-SEZ,CPb,left,,0.0226,0.005,0.9724,modulatory
+12587013,LHN,CPc,left,,0.2377,0.757,0.0053,inhibitory
+17355757,MBON,CPb,left,excitatory,0.9541,0.0272,0.0187,excitatory
+9236708,CN,DPLc5,left,,0.0076,0.9922,0.0002,inhibitory
+10758204,pre-DN-VNC,DPMpm1,left,,0.1283,0.0104,0.8613,modulatory
+12389097,MB-FFN,BAlp4,left,,0.9992,0.0007,0.0,excitatory
+4274518,pre-DN-VNC,BAmv12_dor,left,,0.2712,0.718,0.0107,inhibitory
+10880408,pre-DN-VNC,BLP34,left,,0.7011,0.1226,0.1763,excitatory
+15668309,MB-FBN,DPMpl12,left,,0.1274,0.8404,0.0322,inhibitory
+10411574,DN-VNC,CM4-vm,left,,0.9618,0.038,0.0002,excitatory
+13743125,MB-FBN,CM13_med,left,,0.5859,0.392,0.0221,excitatory
+14319185,LHN,DPMm1,left,,0.1624,0.2706,0.567,modulatory
+5856647,pre-DN-VNC,CM13_lat,right,,0.0042,0.0369,0.9589,modulatory
+20139548,DN-SEZ,CM4-dm,left,,0.4212,0.5785,0.0003,inhibitory
+15512404,pre-DN-VNC,DALcm12-v,left,,0.9553,0.0216,0.0231,excitatory
+7058243,MB-FFN,DALcm12-v,left,,0.2021,0.797,0.0009,inhibitory
+16327998,pre-DN-VNC,DALv3,left,,0.0036,0.0043,0.992,modulatory
+9072560,unlabeled,ni-neurons MB,right,,0.0069,0.993,1e-04,inhibitory
+12598741,pre-DN-VNC,CPe,left,,0.9706,0.0271,0.0024,excitatory
+16851577,DN-VNC,DALd,left,,0.9968,0.0031,1e-04,excitatory
+4381129,MBIN,unk ventral  2,left,,0.0022,0.0068,0.991,modulatory
+17359101,DN-SEZ,BAmas12_ven,left,,0.9342,0.0656,0.0002,excitatory
+16709072,pre-DN-VNC,BAmd1,right,,0.0021,0.0031,0.9948,modulatory
+5934511,MB-FBN,CM13_med,right,,0.0034,0.9964,0.0002,inhibitory
+12726582,KC,MBNB A,left,excitatory,0.9997,0.0002,0.0,excitatory
+9251793,MB-FBN,DALv23,left,excitatory,0.042,0.9576,0.0004,inhibitory
+7025831,pre-DN-VNC,DALcm12-v,left,,0.8886,0.111,0.0004,excitatory
+10728333,DN-VNC,DPMm1,left,excitatory,0.9999,1e-04,0.0,excitatory
+9808022,sensory,unk,left,,0.9997,0.0002,0.0,excitatory
+858479,DN-SEZ,BAmas12_dor,right,,0.9315,0.0684,0.0002,excitatory
+17658602,pre-DN-VNC,BLP12,right,,0.6859,0.3136,0.0006,excitatory
+1961182,pre-DN-VNC,CPd,left,,0.5841,0.4084,0.0075,excitatory
+19166349,pre-DN-VNC,BAla12,left,,0.5078,0.4919,0.0003,excitatory
+16340977,DN-SEZ,DPMpm1,left,,0.1432,0.855,0.0017,inhibitory
+18305433,DN-VNC,BAmv12_ven,left,,0.9977,0.0023,0.0,excitatory
+16985194,PN-somato,BLVp2,left,,0.9838,0.0162,1e-04,excitatory
+16433696,pre-DN-SEZ,BLAl,left,,0.0222,0.9776,0.0002,inhibitory
+17360014,unlabeled,DPLal1-3,left,,0.994,0.006,1e-04,excitatory
+16848587,pre-DN-VNC,DALl1,left,,0.0815,0.033,0.8855,modulatory
+16361363,pre-DN-SEZ,DAMd23,left,,0.0044,0.9931,0.0024,inhibitory
+3945246,LN,DAMv12_lat,left,,0.0032,0.9966,0.0002,inhibitory
+17177103,MB-FFN,DAMd23,left,,0.0544,0.8888,0.0568,inhibitory
+3944626,DN-SEZ,DPMpm1,left,,0.1801,0.8195,0.0004,inhibitory
+17729335,pre-DN-VNC,BLP12,left,,0.9917,0.0082,1e-04,excitatory
+10885466,pre-DN-VNC,BLAvm post,left,,0.024,0.09,0.886,modulatory
+5690425,DN-VNC,CPf,left,,0.999,0.0009,0.0,excitatory
+5763407,DN-VNC,BLVp2,left,,0.9914,0.0085,1e-04,excitatory
+1980134,DN-VNC,CPf,left,,0.999,0.001,0.0,excitatory
+15588711,DN-VNC,BLVp2,left,,0.9987,0.0012,0.0,excitatory
+10893103,PN-somato,BLAv12_ant,left,,0.2573,0.7407,0.002,inhibitory
+15519213,CN,DALcm12-v,left,,0.0893,0.9105,0.0003,inhibitory
+17588623,unlabeled,BLAv12_ant,right,,0.0352,0.9641,0.0007,inhibitory
+10842047,pre-DN-SEZ,CPa,left,,0.4685,0.5304,0.0011,inhibitory
+15608953,pre-DN-VNC,DPLl,left,,0.3195,0.3144,0.366,modulatory
+18023286,pre-DN-VNC,CM13_med,left,,0.0481,0.9517,0.0002,inhibitory
+16007457,unlabeled,unk,left,,0.0591,0.9406,0.0002,inhibitory
+16884085,unlabeled,DPLl,right,,0.3623,0.6369,0.0008,inhibitory
+14451162,unlabeled,DPLl,left,,0.0067,0.9932,1e-04,inhibitory
+14995061,unlabeled,BLAvm ant,left,,0.1993,0.8004,0.0003,inhibitory
+11934261,unlabeled,DPlal1-3_ant,left,,0.1669,0.8328,0.0003,inhibitory
+19268007,unlabeled,DPMm1,left,,0.9347,0.0202,0.045,excitatory
+18099401,unlabeled,CM4-dm,left,,0.1247,0.8749,0.0003,inhibitory
+14753815,pre-DN-VNC,DALl1,right,,0.154,0.0319,0.8141,modulatory
+17176808,MB-FFN,BAla12,left,,0.004,0.9959,1e-04,inhibitory
+10281116,MB-FFN,DAMv12_lat,left,,0.0091,0.9904,0.0005,inhibitory
+17087885,DN-SEZ,DPMm1,left,,0.0171,0.9828,0.0002,inhibitory
+17359501,DN-VNC,BAmd2_v,left,,0.9271,0.0727,0.0002,excitatory
+9177218,pre-DN-VNC,CPf,right,,0.9974,0.0025,1e-04,excitatory
+16468935,pre-DN-VNC,TRdl post,left,,0.0021,0.0041,0.9938,modulatory
+9971209,LN,BLD5/6,left,,0.0056,0.9941,0.0003,inhibitory
+5712849,unlabeled,BLVa34,left,,0.1523,0.8473,0.0003,inhibitory
+18566501,LHN,DPlal1-3_ant,left,,0.0653,0.934,0.0007,inhibitory
+8047280,DN-VNC,CPf,left,,0.9991,0.0008,0.0,excitatory
+10716080,DN-VNC,DPMm1,left,,0.9987,0.0012,1e-04,excitatory
+3595837,DN-VNC,DPMm1,right,,0.999,0.0009,0.0,excitatory
+10728323,DN-SEZ,DPMm1,left,,0.6207,0.379,0.0003,excitatory
+17728922,DN-SEZ,BLAv12_post,left,,0.0354,0.9451,0.0195,inhibitory
+3486867,DN-SEZ,BAmas12_dor,left,,0.0125,0.9874,1e-04,inhibitory
+14519756,pre-DN-VNC,DPLl,left,,0.5,0.4379,0.0621,excitatory
+18111410,pre-DN-VNC,BLAv12_ant,left,,0.0864,0.5787,0.3349,inhibitory
+10797407,pre-DN-VNC,DALl1,left,,0.3521,0.6235,0.0244,inhibitory
+5657004,pre-DN-VNC,BLAv12_ant,left,,0.0865,0.0638,0.8497,modulatory
+5764924,DN-SEZ,BLVp1,left,,0.0064,0.9935,1e-04,inhibitory
+15577444,unlabeled,CPe,left,,0.9508,0.0455,0.0037,excitatory
+10527147,DN-SEZ,CPe,left,,0.0529,0.9469,0.0002,inhibitory
+4422289,LHN,BLAl,left,,0.0276,0.0166,0.9558,modulatory
+3060480,pre-DN-VNC,DPLl,left,,0.2216,0.7779,0.0005,inhibitory
+5754346,DN-VNC,BLVp2,left,,0.3673,0.6323,0.0004,inhibitory
+17732270,DN-VNC,CM4-dm,left,,0.9996,0.0004,0.0,excitatory
+17047087,LHN,DPLam,left,,0.9668,0.0134,0.0198,excitatory
+10842099,pre-DN-VNC,DALl1,left,,0.1275,0.0257,0.8468,modulatory
+16096934,pre-DN-SEZ,DPLm2,left,,0.0272,0.9727,0.0002,inhibitory
+15576292,pre-DN-SEZ,CPd,left,,0.1121,0.8877,0.0003,inhibitory
+3946569,LHN,BLAd-vm,left,,0.1348,0.8649,0.0003,inhibitory
+16636860,pre-DN-VNC,DPLl,left,,0.3206,0.6791,0.0003,inhibitory
+10400440,CN,CM4-vm,left,,0.1208,0.8789,0.0003,inhibitory
+17379372,LHN,unk,right,,0.0017,0.0035,0.9948,modulatory
+15365184,DN-VNC,CPd,left,,0.9991,0.0009,0.0,excitatory
+8689674,MBIN,DPLd,left,,0.0023,0.0133,0.9843,modulatory
+15548844,DN-VNC,DALcm12-v,right,,0.9924,0.0074,1e-04,excitatory
+6154200,DN-VNC,DALd,right,,0.9994,0.0006,0.0,excitatory
+14756440,pre-DN-VNC,DALv1,right,,0.9774,0.0225,1e-04,excitatory
+5108525,ascending,unk,right,,0.0069,0.993,1e-04,inhibitory
+4555763,ascending,unk,left,,0.0098,0.99,0.0002,inhibitory
+8755914,DN-VNC,CPf,left,,0.999,0.0009,0.0,excitatory
+17654967,pre-DN-VNC,BLP12,right,,0.9997,0.0002,0.0,excitatory
+10915553,DN-VNC,CM4-dm,left,,0.9995,0.0005,0.0,excitatory
+5503982,pre-DN-VNC,BLVa_t,right,,0.9966,0.0034,1e-04,excitatory
+17326213,unlabeled,BLVa34,right,,0.0733,0.9264,0.0003,inhibitory
+3199456,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+4116174,DN-SEZ,BAmv3,right,,0.0064,0.9784,0.0152,inhibitory
+7901791,MBIN,CPc,left,modulatory,0.0087,0.0017,0.9896,modulatory
+9006142,CN,DALcm12-v,left,,0.022,0.9778,0.0002,inhibitory
+12398622,MB-FBN,BLAd-vl,left,,0.2949,0.7046,0.0005,inhibitory
+12475432,MBIN,CPc,left,,0.002,0.0027,0.9953,modulatory
+12424940,unlabeled,CPc,left,,0.0038,0.0144,0.9818,modulatory
+16475849,MB-FBN,DPMpm2,left,,0.0336,0.3732,0.5933,modulatory
+9048462,MB-FFN,CPb,left,,0.9995,0.0005,1e-04,excitatory
+5169587,unlabeled,DALcm12-m,left,,0.0412,0.1061,0.8527,modulatory
+8539175,CN,BAmd1,right,,0.1131,0.8852,0.0017,inhibitory
+3945225,PN,DAMv12_med,left,,0.2137,0.786,0.0003,inhibitory
+10059655,DN-SEZ,unk,right,,0.0043,0.9955,0.0002,inhibitory
+14328512,unlabeled,unk,right,,0.0149,0.9847,0.0004,inhibitory
+12928099,CN,BAmd1,right,,0.0114,0.9884,0.0002,inhibitory
+9072237,PN-somato,DALv23,left,,0.0182,0.9817,0.0002,inhibitory
+6182848,PN-somato,DALcl12-v,right,,0.0051,0.9948,1e-04,inhibitory
+10627239,pre-DN-VNC,DPLl,right,,0.9114,0.0265,0.0621,excitatory
+16848497,MB-FFN,BLAvm post,left,,0.0909,0.9081,0.001,inhibitory
+15023806,unlabeled,DPLam,left,,0.982,0.0178,1e-04,excitatory
+16630479,unlabeled,BLAvm post,left,,0.0044,0.9954,0.0002,inhibitory
+7388340,pre-DN-SEZ,BLAl,left,,0.3501,0.645,0.0048,inhibitory
+12667895,PN-somato,DPLp,left,,0.2448,0.7548,0.0005,inhibitory
+16799939,CN,DPLp,left,,0.0462,0.9536,0.0002,inhibitory
+5679304,MB-FFN,CPa,left,,0.0163,0.9836,1e-04,inhibitory
+9527333,MB-FBN,DPLam,left,excitatory,0.0349,0.9646,0.0005,inhibitory
+6494382,LHN,DPLp,left,,0.1228,0.8767,0.0005,inhibitory
+17732085,LHN,DPlal1-3_ant,left,,0.0748,0.925,0.0002,inhibitory
+4664256,PN-somato,BLVa34,left,,0.0317,0.9681,0.0002,inhibitory
+3044500,DN-SEZ,DPMl_ant_ven,left,,0.0077,0.965,0.0273,inhibitory
+12509506,unlabeled,BLAl,left,,0.556,0.4437,0.0004,excitatory
+19395500,unlabeled,DPlal1-3_med,left,,0.0167,0.9831,0.0002,inhibitory
+17732737,unlabeled,DPMl,left,,0.2456,0.7541,0.0004,inhibitory
+18501001,pre-DN-VNC,unk,left,,0.0463,0.9536,0.0002,inhibitory
+5902352,pre-DN-VNC,CM4-dm,left,,0.0243,0.0896,0.8862,modulatory
+17102002,DN-VNC,DPMl_ant_ven,left,,0.9991,0.0008,0.0,excitatory
+10921106,DN-VNC,CM4-dm,left,,0.9915,0.0084,1e-04,excitatory
+11217208,DN-SEZ,DPMl,left,,0.0076,0.9922,1e-04,inhibitory
+10781924,pre-DN-VNC,BAla34,right,,0.0022,0.003,0.9948,modulatory
+15897280,DN-VNC,DPMm1,left,,0.9992,0.0008,0.0,excitatory
+8566140,pre-DN-VNC,DPMm1,right,,0.9922,0.0047,0.0032,excitatory
+15573396,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15574231,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+14914182,pre-DN-SEZ,unk,right,,0.987,0.0127,0.0003,excitatory
+7982324,DN-SEZ,CPf,right,,0.8795,0.1202,0.0003,excitatory
+2663649,unlabeled,DPMl12_post,right,,0.0095,0.9904,1e-04,inhibitory
+5601924,RGN,unk,right,,0.8129,0.1867,0.0003,excitatory
+2138427,RGN,unk,left,,0.4744,0.5252,0.0004,inhibitory
+5038703,RGN,unk,right,,0.9312,0.0686,0.0002,excitatory
+9583435,MB-FFN,ni-neurons 2 MB,right,,0.212,0.7447,0.0433,inhibitory
+2355126,RGN,Dilp,right,,0.1007,0.899,0.0003,inhibitory
+2357110,RGN,Dilp,right,,0.0311,0.9687,0.0002,inhibitory
+3598000,DN-VNC,DPMm1,right,,0.9995,0.0004,0.0,excitatory
+3158123,LHN,DPLc_ant_lat,left,,0.0817,0.263,0.6554,modulatory
+15202263,RGN,Dilp,right,,0.1474,0.8523,0.0004,inhibitory
+17415439,pre-DN-SEZ,DPLc_ant_lat,right,,0.747,0.1432,0.1098,excitatory
+6061068,unlabeled,DPLc_post_lat,right,,0.0452,0.9545,0.0003,inhibitory
+2283495,RGN,Dilp,right,,0.0389,0.9609,0.0002,inhibitory
+3276003,pre-DN-VNC,DPLc_post_lat,right,,0.0463,0.9535,0.0002,inhibitory
+2369444,LHN,DPLd,left,,0.0256,0.0231,0.9513,modulatory
+3158085,pre-DN-VNC,DPLc_post_lat,right,,0.1151,0.8846,0.0003,inhibitory
+15225589,LHN,DPLc_ant_lat,right,,0.6858,0.0479,0.2663,excitatory
+3561724,RGN,Dilp,right,,0.2073,0.7923,0.0004,inhibitory
+2142817,pre-DN-SEZ,DPLc_ant_lat,left,,0.0167,0.983,0.0002,inhibitory
+5996485,DN-SEZ,DPMpl12,right,,0.0045,0.9954,1e-04,inhibitory
+13405613,unlabeled,DPLc_post_lat,right,,0.0127,0.9872,1e-04,inhibitory
+2935173,LHN,BLAd-vm,right,,0.0578,0.942,0.0002,inhibitory
+16303262,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+10119916,LHN,DPLd,right,,0.1536,0.0167,0.8297,modulatory
+17414715,LN,OLP,left,excitatory,0.0123,0.9873,0.0003,inhibitory
+10241716,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+12425856,PN,BAlp_ant,left,,0.9991,0.0009,0.0,excitatory
+2206279,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+8118929,PN,BLAd-OL,left,,0.9996,0.0004,0.0,excitatory
+7483922,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+8340950,PN,BLAd-OL,left,excitatory,0.9999,1e-04,0.0,excitatory
+9567051,PN,BLAd-OL,left,excitatory,0.9999,1e-04,0.0,excitatory
+7952981,PN,BLAd-OL,left,excitatory,0.9999,1e-04,0.0,excitatory
+8111135,PN,BLAd-OL,left,excitatory,0.9999,0.0,0.0,excitatory
+7480731,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+9940382,PN,OLP,left,excitatory,0.9997,0.0003,0.0,excitatory
+2209091,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+2216187,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+7694589,LN,BLAd-OL,left,,0.9631,0.0368,1e-04,excitatory
+16087799,PN,BLAd-OL,left,,0.9994,0.0006,0.0,excitatory
+2216445,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+2215622,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+10937355,ascending,unk,right,,0.035,0.9648,0.0002,inhibitory
+2204467,PN,BLAd-OL,left,,0.9995,0.0005,0.0,excitatory
+2216131,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+2215247,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+2215447,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+4721538,LHN,BLAd-OL,left,,0.1464,0.0165,0.8371,modulatory
+8398900,unlabeled,unk,left,inhibitory,0.8491,0.1502,0.0007,excitatory
+2784471,ascending,unk,right,,0.982,0.0179,1e-04,excitatory
+8644484,ascending,unk,left,,0.1632,0.8366,0.0002,inhibitory
+8198913,ascending,unk,right,,0.8773,0.1223,0.0004,excitatory
+19271710,LN,DAMv12_lat,right,,0.0085,0.9909,0.0006,inhibitory
+2260755,RGN,Dilp,right,,0.3829,0.6167,0.0004,inhibitory
+3793681,PN,DAMv12_med,right,,0.9985,0.0015,1e-04,excitatory
+3538129,PN,unk ventral  4,right,,0.9292,0.0139,0.0569,excitatory
+3729504,PN,DAMv12_lat,right,,0.9983,0.0017,0.0,excitatory
+10351681,MB-FFN,DAMv12_lat,right,,0.0054,0.9944,0.0002,inhibitory
+3157405,MB-FBN,DPMpl12,left,,0.0028,0.997,1e-04,inhibitory
+2456826,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+2340336,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+13535380,RGN,Dilp,right,,0.2827,0.7169,0.0004,inhibitory
+13793212,RGN,Dilp,right,,0.3051,0.6944,0.0004,inhibitory
+12479019,PN,BAmas12_dor,left,,0.556,0.4434,0.0006,excitatory
+12273754,PN-somato,BLAvm ant,left,,0.4849,0.5146,0.0005,inhibitory
+15586914,unlabeled,BLVp1,left,,0.8464,0.1534,0.0003,excitatory
+6633635,PN-somato,DPLal1-3,left,,0.113,0.8865,0.0005,inhibitory
+16472086,PN-somato,BLAv12_post,left,,0.0076,0.0364,0.956,modulatory
+9481869,PN-somato,DALl1,left,,0.3997,0.5999,0.0004,inhibitory
+11756023,unlabeled,BLP12,left,,0.9827,0.0172,1e-04,excitatory
+9508724,PN-somato,BLAv12_ant,left,,0.2542,0.6426,0.1032,inhibitory
+16059078,PN-somato,BLVa12,left,,0.9909,0.009,1e-04,excitatory
+5118060,LHN,BLAv12_post,left,,0.0043,0.0095,0.9862,modulatory
+17729161,unlabeled,BLAd,left,,0.1804,0.8192,0.0003,inhibitory
+11719626,PN-somato,BLP12,left,,0.1729,0.8268,0.0003,inhibitory
+8529400,pre-DN-VNC,BLAvm post,left,,0.9386,0.0578,0.0036,excitatory
+19102929,PN-somato,BLAv12_lat,left,,0.9476,0.0522,0.0002,excitatory
+16595001,PN-somato,BLP12,left,,0.9987,0.0013,0.0,excitatory
+16561660,DN-VNC,DPMpm1,left,,0.9992,0.0008,0.0,excitatory
+15686444,pre-DN-VNC,DPlal1-3_med,left,,0.4379,0.495,0.0671,inhibitory
+19051762,pre-DN-VNC,BLAd-vm,left,,0.7487,0.251,0.0003,excitatory
+16014607,unlabeled,BLAd,left,,0.0962,0.9035,0.0003,inhibitory
+3414508,DN-SEZ,unk,left,,0.009,0.9904,0.0006,inhibitory
+5993001,DN-SEZ,DPMl12_post,right,,0.0202,0.9796,0.0002,inhibitory
+8005609,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+15717736,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15574508,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+16045758,unlabeled,BLP12,left,,0.0666,0.9331,0.0002,inhibitory
+2379544,unlabeled,BLP12,left,,0.4956,0.504,0.0004,inhibitory
+4785242,LN,DPLm2,left,,0.006,0.9938,1e-04,inhibitory
+2379529,LHN,BLP34,left,,0.9976,0.0023,0.0,excitatory
+2979675,pre-DN-VNC,DPLam,left,,0.9976,0.0024,0.0,excitatory
+10658673,unlabeled,DPLc_post_int,left,,0.0107,0.9892,1e-04,inhibitory
+14461238,LHN,BLP12,left,,0.0865,0.9124,0.0011,inhibitory
+21133456,unlabeled,BLVa12,left,,0.9765,0.0234,1e-04,excitatory
+3819859,unlabeled,BLP34,left,,0.8107,0.1889,0.0003,excitatory
+10345590,pre-DN-SEZ,BLAl,left,,0.0179,0.9819,0.0002,inhibitory
+15253921,MBON,CPd,left,,0.0179,0.982,0.0002,inhibitory
+15563553,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+13580849,DN-SEZ,DPMpl12,right,,0.0114,0.9884,1e-04,inhibitory
+10865025,DN-SEZ,BAmv3,left,,0.0107,0.9155,0.0738,inhibitory
+16457812,PN,BAlc post,right,,0.9981,0.001,0.0008,excitatory
+15652529,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+17884299,PN,BAlc post,right,,0.9993,0.0005,0.0002,excitatory
+15548107,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+15574199,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+13535387,RGN,Dilp,right,,0.1766,0.823,0.0004,inhibitory
+2852273,RGN,Dilp,right,,0.1262,0.8734,0.0003,inhibitory
+9748269,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15562137,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+11637003,PN,DAMv12_lat,right,,0.998,0.002,1e-04,excitatory
+4598109,MBON,CPd,right,,0.0902,0.9095,0.0003,inhibitory
+16297403,PN,BAmas12_ven,right,,0.9996,0.0004,0.0,excitatory
+4247099,LN,BAmv3,right,inhibitory,0.0782,0.9213,0.0004,inhibitory
+14517691,DN-SEZ,BAmas12_ven,right,,0.0626,0.937,0.0003,inhibitory
+15541944,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+2439134,LHN,BLAd-vm,left,,0.2255,0.3333,0.4412,modulatory
+4398543,CN,DPLl,left,,0.0233,0.9766,1e-04,inhibitory
+9747418,LHN,unk,left,,0.3964,0.2689,0.3347,excitatory
+16089743,LHN,DPLm2,left,,0.1482,0.2264,0.6254,modulatory
+9207332,LHN,DPLl,left,,0.0234,0.9764,0.0002,inhibitory
+16098538,LHN,DPLm2,left,,0.0181,0.9818,1e-04,inhibitory
+4926999,LN,BLVa12,left,,0.8622,0.1375,0.0003,excitatory
+12300089,unlabeled,DPLd,left,,0.0239,0.9759,0.0002,inhibitory
+2439150,LHN,DPLc_post_lat,left,,0.1033,0.8965,0.0002,inhibitory
+4780707,LHN,DPLp,left,,0.0419,0.9568,0.0012,inhibitory
+2439067,LHN,BLAvm post,left,,0.0306,0.0146,0.9548,modulatory
+17696578,LHN,DPLc_post_int,left,,0.0484,0.9514,0.0002,inhibitory
+3946432,LHN,BLAd-vm,left,,0.0348,0.965,0.0002,inhibitory
+3820148,LN,DPLc_ant_lat,left,,0.0018,0.998,0.0002,inhibitory
+2438653,pre-DN-VNC,DPLp,left,,0.6356,0.0715,0.2929,excitatory
+4379508,LHN,BLDc,left,,0.019,0.9759,0.0051,inhibitory
+12840470,unlabeled,DPMpm1,left,,0.7966,0.1936,0.0098,excitatory
+9983417,pre-DN-VNC,unk,left,,0.0444,0.3066,0.649,modulatory
+8177199,LHN,CM4-dm,right,modulatory,0.0288,0.0974,0.8738,modulatory
+8262372,KC,MBNB C,left,excitatory,0.9999,1e-04,0.0,excitatory
+11123016,unlabeled,DPMm2,left,,0.1656,0.834,0.0004,inhibitory
+16428373,pre-DN-VNC,DPLc_post_med,left,,0.284,0.7157,0.0003,inhibitory
+6494274,LHN,BLDd,left,,0.0832,0.9108,0.006,inhibitory
+11193510,LHN,BLVa34,left,,0.0151,0.9847,1e-04,inhibitory
+3054101,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+2612527,PN,BAmv3,left,,0.869,0.1279,0.0031,excitatory
+15690093,sensory,unk,left,,0.9997,0.0002,0.0,excitatory
+3709977,PN,unk,left,,0.4246,0.0258,0.5496,modulatory
+12000033,DN-SEZ,BAmas12_ven,left,,0.1468,0.8529,0.0004,inhibitory
+2568465,PN,BAlp4,left,,0.9926,0.0067,0.0007,excitatory
+17732791,DN-SEZ,BAmas12_ven,left,,0.9861,0.0138,1e-04,excitatory
+8877795,LN,unk ventral  4,left,,0.0033,0.9965,1e-04,inhibitory
+7934904,PN,unk,left,excitatory,0.1289,0.0143,0.8568,modulatory
+15718981,pre-DN-VNC,BAla34,left,,0.8306,0.1371,0.0323,excitatory
+17355745,DN-SEZ,BAla12,left,,0.0051,0.9948,1e-04,inhibitory
+3498479,DN-SEZ,unk,right,,0.0049,0.9945,0.0006,inhibitory
+10329208,RGN,Dilp,left,,0.0077,0.9922,1e-04,inhibitory
+7557604,pre-DN-VNC,DPLc_post_lat,left,,0.0158,0.984,1e-04,inhibitory
+3945394,PN,DAMv12_lat,left,,0.9921,0.0078,1e-04,excitatory
+4506509,RGN,Dilp,left,,0.0353,0.9645,0.0002,inhibitory
+4279887,LHN,unk,left,,0.7339,0.2572,0.0089,excitatory
+5476653,pre-DN-SEZ,BAmas12_dor,right,,0.1836,0.816,0.0004,inhibitory
+15586536,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+16434842,RGN,BLDc,right,,0.0374,0.9624,0.0002,inhibitory
+11874130,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15533421,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+19054481,DN-SEZ,DPMm1,left,,0.7201,0.2796,0.0003,excitatory
+18720819,unlabeled,BLP12,right,,0.0093,0.9905,0.0002,inhibitory
+3021609,pre-DN-VNC,DPMm2,right,,0.0032,0.0414,0.9554,modulatory
+13411525,CN,DPMm1,right,,0.9686,0.0313,1e-04,excitatory
+8981761,LHN,DPLc5,right,,0.2624,0.7363,0.0013,inhibitory
+12422147,pre-DN-SEZ,BLP12,right,,0.5763,0.4233,0.0004,excitatory
+19092010,pre-DN-VNC,unk ventral,right,,0.0162,0.9806,0.0032,inhibitory
+15481779,pre-DN-VNC,DPLc_post_med,right,,0.1306,0.8604,0.009,inhibitory
+17639784,CN,CM13_lat,left,,0.2393,0.7429,0.0177,inhibitory
+16685117,pre-DN-VNC,unk ventral,right,,0.0107,0.048,0.9413,modulatory
+20316708,pre-DN-VNC,unk ventral,left,,0.9994,0.0005,0.0,excitatory
+17746794,unlabeled,BLP12,left,,0.0052,0.9946,1e-04,inhibitory
+17755491,pre-DN-VNC,DAMd23,right,,0.2244,0.7752,0.0004,inhibitory
+17379298,DN-VNC,CM4-dm,right,,0.9994,0.0005,0.0,excitatory
+16714214,pre-DN-VNC,DAMd23,right,,0.1399,0.8596,0.0006,inhibitory
+12031406,pre-DN-VNC,DPMm2,right,,0.0143,0.0524,0.9333,modulatory
+17980698,unlabeled,DPLc_post_int,right,,0.0067,0.9932,1e-04,inhibitory
+8741619,DN-VNC,CPf,right,,0.9991,0.0008,0.0,excitatory
+902877,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15398730,MBON,BAmd2_d,left,,0.0107,0.9892,0.0002,inhibitory
+14000746,MB-FBN,DALcm12-m,left,inhibitory,0.0264,0.9735,1e-04,inhibitory
+902038,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+2552701,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15615877,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15620432,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+3827211,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+8198513,LN,BAlc ant,right,inhibitory,0.028,0.9699,0.002,inhibitory
+8244723,PN,BAmv3,right,excitatory,0.9991,0.0009,0.0,excitatory
+10831005,LN,unk,right,inhibitory,0.0143,0.9854,0.0003,inhibitory
+16158918,DN-SEZ,BAla12,right,,0.0056,0.9943,1e-04,inhibitory
+8198416,LN,BAlc ant,right,inhibitory,0.0301,0.9679,0.002,inhibitory
+7600311,LN,BAla12,right,inhibitory,0.0119,0.988,1e-04,inhibitory
+8243455,PN,BAmv3,right,excitatory,0.9998,0.0002,0.0,excitatory
+14154154,pre-DN-SEZ,unk,right,,0.9476,0.0522,0.0003,excitatory
+13674287,pre-DN-VNC,BAla34,right,,0.0683,0.0139,0.9178,modulatory
+8198238,LN,BAlc ant,right,inhibitory,0.0155,0.9842,0.0003,inhibitory
+16515871,PN,BAla12,right,,0.3576,0.6419,0.0005,inhibitory
+10382686,LHN,CM4-dm,left,,0.7956,0.1894,0.015,excitatory
+14333495,LHN,DPLp,left,,0.3075,0.6137,0.0788,inhibitory
+11782821,LN,DPMpl12,left,,0.0048,0.995,0.0003,inhibitory
+16223537,MBON,unk,left,excitatory,0.1161,0.8827,0.0012,inhibitory
+12839441,LHN,BLVa12,left,,0.478,0.0203,0.5017,modulatory
+11257084,LHN,CPc,left,,0.0105,0.0049,0.9846,modulatory
+17147698,MBON,BLVa34,left,inhibitory,0.0207,0.9791,0.0003,inhibitory
+9421292,LHN,unk,left,,0.9693,0.0305,0.0002,excitatory
+11004239,LHN,DPMpl12,left,,0.0353,0.0484,0.9163,modulatory
+12476851,LHN,BLP34,left,,0.1282,0.8537,0.0182,inhibitory
+4311586,PN,BAmd2_v,right,,0.0364,0.0448,0.9188,modulatory
+8037197,LN,BLVa12,left,,0.5742,0.4252,0.0006,excitatory
+8423405,LHN,unk,left,,0.0702,0.9292,0.0006,inhibitory
+2568522,PN,BAmd2_v,right,,0.1383,0.2226,0.6391,modulatory
+4680995,LHN,BLAv12_post,left,,0.0814,0.356,0.5626,modulatory
+10543751,CN,DPMpl12,left,,0.0048,0.995,1e-04,inhibitory
+17150791,MB-FBN,BLAv12_ant,left,,0.0813,0.9182,0.0005,inhibitory
+3609202,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+4154421,PN,BAla12,left,,0.0858,0.914,0.0003,inhibitory
+8293958,PN,BAmv3,left,,0.9896,0.0099,0.0004,excitatory
+4260935,PN,BAlc post,left,,0.9956,0.0031,0.0014,excitatory
+4108016,PN,BAla12,left,,0.2765,0.7231,0.0004,inhibitory
+17473163,DN-VNC,DPMl_ant_dor,left,,0.9991,0.0009,1e-04,excitatory
+3944330,DN-SEZ,BAmd2_v,left,,0.0044,0.9955,1e-04,inhibitory
+4700182,unlabeled,unk,right,,0.118,0.8817,0.0003,inhibitory
+5559657,DN-SEZ,BAmas12_ven,right,,0.2266,0.7731,0.0003,inhibitory
+13836327,CN,BAmd2_v,right,,0.0051,0.9948,1e-04,inhibitory
+11639192,DN-SEZ,unk,left,,0.0067,0.9929,0.0004,inhibitory
+10339991,CN,DPMpm1,right,,0.9567,0.0431,0.0002,excitatory
+13411445,pre-DN-VNC,DPMm1,right,,0.9927,0.0059,0.0015,excitatory
+14077179,MB-FBN,DPMl_ant_dor,right,,0.1573,0.842,0.0007,inhibitory
+2648254,DN-SEZ,DPMpm1,right,,0.7047,0.2949,0.0003,excitatory
+14656798,pre-DN-VNC,BAlp_ant,right,,0.0209,0.0058,0.9733,modulatory
+3046503,RGN,Dilp,left,,0.0292,0.9706,0.0002,inhibitory
+3928522,RGN,BLDc,left,,0.0206,0.9792,0.0002,inhibitory
+13950464,PN-somato,DAMv12_med,right,,0.0083,0.9916,1e-04,inhibitory
+7130033,DN-SEZ,DPMpl12,left,,0.0026,0.9973,1e-04,inhibitory
+9408003,unlabeled,DPLc_post_lat,left,,0.012,0.9879,0.0002,inhibitory
+2597151,pre-DN-VNC,DPLc_post_lat,left,,0.025,0.9748,0.0002,inhibitory
+9372642,RGN,BLDc,left,,0.0114,0.9885,0.0002,inhibitory
+12299621,LHN,DPLc_ant_lat,left,,0.0045,0.0047,0.9908,modulatory
+15618614,CN,BAmv12_dor,right,,0.1154,0.8843,0.0003,inhibitory
+15588691,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+4119387,PN,BAlc post,right,,0.9739,0.0183,0.0078,excitatory
+7563413,LN,BAlc post,right,,0.8791,0.1207,0.0002,excitatory
+15732485,pre-DN-SEZ,BAmv12_dor,right,,0.9815,0.0184,1e-04,excitatory
+19156025,pre-DN-VNC,BAmv12_dor,right,,0.9834,0.0165,1e-04,excitatory
+8007556,MB-FFN,unk,right,,0.6275,0.29,0.0825,excitatory
+6219781,LN,BAlc post,right,,0.689,0.3107,0.0004,excitatory
+15556081,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+869360,DN-SEZ,BAmas12_ven,right,,0.9685,0.0314,1e-04,excitatory
+2610744,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+7939890,LN,BAlc ant,left,inhibitory,0.015,0.9847,0.0003,inhibitory
+7939979,LN,BAlc ant,left,inhibitory,0.0146,0.9852,0.0003,inhibitory
+16795524,PN,unk,right,,0.0128,0.0083,0.979,modulatory
+3450442,PN,BAlp4,left,,0.9919,0.0069,0.0011,excitatory
+7941642,LN,BAlc ant,left,inhibitory,0.0225,0.9757,0.0018,inhibitory
+8704079,PN,BAlp4,left,,0.996,0.0037,0.0003,excitatory
+2611805,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+7865696,PN,BAmv3,left,excitatory,0.9975,0.0024,0.0,excitatory
+8274021,LN,BAla12,left,inhibitory,0.0097,0.99,0.0003,inhibitory
+7865767,PN,BAmv3,left,excitatory,0.9998,0.0002,0.0,excitatory
+9288827,unlabeled,DPLm1,right,,0.0077,0.9919,0.0004,inhibitory
+12293334,unlabeled,DPLc_post_lat,left,,0.0147,0.9851,1e-04,inhibitory
+9503428,unlabeled,CM4-dm,left,,0.0174,0.9824,0.0002,inhibitory
+9842000,RGN,BLDc,right,,0.0484,0.9514,0.0003,inhibitory
+6554358,DN-SEZ,DPMpl12,right,,0.0033,0.9966,1e-04,inhibitory
+10728318,DN-VNC,DPMm1,left,,0.9994,0.0005,0.0,excitatory
+9503203,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+3556191,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+14437742,DN-SEZ,BAla12,left,,0.0053,0.9946,1e-04,inhibitory
+14756000,PN,BAla34,left,,0.9994,0.0005,0.0,excitatory
+17062823,DN-SEZ,BAmas12_ven,left,,0.946,0.0538,0.0002,excitatory
+13167025,DN-SEZ,BAmas12_ven,right,,0.9761,0.0238,1e-04,excitatory
+16340998,MB-FFN,unk,left,,0.0692,0.927,0.0038,inhibitory
+9068024,pre-DN-VNC,DALcl12-v,right,,0.0232,0.0809,0.8959,modulatory
+5516552,MB-FBN,BAla12,right,,0.028,0.9718,0.0002,inhibitory
+17336347,PN-somato,CM13_lat,right,,0.8929,0.1066,0.0005,excitatory
+15668497,unlabeled,DALcl12-v,right,,0.0038,0.9961,1e-04,inhibitory
+4201020,PN-somato,unk,right,,0.5334,0.4418,0.0248,excitatory
+11717001,PN-somato,BLP12,left,,0.6517,0.3479,0.0004,excitatory
+21220994,PN-somato,BLAv12_post,left,,0.0252,0.9746,0.0002,inhibitory
+2910892,PN-somato,BLAd,left,,0.8573,0.1425,0.0002,excitatory
+5755261,PN-somato,BLP34,left,,0.6703,0.3294,0.0004,excitatory
+10714526,PN-somato,DPLal1-3,left,,0.198,0.8016,0.0003,inhibitory
+2652641,unlabeled,BLVa_t,left,,0.9972,0.0027,0.0,excitatory
+5744502,unlabeled,BLP34,left,,0.9178,0.082,0.0002,excitatory
+5744058,PN-somato,BLP34,left,,0.2387,0.7609,0.0004,inhibitory
+9739780,pre-DN-SEZ,unk,left,,0.4527,0.547,0.0004,inhibitory
+11084320,pre-DN-VNC,BLAvm post,left,,0.1448,0.0643,0.7909,modulatory
+5767836,unlabeled,unk,left,,0.9958,0.0041,0.0,excitatory
+17729020,PN-somato,BLAv12_ant,left,,0.2092,0.7904,0.0004,inhibitory
+15668869,PN-somato,BLAv12_ant,right,,0.5625,0.4353,0.0022,excitatory
+9822593,pre-DN-VNC,BLAvm post,left,,0.0173,0.007,0.9757,modulatory
+16059134,pre-DN-VNC,BLVa12,left,,0.9958,0.0041,1e-04,excitatory
+16485518,PN-somato,BLAd,left,,0.6014,0.3983,0.0004,excitatory
+4663875,pre-DN-VNC,unk,left,,0.0224,0.012,0.9656,modulatory
+17351780,DN-SEZ,DPMm1,right,,0.9549,0.0449,0.0002,excitatory
+17359133,DN-SEZ,BAmas12_ven,left,,0.9521,0.0477,0.0002,excitatory
+15714639,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+4061049,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+12178825,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15639294,DN-VNC,CPe,left,,0.9957,0.0043,1e-04,excitatory
+5638694,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+2670619,DN-SEZ,CM4-vm,right,,0.0072,0.9927,1e-04,inhibitory
+16057212,DN-SEZ,BAmas12_dor,right,,0.2374,0.7622,0.0003,inhibitory
+16586265,DN-SEZ,BAla34,right,,0.1063,0.8934,0.0003,inhibitory
+5186461,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+12073881,sensory,unk,left,,0.9997,0.0002,0.0,excitatory
+11934107,PN,BAlc post,left,,0.9992,0.0007,1e-04,excitatory
+15686512,sensory,unk,left,,0.9997,0.0002,0.0,excitatory
+3712893,PN,unk,left,,0.0379,0.009,0.9531,modulatory
+17435678,MB-FFN,unk,right,,0.4408,0.5587,0.0005,inhibitory
+16961482,PN-somato,DALv1,left,,0.5236,0.4759,0.0005,excitatory
+11717020,unlabeled,BLP12,left,,0.9994,0.0006,0.0,excitatory
+16485079,LN,BLVa12,right,,0.9775,0.0197,0.0028,excitatory
+4635057,LHN,BLVa34,left,,0.0328,0.967,0.0002,inhibitory
+4493199,PN,BAmv3,left,excitatory,0.9998,1e-04,0.0,excitatory
+4665186,LN,BLVa12,left,,0.3845,0.6149,0.0006,inhibitory
+5453333,LHN,BLAv12_lat,left,,0.0536,0.9208,0.0256,inhibitory
+9291938,LHN,BLVa12,right,,0.996,0.0039,1e-04,excitatory
+17360593,LHN,DPLm2,right,,0.1291,0.8706,0.0004,inhibitory
+8307514,LHN,DPLl,right,,0.02,0.9564,0.0236,inhibitory
+2776773,LN,BLAd-vl,right,,0.0114,0.9885,1e-04,inhibitory
+2935198,LN,DPLm2,right,,0.0087,0.9912,1e-04,inhibitory
+4127707,LHN,BLP34,right,,0.4541,0.5454,0.0005,inhibitory
+4523803,RGN,Dilp,left,,0.0355,0.9643,0.0002,inhibitory
+16444544,LHN,DPLc5,left,,0.0296,0.9701,0.0002,inhibitory
+10427055,LHN,CM13_lat,left,,0.3454,0.5411,0.1135,inhibitory
+2988292,pre-DN-VNC,DPlal1-3_med,left,,0.1059,0.8935,0.0007,inhibitory
+17952967,LHN,CM4-dm,right,,0.0037,0.0075,0.9889,modulatory
+8582134,LHN,BLAl,left,,0.4876,0.5116,0.0008,inhibitory
+17361757,LHN,BLAl,left,,0.0852,0.7135,0.2013,inhibitory
+10875625,LHN,CM13_med,left,,0.0064,0.0084,0.9852,modulatory
+3182103,pre-DN-SEZ,BLDc,right,,0.2482,0.7514,0.0004,inhibitory
+2846555,PN-somato,BLP34,right,,0.8117,0.1879,0.0003,excitatory
+15655801,pre-DN-VNC,unk,right,,0.8754,0.0357,0.0889,excitatory
+5946241,PN-somato,BLAv12_lat,right,,0.6781,0.0871,0.2349,excitatory
+8544824,unlabeled,BLP34,right,,0.7835,0.2161,0.0003,excitatory
+7422595,unlabeled,DPLam,right,,0.9905,0.0094,1e-04,excitatory
+3815483,LHN,BLP34,right,,0.4758,0.5238,0.0004,inhibitory
+13038489,LHN,BLVa12,right,,0.9951,0.0037,0.0012,excitatory
+17913032,pre-DN-VNC,BLAd-vm,right,,0.4733,0.5263,0.0004,inhibitory
+9800178,LN,BLAd-vl,right,,0.0146,0.9853,0.0002,inhibitory
+2914206,LHN,DPLc_ant_lat,right,,0.1034,0.8897,0.0069,inhibitory
+7688300,pre-DN-VNC,CPbl,right,,0.3226,0.107,0.5704,modulatory
+5890323,RGN,ncc_d,right,,0.3854,0.6141,0.0005,inhibitory
+3930411,LHN,BLVa12,right,,0.9967,0.0032,1e-04,excitatory
+9241349,PN-somato,unk,right,,0.8952,0.1041,0.0007,excitatory
+17165621,PN-somato,BLAvm post,left,,0.1413,0.8582,0.0005,inhibitory
+8193545,unlabeled,BLP34,right,,0.0364,0.9633,0.0002,inhibitory
+16316973,DN-SEZ,BAmas12_dor,right,,0.14,0.8597,0.0003,inhibitory
+2881070,PN-somato,BLDc,right,,0.0872,0.9125,0.0004,inhibitory
+10287315,unlabeled,DALv1,right,,0.2116,0.7881,0.0003,inhibitory
+5730322,pre-DN-VNC,BAmv12_ven,right,,0.9977,0.0023,1e-04,excitatory
+9507904,PN-somato,BLVa_t,right,,0.2035,0.796,0.0005,inhibitory
+5585799,LHN,DPLm1,right,,0.975,0.0188,0.0062,excitatory
+17360225,pre-DN-VNC,DALv1,right,,0.1108,0.8889,0.0003,inhibitory
+8970595,PN-somato,BLVp2,right,,0.1478,0.8518,0.0004,inhibitory
+12882179,unlabeled,BLVa_t,right,,0.3003,0.6993,0.0004,inhibitory
+15676016,pre-DN-VNC,DPlal1-3_ant,left,,0.8963,0.0265,0.0772,excitatory
+3166745,unlabeled,unk,right,,0.2997,0.6999,0.0004,inhibitory
+17105977,PN-somato,BLVp2,left,,0.1621,0.8376,0.0003,inhibitory
+17223685,DN-VNC,DPMpm1,left,,0.8735,0.1262,0.0002,excitatory
+8942413,PN-somato,BLVa34,right,,0.7948,0.2048,0.0003,excitatory
+13841523,pre-DN-VNC,BLAv12_lat,right,,0.7481,0.2516,0.0003,excitatory
+4127911,unlabeled,BLP34,right,,0.9665,0.0334,0.0002,excitatory
+17360030,unlabeled,DPlal1-3_ant,left,,0.9968,0.0032,0.0,excitatory
+8954310,unlabeled,BLP12,right,,0.9959,0.0041,1e-04,excitatory
+10683313,PN-somato,BLP12,right,,0.5148,0.4847,0.0005,excitatory
+8812078,LN,BLAd-vm,right,,0.0204,0.9794,0.0002,inhibitory
+2920061,LN,DPLc_ant_lat,right,,0.0018,0.998,0.0002,inhibitory
+4102413,LN,BLP34,right,,0.0071,0.9926,0.0002,inhibitory
+2920554,LN,DPLc_ant_lat,right,,0.0019,0.998,1e-04,inhibitory
+9792178,LN,DPLc_ant_lat,left,,0.0017,0.998,0.0003,inhibitory
+18292832,LHN,BLP12,right,,0.0209,0.9789,0.0003,inhibitory
+15656826,unlabeled,unk,right,,0.0775,0.6597,0.2628,inhibitory
+15096548,pre-DN-VNC,BLAv12_lat,left,,0.581,0.4186,0.0004,excitatory
+20730780,PN-somato,BLAv12_ant,left,,0.0218,0.978,0.0002,inhibitory
+20981321,unlabeled,BLAv12_lat,left,,0.1625,0.8372,0.0003,inhibitory
+10922020,LHN,BLDd,left,,0.5277,0.0846,0.3878,excitatory
+8138616,LHN,DPLc_ant_lat,right,,0.0762,0.9233,0.0005,inhibitory
+17913185,unlabeled,BLP34,right,,0.8552,0.1444,0.0003,excitatory
+2921933,LN,BLVa12,right,,0.6266,0.373,0.0004,excitatory
+4229950,KC,MBNB C,right,excitatory,0.9999,1e-04,0.0,excitatory
+10293348,LHN,BLP12,right,,0.8741,0.1254,0.0005,excitatory
+8310955,LHN,DPLl,right,,0.9211,0.0474,0.0315,excitatory
+9275210,LN,BLVa34,right,,0.0044,0.9955,1e-04,inhibitory
+21664445,LN,BLVa12,right,,0.9829,0.0169,1e-04,excitatory
+3664102,KC,MBNB C,right,excitatory,0.9999,1e-04,0.0,excitatory
+7424178,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+10340880,LHN,DPLm2,right,,0.1476,0.4954,0.357,inhibitory
+15605657,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+5704424,unlabeled,unk,left,,0.2388,0.7605,0.0007,inhibitory
+17430685,unlabeled,BLVp1,left,,0.2477,0.7518,0.0006,inhibitory
+17464168,PN-somato,BLP12,left,,0.9968,0.0032,0.0,excitatory
+17897298,unlabeled,BLVa_t,right,,0.5698,0.4298,0.0004,excitatory
+4620453,LN,BAlp4,right,,0.046,0.9538,0.0002,inhibitory
+9291437,LHN,DPMpm2,right,,0.007,0.0054,0.9876,modulatory
+9808146,LN,BLVa34,right,,0.005,0.9949,1e-04,inhibitory
+10827212,unlabeled,DPLd,right,,0.6239,0.3744,0.0016,excitatory
+10682411,unlabeled,BLP12,right,,0.0506,0.9492,0.0002,inhibitory
+17671375,pre-DN-SEZ,BLVa12,right,,0.9954,0.0045,1e-04,excitatory
+8813113,LHN,BLAd-vm,right,,0.4332,0.5661,0.0007,inhibitory
+8305958,LHN,DPLl,right,,0.1064,0.8927,0.0009,inhibitory
+6133702,unlabeled,DPLc_post_lat,right,,0.1049,0.8947,0.0004,inhibitory
+11826171,LHN,DPLl,right,,0.7036,0.276,0.0205,excitatory
+8310087,LHN,DPLl,right,,0.0308,0.1107,0.8586,modulatory
+11210000,LHN,BLVa12,right,,0.6268,0.0233,0.3499,excitatory
+10681487,unlabeled,BLP12,right,,0.0629,0.9368,0.0002,inhibitory
+13045287,unlabeled,DPLc_post_int,right,,0.0505,0.9494,0.0002,inhibitory
+8670503,LHN,DPLm2,right,,0.0909,0.9089,0.0003,inhibitory
+2932028,LHN,DPLp,right,,0.2508,0.7478,0.0014,inhibitory
+8842220,LHN,BLAd-vm,right,,0.5825,0.4169,0.0007,excitatory
+17756162,pre-DN-SEZ,DPLc_post_lat,right,,0.0296,0.9702,0.0002,inhibitory
+7971031,LHN,BLVa34,right,,0.0153,0.9845,0.0002,inhibitory
+9291474,LN,BAlp4,right,,0.0472,0.9526,0.0002,inhibitory
+3794023,LHN,BLDc,right,,0.0733,0.9263,0.0003,inhibitory
+15605987,LHN,BLAv12_post,right,,0.0121,0.0442,0.9437,modulatory
+17671219,LN,BLVa12,right,,0.3433,0.656,0.0006,inhibitory
+4099900,LHN,BLAd-vl,right,,0.7281,0.1699,0.1019,excitatory
+10944822,unlabeled,DPLc_post_lat,right,,0.7361,0.2635,0.0004,excitatory
+5869204,RGN,ncc_d,right,,0.2393,0.7603,0.0004,inhibitory
+12704360,RGN,ncc_d,right,,0.259,0.7406,0.0004,inhibitory
+17937123,unlabeled,DPLm1,right,,0.0192,0.9806,0.0002,inhibitory
+11605567,pre-DN-SEZ,DPLc_post_lat,right,,0.0327,0.967,0.0002,inhibitory
+20536322,pre-DN-SEZ,DPLc_post_lat,right,,0.3631,0.6366,0.0003,inhibitory
+3765728,unlabeled,DPLc_post_lat,right,,0.0702,0.9295,0.0003,inhibitory
+15568333,CN,DPMpm2,right,,0.0338,0.9615,0.0048,inhibitory
+9841469,PN,DAMv12_med,right,,0.9962,0.0038,1e-04,excitatory
+6591182,LN,DAMv12_med,left,inhibitory,0.0192,0.9806,0.0003,inhibitory
+9015745,MB-FFN,ni-neurons 2 MB,left,,0.3048,0.5307,0.1645,inhibitory
+14981128,unlabeled,ni-neurons 2 MB,left,,0.6599,0.3397,0.0004,excitatory
+17641913,LHN,DPLm2,left,,0.0087,0.9911,1e-04,inhibitory
+11946903,PN-somato,DAMv12_lat,right,,0.1433,0.8563,0.0005,inhibitory
+9800031,unlabeled,DPLc_post_int,left,,0.0093,0.9906,1e-04,inhibitory
+8814922,MB-FBN,BLAd-vl,right,,0.1502,0.8494,0.0004,inhibitory
+20370716,unlabeled,DPLm2,right,,0.0142,0.9856,1e-04,inhibitory
+11851588,LHN,DPLc_post_lat,right,,0.0537,0.946,0.0002,inhibitory
+5976168,DN-SEZ,DPMpl12,right,,0.0028,0.9971,1e-04,inhibitory
+7594047,MB-FBN,CPd,right,,0.0316,0.968,0.0004,inhibitory
+13863331,MB-FBN,DPLc_post_lat,right,,0.1481,0.8514,0.0005,inhibitory
+10684539,unlabeled,BLP12,right,,0.1042,0.8955,0.0003,inhibitory
+13206239,LHN,BLDc,left,,0.5534,0.382,0.0646,excitatory
+9078240,pre-DN-VNC,CPbl,left,,0.1038,0.8796,0.0167,inhibitory
+17423412,LHN,BLVa12,left,,0.998,0.0018,1e-04,excitatory
+12364717,pre-DN-SEZ,BLVa_t,left,,0.0963,0.8857,0.018,inhibitory
+15638742,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15594123,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+8227502,DN-SEZ,DPMpl12,right,,0.0223,0.9775,0.0002,inhibitory
+4391978,PN,BAmv3,right,,0.933,0.0658,0.0012,excitatory
+16051878,pre-DN-SEZ,BLVa12,left,,0.9968,0.0025,0.0007,excitatory
+10540188,unlabeled,unk,left,,0.0674,0.93,0.0026,inhibitory
+12138418,LHN,DPLl,left,,0.0125,0.1754,0.812,modulatory
+19611917,LHN,DPLc_ant_lat,left,,0.0067,0.992,0.0013,inhibitory
+10934438,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+4324898,PN,BAla34,right,,0.9955,0.0044,1e-04,excitatory
+18630153,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+3756659,PN,BAlc post,right,,0.9982,0.0013,0.0005,excitatory
+9761454,DN-SEZ,CPf,right,,0.6377,0.3616,0.0007,excitatory
+17019327,CN,DPMpm1,right,,0.6024,0.3873,0.0103,excitatory
+17058350,unlabeled,DPLc_post_lat,right,,0.0419,0.9575,0.0006,inhibitory
+9287906,MB-FBN,DPLm1,right,,0.0441,0.9555,0.0003,inhibitory
+11528017,MB-FBN,DPLl,right,,0.1743,0.8251,0.0006,inhibitory
+11409587,CN,DPMpm1,left,,0.1569,0.8249,0.0181,inhibitory
+16848475,MB-FBN,CPd,left,,0.4235,0.4991,0.0774,inhibitory
+15566333,CN,DPMpm2,left,,0.0186,0.9678,0.0136,inhibitory
+16181377,LHN,DPLc_post_int,right,,0.1411,0.5453,0.3136,inhibitory
+17013169,LHN,CPb,right,,0.2,0.0215,0.7785,modulatory
+17013073,MBON,CPbl,right,,0.0056,0.9941,0.0003,inhibitory
+16691937,MB-FBN,DALcm12-v,right,,0.007,0.9928,0.0002,inhibitory
+11889676,MB-FBN,BAmd1,right,,0.5989,0.3959,0.0052,excitatory
+12049797,unlabeled,CPc,right,,0.0052,0.0163,0.9785,modulatory
+3793760,PN-somato,CPd,right,,0.6385,0.3296,0.0319,excitatory
+3814175,LHN,BLAd-vl,right,,0.6934,0.2704,0.0362,excitatory
+7840791,MBON,CPc,right,excitatory,0.062,0.9375,0.0005,inhibitory
+8075484,LN,DAMv12_lat,right,,0.0061,0.9938,1e-04,inhibitory
+4473922,MB-FBN,DALcm12-m,right,,0.0096,0.9896,0.0008,inhibitory
+17165711,MB-FBN,DPMpl12,right,,0.076,0.923,0.001,inhibitory
+15480928,MB-FBN,DALcm12-m,right,,0.0454,0.9544,0.0003,inhibitory
+9585013,LHN,DPMpl12,right,,0.0435,0.0256,0.9309,modulatory
+16339645,CN,DPLc5,right,,0.0891,0.9096,0.0013,inhibitory
+13365464,CN,DPMm1,right,,0.9865,0.0133,0.0002,excitatory
+3945756,pre-DN-VNC,DPMm1,left,,0.0455,0.0091,0.9454,modulatory
+13652117,DN-VNC,DPMl_ant_ven,right,,0.9982,0.0018,1e-04,excitatory
+3027876,DN-SEZ,DPMpm1,right,,0.8249,0.174,0.001,excitatory
+9077224,pre-DN-VNC,ni-neurons MB,right,,0.0341,0.9432,0.0227,inhibitory
+19091931,MB-FFN,ni-neurons MB,right,,0.03,0.9698,0.0002,inhibitory
+8572353,pre-DN-VNC,DPMm1,right,,0.9366,0.0134,0.0501,excitatory
+10872426,pre-DN-VNC,DPMm1,left,,0.7697,0.0269,0.2034,excitatory
+14127447,MB-FFN,DPLam,right,,0.9646,0.0121,0.0233,excitatory
+14754777,pre-DN-VNC,DALv1,right,,0.0507,0.0217,0.9276,modulatory
+16571210,DN-VNC,DPMl_ant_dor,right,,0.9966,0.0033,1e-04,excitatory
+15724175,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15717935,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+3032520,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15724385,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+5091874,MB-FBN,DPLm1,left,,0.0545,0.9452,0.0003,inhibitory
+9424902,DN-SEZ,DPMpm1,left,,0.0346,0.965,0.0004,inhibitory
+11018254,MB-FBN,DALcm12-m,left,,0.0184,0.9814,0.0002,inhibitory
+3926438,RGN,ncc_d,left,,0.2962,0.7034,0.0004,inhibitory
+10323628,PN,DAMd23,left,,0.9454,0.0467,0.0079,excitatory
+12299704,pre-DN-SEZ,CPd,left,,0.0338,0.9659,0.0003,inhibitory
+2966602,MB-FBN,DPLd,left,,0.1208,0.8773,0.0019,inhibitory
+16464284,CN,CPf,left,,0.9092,0.0905,0.0003,excitatory
+13422280,DN-VNC,CPe,left,,0.9989,0.0011,0.0,excitatory
+13645610,DN-SEZ,DPMl_ant_ven,right,,0.0231,0.9767,0.0002,inhibitory
+13749806,DN-VNC,DPMl_ant_dor,left,,0.9968,0.003,1e-04,excitatory
+17360042,unlabeled,DPlal1-3_ant,left,,0.2548,0.7449,0.0003,inhibitory
+17354392,pre-DN-SEZ,DPlal1-3_med,left,,0.0951,0.9007,0.0042,inhibitory
+15639216,pre-DN-SEZ,DPlal1-3_ant,left,,0.3975,0.5808,0.0217,inhibitory
+9348984,pre-DN-VNC,BLVa34,left,,0.2744,0.7252,0.0004,inhibitory
+17360076,pre-DN-VNC,DPlal1-3_ant,left,,0.9987,0.0011,0.0002,excitatory
+3058132,pre-DN-VNC,unk,right,,0.2523,0.0229,0.7248,modulatory
+8687096,pre-DN-VNC,DPlal1-3_lat,left,,0.0845,0.0486,0.8669,modulatory
+14338439,PN-somato,BLAd,left,,0.2813,0.7183,0.0004,inhibitory
+9488991,LHN,DPLm1,left,,0.4269,0.1723,0.4009,excitatory
+16544712,pre-DN-VNC,BAmv12_ven,left,,0.9836,0.0162,1e-04,excitatory
+20343986,PN-somato,BLAd,left,,0.8542,0.1456,0.0003,excitatory
+17729410,PN-somato,BLVa34,left,,0.0824,0.9173,0.0003,inhibitory
+15746421,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15595950,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+16131474,LHN,DPLm1,right,,0.9922,0.0074,0.0004,excitatory
+11184236,PN,BAlc post,right,,0.9996,0.0003,0.0,excitatory
+6220384,PN,BAlc post,right,,0.9997,0.0003,0.0,excitatory
+17355872,DN-SEZ,BAla34,right,,0.8697,0.1301,0.0002,excitatory
+8069432,PN,BAmd1,left,,0.0223,0.0129,0.9648,modulatory
+14434314,LHN,unk,left,,0.0034,0.0152,0.9814,modulatory
+12299805,unlabeled,DPLam,left,,0.9265,0.0732,0.0003,excitatory
+13858824,PN,BAmv3,right,,0.9995,0.0005,0.0,excitatory
+16799809,unlabeled,BLAvm ant,left,,0.0103,0.9895,0.0003,inhibitory
+4393026,LHN,DPLm1,left,,0.9191,0.0802,0.0007,excitatory
+3061422,unlabeled,DALl1,left,,0.1524,0.8469,0.0006,inhibitory
+2979486,LHN,DPLd,left,,0.0319,0.0153,0.9528,modulatory
+12356747,MB-FFN,BLVa_t,left,,0.0807,0.919,0.0003,inhibitory
+17360010,pre-DN-VNC,DPlal1-3_ant,left,,0.0107,0.0175,0.9718,modulatory
+15615042,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15639020,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15615589,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+8349454,PN,unk,left,,0.0142,0.0071,0.9787,modulatory
+3814635,PN,BAlp_ant,right,,0.9873,0.0124,0.0003,excitatory
+15736147,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+13789482,PN,unk,right,,0.9919,0.0075,0.0007,excitatory
+4327684,PN,BAlc post,right,,0.9849,0.014,0.0011,excitatory
+9750356,DN-SEZ,BAmas12_ven,right,,0.3494,0.6502,0.0004,inhibitory
+5247102,LN,BAla12,right,inhibitory,0.0093,0.9904,0.0003,inhibitory
+3806573,LN,BAla12,right,inhibitory,0.0191,0.9806,0.0003,inhibitory
+17360070,unlabeled,DPlal1-3_ant,left,,0.9362,0.0631,0.0007,excitatory
+15639331,pre-DN-SEZ,unk,right,,0.8929,0.0855,0.0216,excitatory
+13369670,LHN,BLAd-vl,right,,0.5809,0.3868,0.0323,excitatory
+15606918,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15615475,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+18679889,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+19857573,MB-FFN,BLVa_t,right,,0.1973,0.8024,0.0003,inhibitory
+17107661,MB-FFN,BAla12,right,,0.0381,0.9616,0.0003,inhibitory
+17326218,PN-somato,BLVa34,right,,0.0438,0.9559,0.0003,inhibitory
+17378475,unlabeled,DPlal1-3_lat,right,,0.921,0.0788,0.0002,excitatory
+15638932,pre-DN-VNC,unk,right,,0.8837,0.058,0.0583,excitatory
+17295912,MBIN,DPLd,left,,0.0015,0.0047,0.9938,modulatory
+3180681,pre-DN-SEZ,BLVp1,right,,0.5799,0.4198,0.0003,excitatory
+15636411,unlabeled,unk,right,,0.9202,0.079,0.0008,excitatory
+17541953,PN-somato,BLAv12_ant,right,,0.5502,0.4492,0.0006,excitatory
+4101295,LN,DPLp,right,,0.0086,0.9913,1e-04,inhibitory
+7421507,MB-FFN,DPLam,right,,0.9709,0.0279,0.0012,excitatory
+13986583,LHN,BLDd,right,,0.6795,0.3139,0.0065,excitatory
+8253413,PN,BAmv3,right,excitatory,0.9995,0.0004,0.0,excitatory
+10809383,MB-FBN,BAmd1,left,,0.0094,0.9848,0.0058,inhibitory
+16318521,PN,BAla12,right,,0.1617,0.8363,0.002,inhibitory
+15636958,pre-DN-SEZ,DPlal1-3_ant,right,,0.5682,0.4309,0.001,excitatory
+16260741,LHN,DPLc_post_int,right,,0.4904,0.5077,0.0019,inhibitory
+15640548,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15656223,unlabeled,unk,right,,0.9852,0.0146,0.0003,excitatory
+15638968,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+3122533,unlabeled,BLDc,right,,0.6829,0.3167,0.0004,excitatory
+15645825,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+3123905,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+5975584,unlabeled,unk,right,,0.0214,0.9784,0.0002,inhibitory
+16676038,DN-SEZ,DPMl_ant_ven,left,,0.0074,0.9925,1e-04,inhibitory
+8413543,unlabeled,BLP12,right,,0.9983,0.0017,0.0,excitatory
+16666673,pre-DN-VNC,BLVa_t,right,,0.9996,0.0004,0.0,excitatory
+13849557,pre-DN-VNC,BAlc post,left,modulatory,0.013,0.0175,0.9695,modulatory
+15641926,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+11838242,PN,BAlc post,right,,0.9998,0.0002,0.0,excitatory
+15639171,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+17654617,PN,BLAvm ant,right,,0.9139,0.0368,0.0493,excitatory
+15531033,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15633329,unlabeled,unk,right,,0.2222,0.7728,0.005,inhibitory
+18341449,unlabeled,BLVa12,right,,0.9885,0.0114,1e-04,excitatory
+3167039,unlabeled,BLVa12,right,,0.9918,0.0081,1e-04,excitatory
+9565674,pre-DN-VNC,unk,right,,0.6576,0.3415,0.0008,excitatory
+5835815,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+7891312,KC,MBNB A,right,excitatory,0.9999,0.0,0.0,excitatory
+7616956,MBIN,CPc,right,modulatory,0.0056,0.0017,0.9927,modulatory
+9531722,KC,MBNB C,right,excitatory,0.9999,1e-04,0.0,excitatory
+4230749,MBON,DALv23,right,inhibitory,0.0083,0.9914,0.0003,inhibitory
+5835799,KC,MBNB A,right,excitatory,1.0,0.0,0.0,excitatory
+8509987,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+7802210,MBON,DAMd1,left,inhibitory,0.0116,0.9882,0.0002,inhibitory
+7057894,MBIN,DALcm12-m,left,modulatory,0.0174,0.0048,0.9778,modulatory
+4414184,MBIN,DALcm12-m,right,modulatory,0.0061,0.0017,0.9922,modulatory
+8246750,PN,BAmv3,right,excitatory,0.9998,0.0002,0.0,excitatory
+7868195,KC,MBNB B,right,excitatory,1.0,0.0,0.0,excitatory
+16850888,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+5836181,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+5836206,KC,MBNB A,right,excitatory,1.0,0.0,0.0,excitatory
+9897223,KC,MBNB B,right,excitatory,0.9999,1e-04,0.0,excitatory
+8245014,PN,BAmv3,right,excitatory,0.9998,0.0002,0.0,excitatory
+10259967,KC,MBNB B,right,excitatory,0.9999,1e-04,0.0,excitatory
+4241192,KC,MBNB D,right,excitatory,1.0,0.0,0.0,excitatory
+3497901,KC,MBNB B,right,excitatory,1.0,0.0,0.0,excitatory
+11813287,KC,MBNB B,right,excitatory,0.9999,0.0,0.0,excitatory
+11279244,PN,BAmv3,right,excitatory,0.9997,0.0003,0.0,excitatory
+9556700,KC,MBNB A,right,excitatory,0.9999,0.0,0.0,excitatory
+8891315,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+17806341,LHN,BLAv12_post,right,,0.4695,0.5278,0.0027,inhibitory
+19010160,DN-VNC,CPf,right,,0.9989,0.0011,0.0,excitatory
+8349553,LHN,BLVa_t,right,,0.3334,0.6328,0.0338,inhibitory
+21250110,ascending,unk,left,,0.0213,0.9786,0.0002,inhibitory
+7982307,DN-VNC,CPf,right,,0.9984,0.0016,0.0,excitatory
+19857577,pre-DN-VNC,BLVa_t,right,,0.9945,0.0053,0.0002,excitatory
+3694515,sensory,unk,left,excitatory,0.9999,0.0,0.0,excitatory
+3158543,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+6451332,PN,unk ventral  4,left,,0.2028,0.0277,0.7695,modulatory
+17324637,unlabeled,BLDc,right,,0.043,0.9566,0.0004,inhibitory
+13429045,LHN,DPLm2,right,,0.0143,0.9855,0.0002,inhibitory
+15632120,pre-DN-VNC,DPLl,right,,0.7379,0.0479,0.2142,excitatory
+10877689,unlabeled,BLVa12,right,,0.9878,0.0121,1e-04,excitatory
+3163105,unlabeled,BLVa12,right,,0.9932,0.0067,1e-04,excitatory
+9798791,MB-FFN,BLAvm post,right,,0.8598,0.1133,0.0268,excitatory
+13049485,pre-DN-SEZ,DPLm2,right,,0.1587,0.841,0.0003,inhibitory
+17278502,unlabeled,DPLl,right,,0.0478,0.9519,0.0003,inhibitory
+18302610,pre-DN-VNC,BLVa_t,right,,0.3122,0.6874,0.0004,inhibitory
+17980792,MB-FBN,CPd,right,,0.5427,0.3426,0.1147,excitatory
+9811608,LHN,BLVa_t,right,,0.911,0.0885,0.0004,excitatory
+3822523,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+5545085,PN-somato,BLDc,right,,0.9963,0.0036,1e-04,excitatory
+21590978,unlabeled,BLP12,right,,0.9941,0.0058,1e-04,excitatory
+21591037,pre-DN-VNC,BLP12,right,,0.9995,0.0005,0.0,excitatory
+21590962,unlabeled,BLP12,right,,0.9356,0.0642,0.0002,excitatory
+20443505,unlabeled,BLP34,right,,0.9981,0.0018,0.0,excitatory
+3235409,unlabeled,BLAv12_ant,right,,0.1363,0.8633,0.0003,inhibitory
+15829660,PN,BAla34,right,,0.9995,0.0005,0.0,excitatory
+4127944,unlabeled,BLP34,right,,0.9935,0.0064,1e-04,excitatory
+16341966,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+16341399,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+16433177,PN-somato,BLAv12_post,right,,0.0035,0.9963,0.0002,inhibitory
+3220616,ascending,unk,left,,0.7034,0.2964,0.0002,excitatory
+8542422,PN,BAmd1,right,,0.0262,0.014,0.9598,modulatory
+10958210,pre-DN-SEZ,BLVa34,left,,0.0108,0.9891,1e-04,inhibitory
+4636432,LN,BLVa34,left,,0.0066,0.9932,1e-04,inhibitory
+14818307,LHN,BLDc,left,,0.0054,0.9944,1e-04,inhibitory
+9853425,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+12612426,PN,BAmd2_v,left,,0.3175,0.5415,0.141,inhibitory
+17525174,LN,BLVa12,right,,0.7671,0.2323,0.0006,excitatory
+6218461,PN,BAlc post,right,,0.9987,0.0008,0.0005,excitatory
+11986594,PN,BAlc post,left,,0.9982,0.0014,0.0004,excitatory
+3844961,PN,BAlc post,right,,0.9985,0.001,0.0005,excitatory
+3932136,LHN,DPLl,right,,0.6379,0.3541,0.008,excitatory
+2842451,unlabeled,BLP12,right,,0.6136,0.386,0.0004,excitatory
+10739296,unlabeled,BLAv12_lat,right,,0.6843,0.3153,0.0004,excitatory
+10660512,unlabeled,BLDc,right,,0.2303,0.7693,0.0004,inhibitory
+16176721,unlabeled,BLVp1,right,,0.8382,0.1615,0.0003,excitatory
+5750884,PN-somato,BLP34,left,,0.277,0.7147,0.0083,inhibitory
+5708994,PN,unk,left,,0.9243,0.0727,0.0029,excitatory
+8932110,unlabeled,BLP12,right,,0.0965,0.9031,0.0004,inhibitory
+11645541,LN,DPLp,right,,0.0041,0.9957,1e-04,inhibitory
+17012001,unlabeled,BLAvm post,right,,0.0104,0.9895,1e-04,inhibitory
+15585114,pre-DN-SEZ,DPMpl12,right,,0.0097,0.9902,1e-04,inhibitory
+4346154,unlabeled,DALcm12-v,right,,0.0973,0.9023,0.0004,inhibitory
+12704069,MB-FBN,DPLd,right,,0.0886,0.9109,0.0005,inhibitory
+11788830,PN,BAlc post,right,,0.9854,0.0044,0.0101,excitatory
+17361566,unlabeled,BLAv12_ant,right,,0.9031,0.0966,0.0003,excitatory
+16283590,unlabeled,unk,left,,0.9788,0.0065,0.0147,excitatory
+8065380,unlabeled,BLAv12_ant,right,,0.0917,0.908,0.0003,inhibitory
+11050498,pre-DN-VNC,BLVp1,right,,0.9994,0.0005,1e-04,excitatory
+15723479,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+3050645,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15675901,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15689046,pre-DN-SEZ,DPLal1-3,left,,0.9473,0.052,0.0007,excitatory
+11909406,LN,DAMv12_med,right,,0.0034,0.9965,1e-04,inhibitory
+7530253,RGN,ncc_d,right,,0.9943,0.0056,1e-04,excitatory
+17176781,LN,DAMv12_med,right,inhibitory,0.0257,0.974,0.0003,inhibitory
+4227304,KC,MBNB B,right,excitatory,0.9999,0.0,0.0,excitatory
+9813188,KC,MBNB B,right,excitatory,1.0,0.0,0.0,excitatory
+3347834,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+8835968,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+4241237,MBON,DALcm12-m,right,inhibitory,0.019,0.9809,1e-04,inhibitory
+6703240,MBON,BAmd2_d,right,,0.0207,0.9791,0.0002,inhibitory
+7897469,MBON,BLAv12_post,right,,0.142,0.8574,0.0006,inhibitory
+3522293,KC,MBNB B,right,excitatory,1.0,0.0,0.0,excitatory
+10056280,KC,MBNB A,right,excitatory,0.9999,0.0,0.0,excitatory
+5019924,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+8094859,MBON,BLVa34,right,inhibitory,0.0245,0.9752,0.0002,inhibitory
+8066542,KC,MBNB D,right,excitatory,1.0,0.0,0.0,excitatory
+8712361,MB-FBN,BLAv12_ant,right,,0.1632,0.8362,0.0006,inhibitory
+13858797,LHN,DPLam,right,,0.9904,0.0086,0.001,excitatory
+10855798,pre-DN-VNC,DPLd,right,,0.9995,0.0004,0.0,excitatory
+3890028,MBIN,CPc,right,,0.0025,0.0023,0.9952,modulatory
+7840203,KC,MBNB B,right,excitatory,1.0,0.0,0.0,excitatory
+9641919,CN,DPLm2,right,,0.0169,0.9829,0.0002,inhibitory
+15732471,LHN,DPLd,right,,0.0598,0.9337,0.0064,inhibitory
+4103336,MB-FBN,BLAd-vl,right,,0.4125,0.5868,0.0007,inhibitory
+4884579,MBIN,DALcm12-m,right,modulatory,0.0207,0.0033,0.976,modulatory
+14083681,MB-FBN,DALcm12-m,right,,0.1483,0.8465,0.0052,inhibitory
+3707204,unlabeled,DPLl,right,,0.0595,0.9402,0.0003,inhibitory
+14077615,MB-FBN,BAmd2_d,right,,0.0071,0.9928,0.0002,inhibitory
+9237370,unlabeled,DPLm1,left,,0.0079,0.9919,0.0002,inhibitory
+9287199,unlabeled,unk,right,,0.0828,0.9161,0.001,inhibitory
+7962986,unlabeled,DPLl,right,,0.0175,0.9823,0.0002,inhibitory
+9039416,unlabeled,ni-neurons 2 MB,right,,0.4614,0.536,0.0026,inhibitory
+10343101,unlabeled,unk,right,,0.0089,0.9909,0.0002,inhibitory
+8248631,PN,BAmv3,right,excitatory,0.9997,0.0002,0.0,excitatory
+17591442,LN,BLVa12,right,,0.0874,0.9122,0.0003,inhibitory
+9294475,LHN,DPLc_post_lat,right,,0.478,0.5157,0.0063,inhibitory
+8254894,PN,BAmv3,right,,0.9996,0.0004,0.0,excitatory
+5971400,unlabeled,CPc,right,,0.0041,0.0079,0.9881,modulatory
+5382876,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+7569260,DN-VNC,CPf,right,,0.9996,0.0004,1e-04,excitatory
+2667061,CN,DPMpl12,right,,0.0142,0.9856,0.0002,inhibitory
+13046354,unlabeled,DPLm2,right,,0.0384,0.9614,0.0002,inhibitory
+3299214,MBON,DAMd1,right,inhibitory,0.0189,0.9808,0.0003,inhibitory
+15683275,LHN,DPLp,right,,0.1291,0.8687,0.0022,inhibitory
+4721087,unlabeled,BAmd2_d,right,,0.3272,0.6724,0.0004,inhibitory
+4515496,unlabeled,BAmv12_ven,right,,0.0464,0.9527,0.0009,inhibitory
+13358515,unlabeled,BLAl,right,,0.9974,0.0025,1e-04,excitatory
+16181130,unlabeled,DPMl_ant_ven,right,,0.2054,0.0518,0.7428,modulatory
+8711574,LHN,BLAv12_ant,right,,0.255,0.7059,0.0391,inhibitory
+8689148,MB-FFN,CPa,right,,0.0464,0.9534,0.0002,inhibitory
+17896997,LHN,BLDc,right,,0.2886,0.7109,0.0005,inhibitory
+17990556,pre-DN-SEZ,DPLam,right,,0.996,0.004,1e-04,excitatory
+7503199,PN,BAmv3,right,,0.8471,0.1509,0.002,excitatory
+9585145,LHN,DPLd,right,,0.5258,0.0234,0.4508,excitatory
+17847543,MB-FFN,BAla12,right,,0.0521,0.9476,0.0003,inhibitory
+13768622,unlabeled,BAla12,right,,0.0716,0.928,0.0004,inhibitory
+11261332,DN-SEZ,CPe,right,,0.4301,0.5694,0.0005,inhibitory
+4234016,MB-FFN,unk,right,,0.0417,0.9576,0.0007,inhibitory
+8565131,LHN,DPMm1,right,,0.7081,0.2645,0.0275,excitatory
+9806510,unlabeled,BLAl,right,,0.8286,0.171,0.0004,excitatory
+11605861,LHN,BLAl,right,,0.0697,0.0136,0.9167,modulatory
+15680043,unlabeled,BLVp1,left,,0.9996,0.0004,0.0,excitatory
+8840343,unlabeled,BLAl,right,,0.868,0.1316,0.0004,excitatory
+17729424,PN-somato,BLVa34,left,,0.7253,0.2744,0.0004,excitatory
+11291344,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+4195012,MBON,DALv23,right,inhibitory,0.0165,0.9833,1e-04,inhibitory
+9609048,KC,MBNB D,right,excitatory,0.9999,0.0,0.0,excitatory
+18598859,LN,DPMl34_ant,right,,0.0055,0.9944,1e-04,inhibitory
+2582391,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+8252067,PN,BAmv3,right,excitatory,0.9998,0.0002,0.0,excitatory
+11051276,LN,BAla12,right,inhibitory,0.0109,0.9888,0.0003,inhibitory
+3805641,LN,unk ventral  4,right,,0.0042,0.9957,1e-04,inhibitory
+8245692,PN,BAmv3,right,excitatory,0.9997,0.0002,0.0,excitatory
+3192952,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15508735,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+6611894,MBIN,DALcm12-m,right,modulatory,0.0157,0.0037,0.9806,modulatory
+9847388,KC,MBNB C,right,excitatory,0.9999,1e-04,0.0,excitatory
+3347708,KC,MBNB A,right,excitatory,1.0,0.0,0.0,excitatory
+9796812,KC,MBNB A,right,excitatory,1.0,0.0,0.0,excitatory
+16240569,MBIN,CPb,right,modulatory,0.0509,0.0022,0.9469,modulatory
+4514494,MB-FBN,BAmd2_d,right,,0.0855,0.9142,0.0003,inhibitory
+9074101,MBON,DAMd1,right,,0.0051,0.9948,1e-04,inhibitory
+16178283,MBON,DALcm12-v,right,,0.0073,0.9926,0.0002,inhibitory
+11524047,MBON,DALv23,right,inhibitory,0.0205,0.9793,0.0003,inhibitory
+4444354,KC,MBNB A,right,excitatory,1.0,0.0,0.0,excitatory
+4414163,MBIN,DALcm12-m,left,modulatory,0.0078,0.0015,0.9907,modulatory
+5836387,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+8068173,KC,MBNB C,right,excitatory,1.0,0.0,0.0,excitatory
+4230739,KC,MBNB A,right,excitatory,0.9999,1e-04,0.0,excitatory
+17420035,LHN,DPLm2,left,,0.156,0.8438,0.0003,inhibitory
+3410506,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+4354933,PN,BAmv3,left,excitatory,0.9998,0.0002,0.0,excitatory
+5291791,LN,BAla12,left,inhibitory,0.0352,0.9644,0.0004,inhibitory
+11543212,PN,unk,right,,0.3239,0.0262,0.6499,modulatory
+7982896,LHN,CM4-dm,left,modulatory,0.0287,0.7761,0.1953,inhibitory
+3592997,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+7198338,PN,BAmv3,left,excitatory,0.9998,0.0002,0.0,excitatory
+7527710,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+7843730,PN,BAmv3,left,excitatory,0.9991,0.0009,0.0,excitatory
+16621864,unlabeled,unk,right,,0.2728,0.7266,0.0006,inhibitory
+7394271,LN,BAmv3,left,inhibitory,0.0192,0.9805,0.0003,inhibitory
+3926669,RGN,DPLm2,left,,0.84,0.1598,0.0003,excitatory
+11389855,unlabeled,unk,left,,0.0986,0.8828,0.0187,inhibitory
+11329998,CN,unk,left,,0.0097,0.9901,0.0002,inhibitory
+17658672,pre-DN-VNC,BLVp1,right,,0.9948,0.0051,0.0,excitatory
+10663559,pre-DN-SEZ,BLAv12_lat,right,,0.4839,0.5157,0.0004,inhibitory
+16424131,DN-SEZ,BAmas12_ven,left,,0.6017,0.3979,0.0003,excitatory
+8273369,LN,BAmv3,left,inhibitory,0.0374,0.9623,0.0004,inhibitory
+8370111,PN,DAMd23,right,,0.9865,0.0053,0.0082,excitatory
+7542938,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+5956787,RGN,ncc_d,right,,0.8997,0.1,0.0002,excitatory
+3450751,PN,BAmd1,right,,0.9965,0.0013,0.0022,excitatory
+6791927,sensory,unk,left,excitatory,0.9999,0.0,0.0,excitatory
+16259595,PN,BAlc post,left,excitatory,0.9997,0.0002,0.0,excitatory
+15573450,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+3768025,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+17545695,pre-DN-SEZ,TRdl post,left,,0.7226,0.2769,0.0005,excitatory
+8399890,PN,BAmv3,left,excitatory,0.9996,0.0004,0.0,excitatory
+3465659,sensory,unk,left,excitatory,0.9999,0.0,0.0,excitatory
+7935088,PN,unk,right,excitatory,0.0824,0.0061,0.9115,modulatory
+3410499,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+3464773,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+3486381,PN,BAmv3,left,excitatory,0.9998,0.0002,0.0,excitatory
+3650600,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+6597872,LN,DAMv12_med,right,inhibitory,0.0178,0.9819,0.0003,inhibitory
+15556868,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15718275,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+13854190,pre-DN-SEZ,BAmas12_dor,left,,0.1634,0.8361,0.0005,inhibitory
+4453485,RGN,Dilp,left,,0.0402,0.9596,0.0002,inhibitory
+3639968,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+3608397,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+11013351,LN,DAMv12_med,left,,0.0033,0.9966,1e-04,inhibitory
+9428865,pre-DN-VNC,BAla34,left,,0.0755,0.0237,0.9008,modulatory
+10702736,CN,DPMpm2,left,,0.0364,0.9633,0.0003,inhibitory
+4188290,DN-VNC,DAMd23,left,,0.9979,0.002,1e-04,excitatory
+7053966,CN,DALcm12-m,left,,0.0025,0.9973,0.0002,inhibitory
+7838405,KC,MBNB C,right,excitatory,1.0,0.0,0.0,excitatory
+4598363,MBON,DALv23,right,inhibitory,0.0317,0.9682,1e-04,inhibitory
+3511996,sensory,unk,left,excitatory,0.9999,0.0,0.0,excitatory
+4983938,PN,BAmd2_v,left,,0.3646,0.2031,0.4322,modulatory
+8021456,PN,BAlp4,left,excitatory,0.9968,0.0032,0.0,excitatory
+6340439,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+7864823,PN,BAmv3,left,excitatory,0.9998,0.0002,0.0,excitatory
+16795838,PN,unk,left,,0.0075,0.0065,0.986,modulatory
+7107433,PN,BAmv3,left,excitatory,0.999,0.001,0.0,excitatory
+15573283,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+14342744,CN,BAmv12_dor,left,,0.0525,0.9473,0.0002,inhibitory
+7515491,PN,BAmv3,left,excitatory,0.9997,0.0003,0.0,excitatory
+12156009,PN,unk,left,,0.0724,0.0074,0.9202,modulatory
+4117305,KC,MBNB D,left,excitatory,0.9999,1e-04,0.0,excitatory
+17844900,LN,DPMl34_ant,left,,0.0042,0.9956,1e-04,inhibitory
+8118474,KC,MBNB C,left,excitatory,0.9999,1e-04,0.0,excitatory
+4985759,LN,BAlp4,left,,0.0352,0.9646,0.0002,inhibitory
+5289042,LHN,BLVa12,left,,0.9972,0.0027,1e-04,excitatory
+4391317,LHN,DPLl,left,,0.3805,0.4108,0.2087,inhibitory
+9445876,LN,BLP34,left,,0.0127,0.9869,0.0004,inhibitory
+4570270,LN,BLVa12,left,,0.0856,0.9141,0.0002,inhibitory
+5938794,LHN,DPLl,left,,0.2144,0.3853,0.4003,modulatory
+7916593,PN,BAmv3,left,excitatory,0.9999,1e-04,0.0,excitatory
+5322337,LN,BAlc post,left,,0.3476,0.6521,0.0003,inhibitory
+7719547,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+3896629,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+12336493,PN,BAmd2_v,right,,0.4935,0.4918,0.0148,excitatory
+3539170,DN-SEZ,BAla12,left,,0.0033,0.9966,1e-04,inhibitory
+3652587,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+5474852,LN,BLVa12,left,,0.0512,0.9485,0.0003,inhibitory
+16474159,LHN,DPMpm2,left,,0.2158,0.6749,0.1093,inhibitory
+12948470,LN,BLVa34,left,,0.0089,0.9909,1e-04,inhibitory
+11144258,LN,BLAd-vl,left,,0.0072,0.9927,1e-04,inhibitory
+12745771,LHN,DPLc_ant_lat,left,,0.0193,0.9779,0.0028,inhibitory
+7187384,KC,MBNB C,left,excitatory,0.9999,1e-04,0.0,excitatory
+3806652,DN-SEZ,BAla12,right,,0.008,0.9919,1e-04,inhibitory
+18142558,LHN,unk,right,,0.0069,0.0028,0.9903,modulatory
+16450562,unlabeled,DPMpm2,right,,0.1396,0.8601,0.0003,inhibitory
+11356523,pre-DN-SEZ,BLVa_t,right,,0.0126,0.9873,1e-04,inhibitory
+8847957,LHN,BLDc,right,,0.9485,0.0437,0.0078,excitatory
+5500958,DN-VNC,DPMpl12,right,,0.7795,0.2202,0.0004,excitatory
+10768709,pre-DN-SEZ,CPd,right,,0.6238,0.3495,0.0267,excitatory
+12122924,MB-FBN,unk,right,,0.0135,0.9852,0.0013,inhibitory
+10495502,unlabeled,DPMpm1,right,,0.6834,0.316,0.0006,excitatory
+11306294,pre-DN-VNC,DPMm1,right,,0.9956,0.0038,0.0006,excitatory
+3547397,sensory,unk,left,excitatory,0.9999,0.0,0.0,excitatory
+5507096,LHN,BLP12,right,,0.8634,0.1364,0.0003,excitatory
+5093516,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+7005145,DN-VNC,CPe,left,,0.9939,0.0061,1e-04,excitatory
+3564452,ascending,unk,right,,0.0536,0.9462,0.0002,inhibitory
+7582412,LN,BLAd-vl,left,,0.0082,0.9917,1e-04,inhibitory
+4607160,unlabeled,DPLm1,left,,0.04,0.9598,0.0002,inhibitory
+3571478,ascending,unk,left,,0.013,0.9869,1e-04,inhibitory
+2506050,MBIN,CPc,right,modulatory,0.0077,0.0016,0.9907,modulatory
+16720240,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+4235139,MBIN,BAmv12_ven,right,,0.0298,0.0192,0.951,modulatory
+9766793,KC,MBNB B,right,excitatory,0.9999,1e-04,0.0,excitatory
+7582489,LHN,DPLm1,left,,0.0242,0.9701,0.0056,inhibitory
+3586984,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+17068730,unlabeled,unk,center,modulatory,0.0632,0.0374,0.8994,modulatory
+11229136,DN-SEZ,BAla12,left,,0.0245,0.9754,0.0002,inhibitory
+8850802,KC,MBNB B,right,excitatory,0.9999,0.0,0.0,excitatory
+8244823,PN,BAmv3,right,excitatory,0.9998,0.0002,0.0,excitatory
+15434200,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+15792643,pre-DN-VNC,BAmd2_d,left,,0.298,0.5649,0.1371,inhibitory
+14655602,pre-DN-VNC,unk,left,,0.0884,0.9045,0.007,inhibitory
+4415241,KC,MBNB A,right,excitatory,0.9998,0.0002,0.0,excitatory
+8717042,CN,BLAv12_lat,right,,0.0311,0.9687,0.0002,inhibitory
+4214582,CN,DALcm12-m,right,,0.003,0.9968,0.0002,inhibitory
+4227544,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+1709802,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15998753,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15569561,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+4017089,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+4700078,PN,BAlp4,right,,0.9978,0.002,0.0002,excitatory
+3762787,RGN,ncc_d,right,,0.6757,0.3239,0.0004,excitatory
+5010581,DN-VNC,DAMd23,right,,0.9993,0.0006,0.0,excitatory
+15561413,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15573381,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+8297018,MBON,DAMd1,right,inhibitory,0.0122,0.9876,0.0002,inhibitory
+6011278,unlabeled,DPLm1,left,,0.0057,0.9942,1e-04,inhibitory
+16195633,DN-SEZ,DPMpm1,right,,0.2589,0.7406,0.0005,inhibitory
+11278919,pre-DN-VNC,DPMpm1,right,,0.9982,0.0012,0.0006,excitatory
+8951591,pre-DN-SEZ,BLVa12,right,,0.9987,0.0011,0.0002,excitatory
+6300434,MB-FFN,DALcl12-d,right,,0.009,0.9872,0.0038,inhibitory
+4411688,MB-FBN,DAMd1,right,,0.0264,0.9732,0.0004,inhibitory
+5966099,MBIN,CPb,right,modulatory,0.0336,0.0025,0.9639,modulatory
+3771794,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+12360656,PN,BAlp4,left,,0.9996,0.0004,0.0,excitatory
+4108720,LHN,DPLp,right,,0.1029,0.8966,0.0005,inhibitory
+18220289,LHN,DPLp,right,,0.2116,0.7876,0.0007,inhibitory
+4101621,LHN,DPLp,right,,0.2789,0.7197,0.0014,inhibitory
+4876704,unlabeled,BAmv3,right,,0.9984,0.0016,0.0,excitatory
+7092417,PN,BAmv3,left,excitatory,0.9999,1e-04,0.0,excitatory
+3708875,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+7845346,PN,BAmv3,left,excitatory,0.999,0.0009,0.0,excitatory
+3716797,sensory,unk,left,excitatory,0.9999,0.0,0.0,excitatory
+3774568,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+7852250,PN,BAmv3,left,excitatory,0.9997,0.0003,0.0,excitatory
+7851153,PN,BAmv3,left,excitatory,0.9947,0.0053,0.0,excitatory
+7005184,DN-VNC,CPd,left,,0.9997,0.0003,0.0,excitatory
+17096642,MB-FFN,unk,left,,0.0322,0.9668,0.001,inhibitory
+13953184,pre-DN-SEZ,DAMd23,right,,0.0052,0.9945,0.0003,inhibitory
+15672269,pre-DN-VNC,DPMl12_post,right,,0.105,0.8886,0.0063,inhibitory
+13806524,CN,BAla12,right,,0.0144,0.9854,0.0002,inhibitory
+16486385,LN,BLVa12,left,excitatory,0.0319,0.9677,0.0003,inhibitory
+11178891,LN,BLVa12,right,excitatory,0.0106,0.9891,0.0003,inhibitory
+16295025,LN,DPLp,right,,0.0043,0.9956,1e-04,inhibitory
+4319395,LHN,DPLc_post_lat,right,,0.8532,0.1465,0.0003,excitatory
+7313896,MB-FFN,unk,left,,0.0661,0.9283,0.0056,inhibitory
+3726990,unlabeled,DPLm1,right,,0.009,0.9908,0.0002,inhibitory
+8069478,LHN,DPMpl12,right,,0.0166,0.1265,0.8569,modulatory
+9457719,MB-FBN,CPb,right,,0.7921,0.2071,0.0008,excitatory
+15568134,pre-DN-SEZ,CPd,left,,0.2345,0.6497,0.1159,inhibitory
+3795498,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+3795424,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15547732,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+12199095,MB-FFN,unk,left,,0.0241,0.9749,0.001,inhibitory
+5319633,DN-VNC,BAmv12_ven,right,,0.9991,0.0008,1e-04,excitatory
+3790004,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+8246081,PN,BAlc post,right,excitatory,0.9929,0.0069,0.0002,excitatory
+4541081,DN-SEZ,BAmas12_dor,right,,0.3604,0.6393,0.0003,inhibitory
+17591687,LHN,DPLc_post_lat,right,,0.9165,0.0833,0.0002,excitatory
+4637677,unlabeled,unk,left,,0.0273,0.9725,0.0002,inhibitory
+8723267,LHN,DPLp,right,,0.4652,0.5336,0.0012,inhibitory
+19276024,PN,BAmv3,right,,0.9991,0.0009,1e-04,excitatory
+14333371,LHN,DPLp,left,,0.3782,0.6209,0.001,inhibitory
+8943485,pre-DN-SEZ,BLVa34,right,,0.1566,0.8431,0.0003,inhibitory
+8238322,LHN,BLVa12,left,,0.1223,0.0149,0.8628,modulatory
+17743170,PN,BAmv3,left,,0.9994,0.0006,0.0,excitatory
+16435686,unlabeled,BAla34,left,,0.2624,0.7373,0.0003,inhibitory
+8216541,DN-SEZ,BAmas12_dor,left,,0.446,0.5537,0.0003,inhibitory
+16100461,LHN,BLAv12_ant,left,,0.2419,0.3137,0.4443,modulatory
+19718010,ascending,unk,right,,0.0624,0.9375,0.0002,inhibitory
+5675990,pre-DN-VNC,CPa,left,,0.0644,0.9349,0.0008,inhibitory
+12498338,LHN,BLAv12_lat,left,,0.0104,0.9642,0.0253,inhibitory
+11703922,LHN,DPLc_post_int,left,,0.1419,0.3675,0.4906,modulatory
+11135340,LN,DPLp,left,,0.0082,0.9917,1e-04,inhibitory
+15766806,MB-FBN,DPLc_post_lat,left,,0.0154,0.9844,0.0002,inhibitory
+5937084,KC,MBNB C,left,excitatory,0.9999,0.0,0.0,excitatory
+3819171,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+16627950,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+3819157,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+14319960,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+14519048,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+16440704,KC,MBNB D,left,excitatory,1.0,0.0,0.0,excitatory
+16627773,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+12217572,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+8248706,KC,MBNB A,left,excitatory,0.9999,0.0,0.0,excitatory
+15722306,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+16017113,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+9351843,pre-DN-SEZ,DPLam,left,,0.9916,0.0083,1e-04,excitatory
+14133114,LHN,DPMpl12,left,,0.0064,0.9928,0.0008,inhibitory
+8765298,unlabeled,unk,left,,0.1314,0.8683,0.0003,inhibitory
+16554856,unlabeled,DAMd1,left,,0.0089,0.991,1e-04,inhibitory
+17728571,DN-SEZ,BAla12,left,,0.0043,0.9956,1e-04,inhibitory
+15673925,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+11007420,DN-SEZ,DPMpl12,left,,0.0322,0.9676,0.0002,inhibitory
+11009492,DN-SEZ,DPMpl12,left,,0.0337,0.9661,0.0002,inhibitory
+3848843,PN,BLVp1,right,,0.9896,0.0104,1e-04,excitatory
+13795090,PN,BAmas12_dor,right,,0.9933,0.0066,1e-04,excitatory
+8159396,DN-SEZ,BAla12,right,,0.0041,0.9958,1e-04,inhibitory
+13313410,DN-SEZ,BAla34,left,,0.1265,0.8733,0.0003,inhibitory
+15679577,sensory,unk,left,,0.9997,0.0003,0.0,excitatory
+4215611,DN-SEZ,DPMl_ant_dor,right,,0.0031,0.9968,1e-04,inhibitory
+17352470,DN-SEZ,DPMpl12,right,,0.0057,0.9941,1e-04,inhibitory
+10955244,LHN,DPLl,left,,0.0092,0.9904,0.0004,inhibitory
+17732334,DN-VNC,DPMl,left,,0.9993,0.0007,0.0,excitatory
+13589251,PN,BAlp4,right,excitatory,0.9999,1e-04,0.0,excitatory
+8922644,MBON,DAMd1,left,inhibitory,0.0107,0.9889,0.0004,inhibitory
+5484314,unlabeled,DPLl,left,,0.0688,0.9309,0.0003,inhibitory
+9527522,MB-FBN,DALcm12-m,left,,0.0244,0.9751,0.0005,inhibitory
+4379603,LHN,DPLp,left,,0.0419,0.9577,0.0003,inhibitory
+15343835,MB-FBN,CPb,left,,0.3127,0.6853,0.0019,inhibitory
+13852833,MB-FBN,CPb,left,,0.3115,0.6854,0.003,inhibitory
+11248536,LHN,DPLl,right,,0.5968,0.4026,0.0006,excitatory
+5993765,DN-VNC,DPMl12_post,right,,0.1475,0.8522,0.0003,inhibitory
+3913620,CN,DALcm12-v,right,,0.0883,0.9113,0.0004,inhibitory
+16070049,LHN,BLP34,right,,0.4593,0.3064,0.2343,excitatory
+16100103,LHN,CM4-dm,right,,0.5674,0.0319,0.4007,excitatory
+3913613,LN,DPMpl12,right,,0.0041,0.9958,1e-04,inhibitory
+17166682,LHN,DPMpl12,right,,0.062,0.9376,0.0004,inhibitory
+13713529,pre-DN-VNC,DPLc_post_med,right,,0.7875,0.2121,0.0004,excitatory
+7612147,LHN,CPc,right,,0.1113,0.0314,0.8573,modulatory
+17380092,CN,DPLl,right,,0.2062,0.7935,0.0003,inhibitory
+11137808,LHN,BLP12,right,,0.6082,0.3886,0.0032,excitatory
+15998307,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+9524538,PN-somato,DAMv12_lat,left,,0.025,0.9748,0.0002,inhibitory
+14162492,unlabeled,DPLam,left,,0.9905,0.0094,1e-04,excitatory
+9503414,PN-somato,DAMv12_med,left,,0.0036,0.9963,1e-04,inhibitory
+16089738,CN,DPLm2,left,,0.0281,0.9716,0.0002,inhibitory
+3946364,unlabeled,DPLc_post_lat,left,,0.011,0.9889,1e-04,inhibitory
+15510288,MB-FFN,DALcl12-d,left,,0.0219,0.7591,0.219,inhibitory
+15825892,unlabeled,DPLc_post_lat,left,,0.0916,0.9081,0.0002,inhibitory
+17176767,LN,DAMv12_med,left,inhibitory,0.0185,0.9811,0.0004,inhibitory
+10710503,LHN,CM4-dm,left,,0.014,0.0171,0.9689,modulatory
+17125520,LHN,BLVa12,right,,0.2637,0.0108,0.7255,modulatory
+3913629,LHN,BLAv12_lat,right,,0.0053,0.9939,0.0007,inhibitory
+14034311,DN-SEZ,DPMpl12,left,,0.002,0.9978,1e-04,inhibitory
+8705088,LHN,DPLm2,right,,0.2645,0.7352,0.0004,inhibitory
+17658884,pre-DN-VNC,CPbl,right,,0.5962,0.4025,0.0013,excitatory
+16160495,MB-FBN,BLAd-vl,left,,0.0922,0.9075,0.0003,inhibitory
+6978585,RGN,ncc_d,left,,0.3636,0.6359,0.0004,inhibitory
+3928574,RGN,ncc_d,left,,0.361,0.6385,0.0004,inhibitory
+3928652,RGN,ncc_d,left,,0.4051,0.5945,0.0004,inhibitory
+15998817,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15998768,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15995861,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15640724,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+3267019,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+4363883,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+7331555,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+11871574,CN,BAlp_ant,left,,0.0607,0.9384,0.0009,inhibitory
+15770140,unlabeled,CPc,left,,0.0043,0.0145,0.9812,modulatory
+17729347,pre-DN-VNC,BLP12,left,,0.9924,0.0075,1e-04,excitatory
+18028397,MBON,DAMd1,right,inhibitory,0.0108,0.9889,0.0003,inhibitory
+7055857,MBON,DALcm12-m,left,inhibitory,0.0158,0.984,1e-04,inhibitory
+11003660,MB-FBN,DPMpl12,left,,0.0072,0.9927,1e-04,inhibitory
+9237734,pre-DN-VNC,ni-neurons MB,left,,0.0457,0.3212,0.633,modulatory
+4433960,CN,BAla12,left,,0.0065,0.9934,1e-04,inhibitory
+15431408,pre-DN-VNC,DAMd23,left,,0.9698,0.0289,0.0013,excitatory
+15055590,pre-DN-VNC,unk,left,,0.0333,0.9664,0.0003,inhibitory
+16167914,pre-DN-VNC,BAmd2_v,left,,0.0835,0.1154,0.8011,modulatory
+10240382,pre-DN-VNC,CM13_lat,left,,0.9995,0.0005,0.0,excitatory
+6610913,pre-DN-SEZ,DALcm12-m,right,,0.0043,0.9955,0.0002,inhibitory
+16950115,pre-DN-VNC,DALcm12-v,left,,0.0565,0.0296,0.9138,modulatory
+8391330,DN-VNC,DPMl,left,,0.9986,0.0014,0.0,excitatory
+17813006,CN,DALcm12-m,right,,0.016,0.9838,0.0002,inhibitory
+5738449,MB-FBN,BAmd1,right,,0.8599,0.1318,0.0082,excitatory
+8318813,CN,DALcl12-v,right,,0.0058,0.9941,1e-04,inhibitory
+4411542,CN,DALcl12-d,right,,0.1765,0.823,0.0004,inhibitory
+13953356,unlabeled,DAMd23,right,,0.0323,0.9675,0.0002,inhibitory
+15594113,pre-DN-SEZ,CPf,left,,0.9668,0.0294,0.0038,excitatory
+14334367,pre-DN-SEZ,DPMm2,right,,0.0166,0.6222,0.3612,inhibitory
+9384504,pre-DN-VNC,CM4-dm,left,,0.0062,0.0051,0.9887,modulatory
+9064208,MB-FBN,CM13_med,left,,0.0024,0.9974,0.0002,inhibitory
+17105842,unlabeled,BLAv12_post,left,,0.9991,0.0008,0.0,excitatory
+17535542,pre-DN-SEZ,DALcl12-v,right,,0.0115,0.9882,0.0002,inhibitory
+15524629,unlabeled,DALcl12-v,left,inhibitory,0.0463,0.9536,1e-04,inhibitory
+15612283,unlabeled,DALcl12-v,left,inhibitory,0.0134,0.9863,0.0003,inhibitory
+11216417,CN,unk,left,,0.4103,0.5594,0.0303,inhibitory
+14757992,LN,DALv1,right,,0.006,0.9939,1e-04,inhibitory
+15732050,DN-SEZ,BAmd2_v,right,,0.0036,0.9963,1e-04,inhibitory
+3010486,pre-DN-VNC,DPLm1,right,,0.6479,0.3518,0.0003,excitatory
+9015568,LHN,CPc,right,,0.8634,0.1355,0.0011,excitatory
+10617840,MB-FFN,DPLm1,right,,0.9935,0.0065,1e-04,excitatory
+10852875,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+3954014,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+3813723,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+10167078,PN,BAlp4,right,,0.9985,0.0014,1e-04,excitatory
+4097554,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+11234536,MB-FFN,DPLam,right,,0.9954,0.0045,1e-04,excitatory
+4575178,CN,BAmd1,right,,0.1773,0.8219,0.0008,inhibitory
+4227831,unlabeled,DALcm12-m,right,,0.296,0.3636,0.3404,inhibitory
+8798010,MBON,DALv23,left,inhibitory,0.015,0.9849,1e-04,inhibitory
+14604028,PN,BAmv3,right,excitatory,0.9999,1e-04,0.0,excitatory
+3840345,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+3885215,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+9767705,unlabeled,CPf,right,,0.9997,0.0003,0.0,excitatory
+9067063,pre-DN-VNC,DALcl12-v,right,,0.0056,0.9941,0.0003,inhibitory
+4390116,pre-DN-VNC,DALv23,right,,0.0921,0.9076,0.0003,inhibitory
+15732509,pre-DN-VNC,BAmv12_dor,right,,0.3642,0.6353,0.0005,inhibitory
+4173633,pre-DN-VNC,DALv23,right,,0.0212,0.9787,1e-04,inhibitory
+4849988,PN-somato,DALcm12-v,right,,0.681,0.3176,0.0014,excitatory
+16947349,pre-DN-VNC,DALv23,right,,0.1835,0.8162,0.0004,inhibitory
+4017464,pre-DN-VNC,DALcm12-v,right,,0.7518,0.2398,0.0085,excitatory
+6609380,pre-DN-VNC,DALcm12-v,right,,0.7845,0.0326,0.1829,excitatory
+16520950,DN-VNC,DALd,right,,0.999,0.001,0.0,excitatory
+11821320,PN,BAlc post,left,,0.9997,0.0003,0.0,excitatory
+7092086,unlabeled,BAmv3,left,,0.9984,0.0016,0.0,excitatory
+6153877,DN-VNC,DALd,right,,0.9966,0.0033,1e-04,excitatory
+6188181,pre-DN-VNC,DALcl12-v,right,,0.0325,0.3215,0.646,modulatory
+8231264,LN,BAmv3,right,inhibitory,0.029,0.9706,0.0003,inhibitory
+10160250,PN,BAmd1,left,,0.5508,0.0085,0.4406,excitatory
+7124156,ascending,unk,right,,0.0134,0.9865,1e-04,inhibitory
+18929470,DN-VNC,BAmd2_v,left,,0.9937,0.0063,1e-04,excitatory
+17777031,DN-VNC,DPMpl12,left,,0.9991,0.0009,0.0,excitatory
+5669107,CN,DALcm12-m,right,,0.0026,0.9973,1e-04,inhibitory
+11624548,unlabeled,ni-neurons MB,right,,0.4411,0.5559,0.003,inhibitory
+17380309,pre-DN-VNC,DPMl34_post,right,,0.9981,0.0018,0.0,excitatory
+8496618,DN-VNC,CM4-dm,right,,0.9855,0.0144,1e-04,excitatory
+16950550,DN-VNC,DALd,right,,0.999,0.0009,0.0,excitatory
+4185530,PN-somato,DALv23,right,,0.2177,0.782,0.0004,inhibitory
+16950767,DN-VNC,DALcm12-v,right,,0.9985,0.0014,0.0,excitatory
+17323054,pre-DN-VNC,DPLc_post_med,right,,0.003,0.0195,0.9775,modulatory
+13722900,pre-DN-VNC,BAmv12_dor,right,,0.9732,0.0184,0.0084,excitatory
+4228105,pre-DN-VNC,DPMpm2,right,,0.1211,0.8786,0.0003,inhibitory
+10949030,ascending,unk,right,,0.9008,0.099,0.0002,excitatory
+10949382,ascending,unk,left,,0.1001,0.8997,0.0002,inhibitory
+4152272,MB-FBN,DALv23,right,,0.1172,0.8825,0.0003,inhibitory
+4144377,MB-FBN,DALv23,right,,0.0405,0.9593,0.0002,inhibitory
+4337398,MB-FBN,DALv23,right,,0.0906,0.9091,0.0003,inhibitory
+4142619,pre-DN-VNC,DALv23,right,,0.0344,0.9655,0.0002,inhibitory
+6190181,pre-DN-VNC,DALcl12-v,right,,0.0215,0.9766,0.0019,inhibitory
+4190567,MB-FBN,unk,right,excitatory,0.8439,0.0085,0.1476,excitatory
+8338584,MBON,DALv23,left,inhibitory,0.0086,0.991,0.0003,inhibitory
+7574701,MB-FBN,CPe,right,excitatory,0.6809,0.3186,0.0004,excitatory
+4180774,MB-FBN,DALv23,right,,0.1596,0.84,0.0004,inhibitory
+9961098,pre-DN-VNC,CM4-dm,left,,0.0295,0.013,0.9575,modulatory
+10017944,pre-DN-VNC,CM4-dm,left,,0.0049,0.003,0.9921,modulatory
+15894178,DN-VNC,unk ventral  2,right,,0.9678,0.0144,0.0178,excitatory
+17663944,pre-DN-VNC,DPMpl12,right,,0.0829,0.9168,0.0003,inhibitory
+9521722,LN,ni-neurons 2 MB,right,,0.0433,0.9565,0.0002,inhibitory
+9519425,pre-DN-VNC,ni-neurons 2 MB,right,,0.9551,0.0412,0.0037,excitatory
+5782947,pre-DN-VNC,DALcm12-v,right,,0.9992,0.0008,0.0,excitatory
+5898284,pre-DN-VNC,CM13_med,right,,0.9403,0.0591,0.0006,excitatory
+19950281,pre-DN-VNC,BAla34,right,,0.9989,0.0011,0.0,excitatory
+13003574,unlabeled,BAmv12_dor,right,,0.4255,0.5742,0.0004,inhibitory
+14588375,DN-VNC,unk ventral  3,right,,0.9984,0.0015,1e-04,excitatory
+17639824,DN-VNC,unk ventral  3,right,,0.7217,0.278,0.0003,excitatory
+17425996,PN-somato,DPLp,right,,0.2392,0.756,0.0047,inhibitory
+4188325,pre-DN-VNC,DALv23,right,,0.0836,0.9162,0.0002,inhibitory
+17335266,unlabeled,DPMl_ant_dor,right,,0.9311,0.0686,0.0003,excitatory
+17340973,PN-somato,DPMpm1,right,,0.9997,0.0003,0.0,excitatory
+17340931,CN,unk,right,,0.7509,0.1015,0.1476,excitatory
+16385470,MB-FFN,CPf,left,,0.8461,0.0576,0.0963,excitatory
+16339338,DN-VNC,DALd,right,,0.9702,0.0297,1e-04,excitatory
+11465297,unlabeled,unk,right,,0.0209,0.0132,0.966,modulatory
+7807684,unlabeled,DPLc5,right,,0.0621,0.9375,0.0004,inhibitory
+15673454,unlabeled,DALcl12-v,right,,0.0038,0.9958,0.0004,inhibitory
+13411394,unlabeled,DPMm1,right,,0.9619,0.0378,0.0003,excitatory
+9091922,pre-DN-VNC,ni-neurons 2 MB,right,,0.9997,0.0003,0.0,excitatory
+12474164,DN-VNC,DPMm2,right,,0.8761,0.1236,0.0003,excitatory
+17437725,LHN,CM13_lat,right,,0.0839,0.5418,0.3743,inhibitory
+16471422,pre-DN-VNC,ni-neurons MB,right,,0.0205,0.9776,0.0019,inhibitory
+12746220,unlabeled,DPLl,right,,0.0949,0.9048,0.0003,inhibitory
+5590611,PN,BAmas12_dor,right,,0.9986,0.0014,0.0,excitatory
+18302931,pre-DN-VNC,unk ventral,right,,0.0341,0.1026,0.8633,modulatory
+15553218,unlabeled,DALcm12-m,right,,0.5269,0.4691,0.004,excitatory
+7371184,pre-DN-VNC,BAmd1,right,,0.0725,0.0099,0.9177,modulatory
+15823055,pre-DN-VNC,CM4-dm,right,,0.8074,0.0217,0.1709,excitatory
+4227880,pre-DN-VNC,CM13_med,right,,0.0633,0.9366,0.0002,inhibitory
+17177115,MB-FFN,DAMd23,right,,0.0191,0.969,0.0119,inhibitory
+16797672,MBON,DAMd1,right,inhibitory,0.014,0.9858,0.0002,inhibitory
+8877158,MBON,CPb,left,excitatory,0.9972,0.0019,0.0009,excitatory
+9429085,pre-DN-SEZ,DALcm12-v,left,,0.5347,0.4649,0.0004,excitatory
+11348509,pre-DN-VNC,BLAl,left,,0.008,0.9917,0.0002,inhibitory
+10600188,pre-DN-VNC,DPMm1,left,,0.9959,0.0019,0.0022,excitatory
+15421363,MBON,DAMd1,left,inhibitory,0.0293,0.9704,0.0003,inhibitory
+2650887,pre-DN-VNC,DPMpm1,right,,0.6134,0.0178,0.3688,excitatory
+10986253,pre-DN-VNC,DPMl34_post,right,,0.2726,0.7271,0.0003,inhibitory
+17819985,PN,BAlp4,right,,0.9996,0.0003,0.0,excitatory
+15676571,CN,DPLp,right,,0.3123,0.6873,0.0004,inhibitory
+17455871,pre-DN-VNC,BLVp2,right,,0.1507,0.849,0.0003,inhibitory
+19132527,pre-DN-SEZ,BLAl,right,,0.0833,0.9164,0.0003,inhibitory
+15732497,pre-DN-VNC,BAmv12_dor,right,,0.9911,0.0087,0.0002,excitatory
+6049565,pre-DN-VNC,DPMm2,right,,0.0688,0.3492,0.582,modulatory
+13675374,pre-DN-VNC,BAla12,right,,0.0145,0.9854,1e-04,inhibitory
+15028907,PN-somato,CM4-dm,left,,0.7869,0.0734,0.1398,excitatory
+16950798,DN-VNC,DALd,right,,0.9825,0.0174,1e-04,excitatory
+5790355,pre-DN-VNC,DALcm12-v,right,,0.9679,0.0292,0.0029,excitatory
+15732503,pre-DN-VNC,BAmv12_dor,right,,0.1515,0.8464,0.0021,inhibitory
+16950443,DN-VNC,DALd,right,,0.9991,0.0009,0.0,excitatory
+17654514,DN-VNC,BAlp_ant,right,,0.9941,0.0058,1e-04,excitatory
+5052370,DN-VNC,DALd,right,,0.9987,0.0012,1e-04,excitatory
+6155577,DN-VNC,DALd,right,,0.9993,0.0007,0.0,excitatory
+5786898,pre-DN-VNC,DALcm12-v,right,,0.1783,0.0295,0.7922,modulatory
+6702943,DN-SEZ,BAmd2_v,right,,0.0037,0.9962,1e-04,inhibitory
+15478720,MB-FFN,DALcm12-v,right,,0.0164,0.9834,0.0003,inhibitory
+6700147,DN-VNC,BAmd2_v,right,,0.8842,0.1156,0.0002,excitatory
+13842372,DN-SEZ,BAmd2_v,right,,0.0046,0.9953,1e-04,inhibitory
+9097065,pre-DN-VNC,DPLal1-3,right,,0.2137,0.785,0.0013,inhibitory
+5816138,pre-DN-VNC,DALcm12-v,right,,0.989,0.0106,0.0004,excitatory
+4917442,pre-DN-VNC,DALcm12-v,right,,0.0562,0.9436,0.0002,inhibitory
+17356024,pre-DN-VNC,BAla12,right,,0.0075,0.9922,0.0002,inhibitory
+15894278,DN-VNC,unk ventral  2,right,,0.9725,0.0273,0.0002,excitatory
+16671014,pre-DN-VNC,unk ventral  2,right,,0.0066,0.9932,0.0002,inhibitory
+15964206,DN-VNC,unk ventral  3,right,,0.9987,0.0013,0.0,excitatory
+4073353,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+16355225,pre-DN-VNC,DPMpl12,right,,0.1996,0.8001,0.0003,inhibitory
+3872653,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+17105218,pre-DN-VNC,DALcl12-v,left,,0.0037,0.9961,0.0002,inhibitory
+16288872,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15723727,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+17776982,DN-SEZ,DPMpl12,left,,0.0018,0.9979,0.0003,inhibitory
+17173852,pre-DN-VNC,DALv3,right,,0.007,0.0064,0.9866,modulatory
+13727202,DN-VNC,unk ventral  2,right,,0.8866,0.1132,0.0003,excitatory
+6156152,DN-VNC,DALd,right,,0.9601,0.0397,1e-04,excitatory
+17173922,PN-somato,DALv3,right,,0.0273,0.0198,0.9529,modulatory
+10612094,MB-FBN,CM4-dm,left,,0.0205,0.9533,0.0261,inhibitory
+13764822,DN-SEZ,BAmd2_v,right,inhibitory,0.9942,0.0057,0.0,excitatory
+15706875,pre-DN-VNC,CPe,right,,0.9783,0.0215,0.0002,excitatory
+18080008,pre-DN-VNC,BAlp4,right,,0.9995,0.0005,0.0,excitatory
+9235545,pre-DN-VNC,ni-neurons MB,left,,0.033,0.958,0.009,inhibitory
+16950354,DN-VNC,DALd,right,,0.9989,0.001,0.0,excitatory
+15674282,pre-DN-VNC,BAlp4,right,,0.9997,0.0003,0.0,excitatory
+16561429,LN,DALv23,right,,0.0754,0.9243,0.0003,inhibitory
+6154921,DN-VNC,DALd,right,,0.9988,0.0012,0.0,excitatory
+8161148,pre-DN-VNC,DALcm12-v,right,,0.0556,0.7508,0.1936,inhibitory
+3893195,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+10785260,unlabeled,DALcl12-v,right,,0.0049,0.9949,0.0002,inhibitory
+2628785,PN,BAmd2_v,left,,0.5832,0.1175,0.2993,excitatory
+5327961,PN,BAlc post,left,,0.9994,0.0005,0.0,excitatory
+11195708,DN-SEZ,BAmas12_ven,left,,0.9832,0.0167,1e-04,excitatory
+15716934,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+18062678,LN,DALcm12-m,left,,0.0017,0.9981,0.0002,inhibitory
+13718916,unlabeled,DALcl12-v,left,,0.0035,0.9964,1e-04,inhibitory
+15662776,CN,DALcl12-v,right,,0.0021,0.9977,1e-04,inhibitory
+11908619,CN,DALcl12-v,left,,0.0046,0.9953,1e-04,inhibitory
+4778745,LHN,DPLc_post_lat,left,,0.1589,0.8409,0.0003,inhibitory
+17176819,MB-FFN,BAla12,right,,0.0086,0.9912,0.0002,inhibitory
+16978882,MB-FFN,DPLam,left,,0.2993,0.0194,0.6813,modulatory
+16913476,pre-DN-VNC,CM4-dm,right,,0.0021,0.0027,0.9952,modulatory
+4201555,MB-FBN,unk,right,,0.3437,0.6487,0.0076,inhibitory
+3958234,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+3980315,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+5836035,KC,MBNB D,right,excitatory,0.9999,1e-04,0.0,excitatory
+15736398,unlabeled,DALcl12-v,right,inhibitory,0.0302,0.9697,1e-04,inhibitory
+7829784,KC,MBNB B,right,excitatory,0.9999,1e-04,0.0,excitatory
+6193472,pre-DN-VNC,DALcl12-d,right,,0.0967,0.0351,0.8682,modulatory
+5771934,unlabeled,BAmd1,right,,0.0223,0.9775,0.0002,inhibitory
+17728605,DN-SEZ,BAlc post,left,,0.9978,0.0022,0.0,excitatory
+3966683,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+17529547,DN-SEZ,BAla12,right,,0.007,0.9928,1e-04,inhibitory
+2557644,DN-SEZ,BAla34,right,,0.1914,0.8083,0.0003,inhibitory
+5591201,PN,BAmas12_dor,right,,0.9968,0.0032,0.0,excitatory
+15615081,sensory,unk,right,,0.9997,0.0003,0.0,excitatory
+5935744,pre-DN-VNC,CM4-dm,right,,0.0199,0.0081,0.9719,modulatory
+13028455,pre-DN-VNC,DALv23,left,,0.0201,0.9797,1e-04,inhibitory
+4324479,pre-DN-VNC,BAla34,left,,0.9996,0.0004,1e-04,excitatory
+5681132,MB-FBN,CPe,left,excitatory,0.0564,0.9433,0.0003,inhibitory
+3963891,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+4324567,pre-DN-VNC,BAmv12_dor,left,,0.0459,0.9538,0.0004,inhibitory
+16992171,pre-DN-VNC,BAla12,left,,0.0092,0.9907,1e-04,inhibitory
+8245146,PN,BAmv3,right,excitatory,0.9962,0.0037,0.0,excitatory
+15588389,LHN,DPlal1-3_lat,right,,0.5176,0.4811,0.0013,excitatory
+8469124,LHN,BLAl,right,,0.6232,0.3756,0.0012,excitatory
+8247451,PN,BAmv3,right,excitatory,0.9998,0.0002,0.0,excitatory
+3985829,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+4023881,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+16154290,DN-VNC,CM4-vm,right,,0.9978,0.0021,1e-04,excitatory
+16952648,DN-VNC,DALd,left,,0.9995,0.0005,0.0,excitatory
+8135412,MB-FFN,unk,right,,0.0359,0.962,0.0021,inhibitory
+4338596,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15315491,ascending,unk,left,,0.0156,0.9842,0.0002,inhibitory
+17031293,PN-somato,BAlp_ant,right,,0.8967,0.1028,0.0005,excitatory
+10018161,DN-SEZ,CM4-dm,left,,0.9397,0.0601,0.0002,excitatory
+16340011,pre-DN-VNC,DPMl34_post,right,,0.1079,0.8917,0.0004,inhibitory
+4749004,pre-DN-VNC,DPLc_post_med,left,,0.0143,0.0257,0.96,modulatory
+15018449,pre-DN-VNC,unk ventral  2,right,,0.8694,0.1304,0.0002,excitatory
+4665627,MB-FFN,BAlp_ant,right,,0.4559,0.5435,0.0006,inhibitory
+17659219,DN-SEZ,DPMpl12,right,,0.0906,0.9091,0.0003,inhibitory
+7658146,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15825861,unlabeled,DPLc_post_lat,left,,0.0131,0.9868,1e-04,inhibitory
+8262302,KC,MBNB C,left,excitatory,0.9999,0.0,0.0,excitatory
+17147410,KC,MBNB C,left,excitatory,0.9999,1e-04,0.0,excitatory
+9983191,KC,MBNB D,left,excitatory,0.9999,1e-04,0.0,excitatory
+9201911,LHN,DPLc_post_lat,left,,0.01,0.9899,1e-04,inhibitory
+9085808,pre-DN-VNC,ni-neurons 2 MB,right,,0.2092,0.7904,0.0004,inhibitory
+9604434,pre-DN-VNC,ni-neurons 2 MB,right,,0.9981,0.0018,1e-04,excitatory
+10868477,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+5959820,pre-DN-SEZ,BLVa34,left,,0.0508,0.9489,0.0002,inhibitory
+11003707,LN,BLVa12,left,,0.8243,0.1754,0.0003,excitatory
+12387154,LHN,DPLp,left,,0.0243,0.9755,0.0002,inhibitory
+13646473,DN-VNC,DPMl_ant_ven,right,,0.999,0.0009,0.0,excitatory
+1805418,pre-DN-SEZ,BLP34,right,,0.4377,0.5615,0.0007,inhibitory
+5858788,unlabeled,CM13_lat,right,,0.5993,0.4003,0.0004,excitatory
+9532295,pre-DN-VNC,BAlp_ant,right,,0.9808,0.0191,1e-04,excitatory
+9037152,PN-somato,DALcl12-v,right,,0.0055,0.9944,1e-04,inhibitory
+8912726,unlabeled,DALcl12-v,right,inhibitory,0.0134,0.9864,0.0003,inhibitory
+15155348,pre-DN-VNC,BAlp_ant,right,,0.9977,0.0022,1e-04,excitatory
+19989037,PN-somato,BAla12,right,,0.0386,0.9612,0.0002,inhibitory
+2505266,PN-somato,CPf,right,,0.9986,0.0013,0.0,excitatory
+14071613,CN,DALcl12-d,left,,0.0454,0.9544,0.0002,inhibitory
+16435965,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+16058860,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+16631114,KC,MBNB A,left,excitatory,0.9999,0.0,0.0,excitatory
+16630385,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+4134539,KC,MBNB D,left,excitatory,0.9999,1e-04,0.0,excitatory
+4411505,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+14898816,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+4412036,KC,MBNB A,left,excitatory,1.0,0.0,0.0,excitatory
+16039470,KC,MBNB D,left,excitatory,0.9999,1e-04,0.0,excitatory
+4412315,KC,MBNB A,left,excitatory,1.0,0.0,0.0,excitatory
+17962513,LHN,BLAd-vm,left,,0.7996,0.1999,0.0005,excitatory
+12281339,LHN,ni-neurons MB,left,,0.0667,0.9032,0.0301,inhibitory
+5963873,LHN,DPLp,left,,0.3213,0.5819,0.0969,inhibitory
+16637377,unlabeled,DPLl,left,,0.0175,0.9823,0.0002,inhibitory
+16278312,ascending,unk,right,,0.8008,0.199,0.0002,excitatory
+16629931,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+15721919,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+11691603,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+8262503,KC,MBNB C,left,excitatory,0.9999,0.0,0.0,excitatory
+16440649,KC,MBNB D,left,excitatory,0.9999,1e-04,0.0,excitatory
+11333054,PN,BAlc post,left,,0.9995,0.0005,0.0,excitatory
+16438190,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+16630941,KC,MBNB D,left,excitatory,1.0,0.0,0.0,excitatory
+16627861,KC,MBNB B,left,excitatory,0.9999,0.0,0.0,excitatory
+16444327,KC,MBNB D,left,excitatory,0.9999,1e-04,0.0,excitatory
+16627838,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+11725803,KC,MBNB D,left,excitatory,1.0,0.0,0.0,excitatory
+11725127,KC,MBNB B,left,excitatory,0.9999,0.0,0.0,excitatory
+6702830,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+16977881,KC,MBNB A,left,excitatory,0.9999,0.0,0.0,excitatory
+16629757,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+8177991,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+5395823,MBON,DALv23,left,inhibitory,0.0266,0.9732,0.0003,inhibitory
+13046847,unlabeled,DPLm2,right,,0.0461,0.9537,0.0002,inhibitory
+16935790,PN-somato,CM4-dm,left,,0.8512,0.148,0.0008,excitatory
+10756813,DN-SEZ,DPMpm1,left,,0.7531,0.2466,0.0003,excitatory
+16442113,LHN,BLAd-vl,left,,0.3455,0.2788,0.3758,modulatory
+16544485,unlabeled,DPLm2,left,,0.017,0.9829,1e-04,inhibitory
+16629788,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+15691114,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+16015738,KC,MBNB A,left,excitatory,0.9999,0.0,0.0,excitatory
+17776906,LN,DPLp,left,,0.0498,0.95,0.0002,inhibitory
+16409132,LHN,BLDc,left,,0.2406,0.7589,0.0005,inhibitory
+16494105,LHN,DPLp,left,,0.0745,0.9252,0.0002,inhibitory
+14450919,LHN,DPLp,left,,0.1678,0.8319,0.0003,inhibitory
+15522152,DN-VNC,DALcm12-v,left,,0.9976,0.0023,1e-04,excitatory
+17380345,DN-SEZ,CM4-vm,right,,0.066,0.9337,0.0002,inhibitory
+4507955,MB-FFN,unk,right,,0.7952,0.2045,0.0003,excitatory
+16350988,pre-DN-VNC,BAla34,right,,0.0764,0.916,0.0076,inhibitory
+4518546,KC,MBNB A,left,excitatory,0.9999,0.0,0.0,excitatory
+15741865,MB-FBN,DALcl12-d,left,,0.0026,0.9965,0.0009,inhibitory
+16838915,unlabeled,unk,left,,0.0188,0.9811,1e-04,inhibitory
+17360286,pre-DN-VNC,DALv1,left,,0.0967,0.9031,0.0002,inhibitory
+11051740,MB-FFN,DPLam,left,,0.9745,0.0217,0.0038,excitatory
+8540770,MB-FBN,BAmd1,right,,0.0822,0.9143,0.0035,inhibitory
+5592307,PN,BAmas12_dor,right,,0.9231,0.0158,0.0611,excitatory
+13197236,LN,DAMv12_lat,left,,0.0032,0.9967,0.0002,inhibitory
+18412747,PN-somato,CM13_lat,left,,0.3127,0.6865,0.0008,inhibitory
+15673867,sensory,unk,left,,0.9997,0.0002,0.0,excitatory
+15573331,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+8256186,PN,BAmv3,right,excitatory,0.9999,1e-04,0.0,excitatory
+16630264,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+16631222,KC,MBNB D,left,excitatory,0.9999,1e-04,0.0,excitatory
+16939375,KC,MBNB D,left,excitatory,0.9999,1e-04,0.0,excitatory
+8393981,KC,MBNB B,left,excitatory,1.0,0.0,0.0,excitatory
+12371688,LHN,BLVa_t,left,,0.5588,0.2147,0.2265,excitatory
+8347613,LHN,BLVa_t,left,,0.0664,0.7049,0.2287,inhibitory
+10961507,LHN,BLVa12,left,,0.9974,0.0025,0.0,excitatory
+8864778,unlabeled,CPf,left,,0.9973,0.0025,0.0002,excitatory
+7540581,MB-FBN,BAla12,left,,0.0088,0.9911,0.0002,inhibitory
+4076389,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+2571761,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+8814524,PN-somato,DPMl_ant_dor,left,,0.6859,0.3136,0.0006,excitatory
+15722990,pre-DN-VNC,ni-neurons 2 MB,left,,0.9756,0.0239,0.0005,excitatory
+9252296,MB-FBN,DALv23,left,,0.2177,0.7817,0.0006,inhibitory
+12262910,MB-FBN,BAmd1,left,,0.2752,0.4058,0.319,inhibitory
+17822238,LN,BLVa12,right,,0.6264,0.3729,0.0007,excitatory
+5973097,pre-DN-SEZ,CPd,right,,0.826,0.1141,0.06,excitatory
+15541971,unlabeled,BAmd1,left,,0.0798,0.8576,0.0626,inhibitory
+13564607,pre-DN-VNC,DPMm1,right,,0.376,0.6227,0.0012,inhibitory
+14948339,CN,DPMl12,right,,0.0505,0.9493,0.0003,inhibitory
+9212816,CN,DPLc5,right,,0.0082,0.9916,0.0002,inhibitory
+17330632,CN,BAlp_ant,right,,0.4395,0.5598,0.0007,inhibitory
+14758420,LN,DALv1,right,,0.0269,0.9729,0.0002,inhibitory
+17237305,CN,DPMl12,left,,0.0042,0.9956,1e-04,inhibitory
+15800115,pre-DN-VNC,ni-neurons MB,right,,0.0161,0.9833,0.0006,inhibitory
+5859372,pre-DN-VNC,CM13_lat,right,,0.0057,0.9913,0.003,inhibitory
+16924423,pre-DN-VNC,CM13_med,right,,0.0149,0.8434,0.1417,inhibitory
+19090042,pre-DN-VNC,CM13_lat,right,,0.9939,0.006,1e-04,excitatory
+17435815,pre-DN-VNC,ni-neurons MB,right,,0.049,0.7301,0.2209,inhibitory
+18597845,unlabeled,DALcm12-m,left,,0.0213,0.9778,0.001,inhibitory
+10248031,pre-DN-VNC,CM13_lat,left,,0.0948,0.8618,0.0434,inhibitory
+5164129,pre-DN-VNC,BAmv12_ven,right,,0.9835,0.0134,0.0031,excitatory
+14313750,MB-FBN,BAmd1,left,,0.4374,0.5567,0.0059,inhibitory
+16386470,LHN,CPb,left,,0.057,0.011,0.9319,modulatory
+14082322,MBON,CPc,left,excitatory,0.1264,0.8725,0.0011,inhibitory
+5874480,unlabeled,DPLc_post_lat,left,,0.0267,0.973,0.0003,inhibitory
+14374534,pre-DN-VNC,BAlp_ant,right,,0.9943,0.0054,0.0003,excitatory
+9480916,pre-DN-VNC,ni-neurons MB,left,,0.0293,0.1376,0.8331,modulatory
+16852421,pre-DN-VNC,BAlp_ant,right,,0.0137,0.0057,0.9805,modulatory
+7025064,pre-DN-VNC,DALcm12-v,left,,0.2496,0.7495,0.0009,inhibitory
+3814701,DN-SEZ,CPf,left,,0.3172,0.682,0.0008,inhibitory
+17022668,DN-VNC,DPMm2,left,,0.9479,0.0519,0.0002,excitatory
+16851791,pre-DN-VNC,DPMl12,left,,0.0196,0.98,0.0004,inhibitory
+17975547,pre-DN-VNC,unk ventral  2,left,,0.8745,0.1253,0.0002,excitatory
+14898295,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+16631248,KC,MBNB D,left,excitatory,0.9999,1e-04,0.0,excitatory
+11785627,KC,MBNB D,left,excitatory,0.9999,0.0,0.0,excitatory
+16630024,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+14522124,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+15722867,KC,MBNB D,left,excitatory,0.9999,0.0,0.0,excitatory
+15734988,KC,MBNB D,left,excitatory,0.9999,0.0,0.0,excitatory
+8864096,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+8318678,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+15689373,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+14493841,PN-somato,CM4-dm,left,,0.7496,0.242,0.0084,excitatory
+5448622,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+8055671,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+13968203,DN-SEZ,BAmas12_ven,right,,0.9818,0.0181,1e-04,excitatory
+12260696,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15674262,sensory,unk,left,,0.9997,0.0003,0.0,excitatory
+15716309,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+12121795,PN,BAlc post,left,,0.539,0.0173,0.4437,excitatory
+15716094,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15615776,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+16393165,DN-SEZ,BAmas12_ven,right,,0.6989,0.3006,0.0004,excitatory
+10221622,DN-SEZ,BAla34,right,,0.8143,0.1854,0.0003,excitatory
+2608843,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+9835169,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+4874953,RGN,unk,left,,0.2061,0.7935,0.0004,inhibitory
+5469039,RGN,unk,right,,0.5366,0.463,0.0004,excitatory
+17356450,DN-SEZ,BAla34,left,,0.1146,0.8851,0.0003,inhibitory
+16782830,MBON,BLVa34,left,inhibitory,0.0362,0.9635,0.0003,inhibitory
+17277623,PN,BAla12,left,,0.2254,0.7743,0.0003,inhibitory
+17732291,DN-SEZ,DPMpl12,left,,0.0928,0.907,0.0003,inhibitory
+15725545,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+17608754,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+17762417,pre-DN-SEZ,unk,right,,0.3219,0.6777,0.0004,inhibitory
+12882387,LN,BAlc ant,left,,0.0131,0.9867,1e-04,inhibitory
+11691640,KC,MBNB B,left,excitatory,1.0,0.0,0.0,excitatory
+8263285,KC,MBNB C,left,excitatory,0.9999,1e-04,0.0,excitatory
+16651566,pre-DN-VNC,BLAv12_post,right,,0.9998,0.0002,0.0,excitatory
+10282065,PN-somato,BLAv12_lat,left,,0.9142,0.0838,0.002,excitatory
+4876839,pre-DN-VNC,BLAv12_ant,right,,0.0211,0.9786,0.0003,inhibitory
+8592501,pre-DN-VNC,BLP34,right,,0.9285,0.0712,0.0002,excitatory
+14680483,pre-DN-VNC,DPLc_post_med,right,,0.0632,0.6105,0.3263,inhibitory
+10276161,pre-DN-VNC,DALd,right,,0.1951,0.0401,0.7648,modulatory
+18909888,unlabeled,DPLal1-3,right,,0.3585,0.6411,0.0004,inhibitory
+20479904,pre-DN-VNC,BLP34,right,,0.9938,0.0062,1e-04,excitatory
+5805651,pre-DN-VNC,BAlp_ant,right,,0.0189,0.007,0.974,modulatory
+8161142,pre-DN-VNC,DALcm12-v,right,,0.1376,0.8592,0.0032,inhibitory
+5895651,pre-DN-VNC,CM13_lat,right,,0.9998,0.0002,0.0,excitatory
+15474790,CN,BAmd1,left,,0.0078,0.992,1e-04,inhibitory
+18163015,unlabeled,ni-neurons 2 MB,right,,0.9185,0.0813,0.0002,excitatory
+5688091,DN-SEZ,CPe,left,,0.0184,0.9814,1e-04,inhibitory
+19143114,unlabeled,BLP34,right,,0.3491,0.6503,0.0006,inhibitory
+7338309,DN-SEZ,DPMpl12,left,,0.0023,0.9976,1e-04,inhibitory
+8513389,KC,MBNB A,left,excitatory,0.9999,1e-04,0.0,excitatory
+16210988,KC,MBNB B,left,excitatory,0.9999,0.0,0.0,excitatory
+6704232,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+8865199,KC,MBNB C,left,excitatory,0.9999,1e-04,0.0,excitatory
+17321919,DN-SEZ,DPMl_ant_dor,left,,0.0042,0.9957,1e-04,inhibitory
+10367190,pre-DN-VNC,BAlp_ant,right,,0.9983,0.0017,1e-04,excitatory
+4127096,pre-DN-VNC,BLP34,right,,0.9593,0.0405,0.0002,excitatory
+5615961,RGN,unk,left,,0.3262,0.6733,0.0004,inhibitory
+5053417,PN,BAmas12_ven,left,,0.9993,0.0006,0.0,excitatory
+12452356,unlabeled,BAlc post,left,,0.9994,0.0006,0.0,excitatory
+12585379,unlabeled,BAla12,left,,0.0797,0.9201,0.0003,inhibitory
+16906721,PN,BAmas12_dor,left,,0.8629,0.1368,0.0002,excitatory
+5936935,pre-DN-VNC,DPMpl3,right,,0.0049,0.0332,0.9619,modulatory
+8571259,pre-DN-VNC,DPMm1,right,,0.9841,0.004,0.0118,excitatory
+2584838,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+12548756,pre-DN-VNC,BLAvm post,right,,0.0097,0.0041,0.9862,modulatory
+5088293,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+17036160,PN,BAmd1,right,,0.9997,0.0003,1e-04,excitatory
+17165286,unlabeled,DPLm2,left,,0.0184,0.9813,0.0003,inhibitory
+10963761,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+11717014,pre-DN-VNC,BLP12,left,,0.9522,0.0476,1e-04,excitatory
+11717040,unlabeled,BLP12,left,,0.9867,0.0132,1e-04,excitatory
+17729973,pre-DN-VNC,CPd,left,,0.074,0.7681,0.1578,inhibitory
+17813001,pre-DN-SEZ,DPMl12_post,right,,0.0568,0.943,0.0002,inhibitory
+1065967,DN-VNC,DPMl_ant_ven,right,,0.9979,0.002,0.0,excitatory
+20443362,pre-DN-VNC,BLP34,right,,0.932,0.0679,0.0002,excitatory
+16115255,DN-VNC,CM13_lat,right,,0.9983,0.0016,0.0,excitatory
+9447255,LN,DPLp,left,,0.004,0.9959,1e-04,inhibitory
+8884212,unlabeled,unk,left,,0.0174,0.9824,0.0002,inhibitory
+11027071,pre-DN-VNC,DPLm1,left,,0.9344,0.0654,0.0002,excitatory
+13832416,PN,BAmas12_dor,left,,0.9927,0.0072,1e-04,excitatory
+17015609,MB-FFN,unk,left,,0.9912,0.0088,1e-04,excitatory
+16095576,unlabeled,DPLm2,left,,0.067,0.9328,0.0002,inhibitory
+11623145,pre-DN-VNC,DPLl,right,,0.0989,0.9008,0.0002,inhibitory
+8639662,unlabeled,DPLm2,left,,0.0734,0.9264,0.0002,inhibitory
+16742642,pre-DN-SEZ,DPLam,left,,0.9851,0.0148,1e-04,excitatory
+14782250,unlabeled,BLAv12_ant,left,,0.9425,0.0573,0.0002,excitatory
+17654973,pre-DN-VNC,BLP12,right,,0.9982,0.0018,0.0,excitatory
+1805669,pre-DN-VNC,BLP34,right,,0.5864,0.4133,0.0003,excitatory
+7983899,MBIN,CPc,left,modulatory,0.0045,0.0021,0.9934,modulatory
+17359111,DN-SEZ,BAmas12_ven,left,,0.9796,0.0203,1e-04,excitatory
+5057916,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+16431065,unlabeled,BAla34,left,,0.9785,0.0214,1e-04,excitatory
+9838294,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15688523,pre-DN-VNC,CPa,right,,0.3704,0.6292,0.0005,inhibitory
+12935706,pre-DN-VNC,BAlp_ant,left,,0.0873,0.0593,0.8534,modulatory
+7589765,DN-VNC,CPf,right,,0.9991,0.0009,0.0,excitatory
+2669331,unlabeled,DPMpm1,right,,0.9993,0.0007,0.0,excitatory
+16484888,unlabeled,unk,right,,0.155,0.0195,0.8255,modulatory
+7692008,unlabeled,CPb,right,,0.812,0.1876,0.0003,excitatory
+13948718,pre-DN-VNC,DAMv12_lat,right,,0.0581,0.9413,0.0006,inhibitory
+8471817,pre-DN-SEZ,BLAl,right,,0.5133,0.4861,0.0006,excitatory
+19880740,pre-DN-VNC,CPa,left,,0.4182,0.5803,0.0015,inhibitory
+14514597,LHN,BLVa_t,left,,0.0878,0.8843,0.0279,inhibitory
+5090549,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+14797760,PN-somato,DPlal1-3_lat,left,,0.0753,0.9244,0.0003,inhibitory
+11197975,unlabeled,CPbl,left,,0.0121,0.9878,1e-04,inhibitory
+13199414,MB-FFN,DPLam,left,,0.9957,0.0039,0.0005,excitatory
+7627878,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+17360266,pre-DN-VNC,DALv1,left,,0.0136,0.9861,0.0003,inhibitory
+16937815,CN,DPMm1,left,,0.8118,0.1879,0.0003,excitatory
+17732076,unlabeled,DPlal1-3_ant,left,,0.9949,0.005,1e-04,excitatory
+16415910,pre-DN-VNC,DPMpl12,left,,0.013,0.9142,0.0729,inhibitory
+11079069,pre-DN-VNC,DPMl34_post,left,,0.4887,0.5109,0.0004,inhibitory
+1591270,pre-DN-VNC,BAla34,right,,0.6721,0.0755,0.2524,excitatory
+16434824,unlabeled,BAla34,left,,0.9813,0.0186,1e-04,excitatory
+16422744,pre-DN-VNC,BAlp4,left,,0.997,0.003,1e-04,excitatory
+15985265,unlabeled,BLDc,left,,0.2283,0.7713,0.0004,inhibitory
+15601640,pre-DN-SEZ,DALl1,right,,0.6482,0.3498,0.002,excitatory
+8451818,CN,DPMl_ant_dor,right,,0.8012,0.19,0.0089,excitatory
+3232808,LHN,BLVa34,right,,0.2719,0.7277,0.0004,inhibitory
+5606265,ascending,unk,left,,0.0861,0.9133,0.0005,inhibitory
+16444754,unlabeled,ni-neurons MB,left,,0.0073,0.9925,1e-04,inhibitory
+17466463,pre-DN-VNC,CM13_lat,right,,0.9995,0.0004,0.0,excitatory
+5893912,pre-DN-VNC,CM13_lat,right,,0.9995,0.0004,1e-04,excitatory
+18485293,DN-VNC,ni-neurons MB,left,,0.9673,0.0325,1e-04,excitatory
+17355864,pre-DN-VNC,BAla34,right,,0.4768,0.3894,0.1338,excitatory
+8127390,pre-DN-VNC,DPMl34_post,right,,0.1948,0.8045,0.0006,inhibitory
+14522404,ascending,unk,left,inhibitory,0.1601,0.7783,0.0616,inhibitory
+15716127,sensory,unk,left,,0.9997,0.0003,0.0,excitatory
+12424328,PN,BAlc post,left,,0.9981,0.001,0.001,excitatory
+11745381,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15715643,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+3925724,RGN,ncc_d,left,,0.7544,0.2452,0.0004,excitatory
+13665529,CN,unk,right,,0.0329,0.9669,0.0002,inhibitory
+17658943,unlabeled,CPa,right,,0.9938,0.0061,1e-04,excitatory
+11286854,PN-somato,BLVa34,left,,0.8775,0.1223,0.0002,excitatory
+12279941,pre-DN-SEZ,unk,left,,0.0649,0.9349,0.0002,inhibitory
+17170215,unlabeled,BLAd,left,,0.2394,0.7602,0.0003,inhibitory
+17488886,unlabeled,DPlal1-3_med,left,,0.7072,0.2925,0.0004,excitatory
+15063529,unlabeled,BLVa12,left,,0.9813,0.0186,1e-04,excitatory
+8167696,pre-DN-VNC,DPLam,left,,0.9988,0.0011,0.0,excitatory
+5671303,pre-DN-VNC,DPlal1-3_ant,left,,0.989,0.0109,1e-04,excitatory
+12366640,unlabeled,BLVa_t,left,,0.9592,0.0406,0.0002,excitatory
+12367135,pre-DN-VNC,BLVa_t,left,,0.9967,0.0032,1e-04,excitatory
+16686371,unlabeled,CPa,left,,0.0253,0.9746,1e-04,inhibitory
+12279909,pre-DN-SEZ,BLAl,left,,0.0405,0.9593,0.0002,inhibitory
+17513284,unlabeled,BLAv12_ant,left,,0.1556,0.8439,0.0005,inhibitory
+5678582,unlabeled,CPa,left,,0.964,0.0359,1e-04,excitatory
+16545179,pre-DN-VNC,BAmv12_ven,left,,0.9992,0.0005,0.0003,excitatory
+14621584,pre-DN-VNC,BAla34,left,,0.2837,0.6955,0.0208,inhibitory
+17360404,pre-DN-VNC,DALv23,left,,0.0697,0.9301,0.0002,inhibitory
+15640893,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+17086412,pre-DN-VNC,BLVa_t,left,,0.9969,0.003,0.0,excitatory
+15586949,pre-DN-SEZ,BLVp1,left,,0.921,0.0788,0.0002,excitatory
+5080991,pre-DN-VNC,BAla34,left,,0.9855,0.0144,1e-04,excitatory
+8347907,pre-DN-VNC,BLVa_t,left,,0.9895,0.0104,1e-04,excitatory
+17468727,unlabeled,BLP34,left,,0.9942,0.0057,1e-04,excitatory
+12367568,PN-somato,BLVa_t,left,,0.0464,0.9534,0.0002,inhibitory
+12366224,pre-DN-VNC,BLVa_t,left,,0.9961,0.0038,1e-04,excitatory
+17224013,pre-DN-SEZ,DALl1,left,,0.0942,0.9056,0.0002,inhibitory
+17223643,unlabeled,BLVp1,left,,0.5551,0.4445,0.0004,excitatory
+20981306,unlabeled,BLAv12_lat,left,,0.2129,0.7868,0.0003,inhibitory
+20981350,unlabeled,unk,left,,0.1332,0.8666,0.0003,inhibitory
+8347720,pre-DN-VNC,BLVa_t,left,,0.0277,0.9721,0.0002,inhibitory
+20812872,unlabeled,BLAv12_lat,left,,0.1698,0.8299,0.0003,inhibitory
+3232277,CN,BLVa34,right,,0.2096,0.79,0.0003,inhibitory
+10959064,pre-DN-VNC,BAla34,right,,0.9987,0.0013,0.0,excitatory
+18604097,DN-VNC,DPMl_ant_ven,right,,0.9975,0.0025,0.0,excitatory
+5778133,pre-DN-VNC,BLP34,left,,0.9971,0.0028,0.0,excitatory
+18425189,unlabeled,CPb,right,,0.5727,0.4268,0.0005,excitatory
+15632282,unlabeled,DPLl,left,,0.0424,0.9571,0.0005,inhibitory
+7590264,DN-VNC,CPe,right,,0.9976,0.0024,0.0,excitatory
+16369928,unlabeled,BLAvm ant,right,,0.0862,0.9136,0.0002,inhibitory
+10946002,CN,BLVp2,right,,0.1821,0.8175,0.0004,inhibitory
+15680292,unlabeled,BLVp1,right,,0.8543,0.1454,0.0003,excitatory
+15589411,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+10167116,DN-SEZ,BAla34,right,,0.08,0.9197,0.0003,inhibitory
+15334461,DN-SEZ,BAmas12_ven,right,,0.9954,0.0046,1e-04,excitatory
+12253020,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+5760480,pre-DN-VNC,BLP34,left,,0.6472,0.3525,0.0003,excitatory
+10583715,pre-DN-VNC,DPMm1,left,,0.7132,0.0239,0.263,excitatory
+11073313,pre-DN-VNC,DPMpl12,left,,0.9952,0.0048,1e-04,excitatory
+15451084,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+14617508,pre-DN-VNC,DPLc_post_med,left,,0.0761,0.0492,0.8747,modulatory
+6250655,unlabeled,BAlc post,right,,0.9994,0.0006,0.0,excitatory
+16388736,DN-VNC,CM4-vm,right,,0.9923,0.0076,1e-04,excitatory
+19298625,DN-VNC,CM4-vm,left,,0.9702,0.0297,0.0002,excitatory
+15548694,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+10760217,unlabeled,DPMpm1,left,,0.9994,0.0006,0.0,excitatory
+5995125,DN-VNC,DPMl12_post,right,,0.9991,0.0009,0.0,excitatory
+2667980,unlabeled,DPMm1,right,,0.9985,0.0014,0.0,excitatory
+13849274,unlabeled,BLAv12_post,right,,0.9993,0.0006,0.0,excitatory
+16026677,CN,BAlp_ant,left,,0.0177,0.982,0.0003,inhibitory
+10229852,PN-somato,CM13_lat,left,,0.3784,0.621,0.0005,inhibitory
+17353986,DN-VNC,DPMl_ant_ven,left,,0.998,0.002,0.0,excitatory
+17732311,DN-VNC,DPMl,left,,0.9995,0.0004,0.0,excitatory
+20421224,pre-DN-VNC,CM13_lat,left,,0.9993,0.0006,0.0,excitatory
+8263140,KC,MBNB C,left,excitatory,0.9999,1e-04,0.0,excitatory
+14255342,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+17850822,pre-DN-SEZ,BAlp4,right,,0.9991,0.0009,0.0,excitatory
+15716701,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+5870071,MB-FBN,DALv23,left,,0.0881,0.9116,0.0003,inhibitory
+16683883,RGN,ncc_d,left,,0.7558,0.2438,0.0004,excitatory
+5900426,DN-VNC,DALd,right,,0.9974,0.0026,0.0,excitatory
+15468308,CN,BAlp_ant,left,,0.0538,0.946,0.0003,inhibitory
+11303036,pre-DN-VNC,CM4-dm,left,,0.0105,0.004,0.9855,modulatory
+16383966,pre-DN-VNC,BAmd1,left,,0.0194,0.0077,0.9729,modulatory
+17297936,pre-DN-VNC,DPMpl12,right,,0.2483,0.7514,0.0004,inhibitory
+4812481,pre-DN-VNC,BAmv12_ven,right,,0.4771,0.5219,0.001,inhibitory
+15516413,pre-DN-VNC,DALcm12-v,left,,0.7538,0.2459,0.0003,excitatory
+16950121,PN-somato,DALcm12-v,left,,0.4927,0.5037,0.0036,inhibitory
+7057730,pre-DN-VNC,DALcm12-v,left,,0.5171,0.4824,0.0005,excitatory
+12782494,pre-DN-SEZ,DPMpl12,left,,0.0056,0.9943,1e-04,inhibitory
+16492104,MB-FFN,DPLm1,left,,0.4985,0.5011,0.0004,inhibitory
+16683943,RGN,ncc_d,left,,0.9301,0.0697,0.0002,excitatory
+3926904,RGN,ncc_d,left,,0.9961,0.0038,1e-04,excitatory
+7476468,RGN,ncc_d,left,,0.3193,0.6803,0.0004,inhibitory
+13395814,pre-DN-SEZ,DPLc_post_lat,left,,0.082,0.9178,0.0002,inhibitory
+3814651,LHN,DPLd,left,,0.0462,0.9528,0.001,inhibitory
+10792617,pre-DN-VNC,DPMpm1,left,,0.9516,0.0371,0.0113,excitatory
+11687072,unlabeled,CPbl,left,,0.017,0.9829,0.0002,inhibitory
+13966828,unlabeled,DPLl,left,,0.1182,0.8816,0.0003,inhibitory
+9436520,pre-DN-SEZ,DPLc_post_lat,left,,0.9302,0.0696,0.0002,excitatory
+15607335,pre-DN-SEZ,DALl1,right,,0.8711,0.0337,0.0952,excitatory
+8838927,MB-FFN,BAla12,left,,0.0342,0.9656,0.0002,inhibitory
+16928740,DN-VNC,DALcm12-v,left,,0.9972,0.0028,0.0,excitatory
+13736919,DN-VNC,BAmd2_v,left,,0.9834,0.0165,1e-04,excitatory
+5955853,RGN,ncc_d,right,,0.997,0.003,1e-04,excitatory
+3727026,RGN,DPLm2,right,,0.8302,0.1695,0.0003,excitatory
+9640873,ascending,unk,right,,0.0214,0.9779,0.0007,inhibitory
+5116147,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+17827011,pre-DN-VNC,unk,left,,0.9895,0.0104,1e-04,excitatory
+15678441,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+16435325,PN,BAla34,left,,0.9987,0.0013,0.0,excitatory
+2797480,pre-DN-VNC,DPLc_post_med,left,,0.0401,0.9594,0.0006,inhibitory
+16340461,pre-DN-VNC,DPMl12,right,,0.0181,0.9818,0.0002,inhibitory
+17587726,DN-VNC,BAmv12_ven,right,,0.999,0.0009,0.0,excitatory
+14460113,KC,MBNB B,left,excitatory,0.9999,1e-04,0.0,excitatory
+15590793,unlabeled,BLVa34,left,,0.1255,0.8742,0.0003,inhibitory
+15590761,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+14501257,pre-DN-VNC,BAmv12_dor,right,,0.9993,0.0006,0.0,excitatory
+13084891,unlabeled,BAlp_ant,right,,0.9988,0.0011,0.0,excitatory
+13137623,pre-DN-VNC,DPlal1-3_lat,right,,0.9997,0.0002,0.0,excitatory
+17769815,unlabeled,CM13_med,left,,0.0025,0.9974,1e-04,inhibitory
+17557290,CN,BLVp2,left,,0.4814,0.5177,0.001,inhibitory
+11011058,CN,DPMpl12,left,,0.016,0.9839,0.0002,inhibitory
+12478620,PN,BAla12,left,,0.2777,0.7187,0.0036,inhibitory
+15938337,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+13242252,pre-DN-VNC,CPb,right,,0.9993,0.0006,0.0,excitatory
+20556072,DN-VNC,DPMpl12,left,,0.9964,0.0036,1e-04,excitatory
+6623049,LN,BLVa12,left,,0.9724,0.0275,1e-04,excitatory
+15608355,PN,BAlc post,left,,0.9997,0.0003,0.0,excitatory
+2669844,DN-VNC,DPMm1,right,,0.9994,0.0005,0.0,excitatory
+11736972,sensory,unk,left,,0.9997,0.0003,0.0,excitatory
+15588800,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15699715,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+3036249,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+18648531,CN,DPlal1-3_lat,left,,0.0481,0.9517,0.0002,inhibitory
+19017386,pre-DN-VNC,DPMl12,left,,0.1564,0.8208,0.0228,inhibitory
+15522777,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+10766722,unlabeled,DPMpm2,left,,0.9786,0.0213,1e-04,excitatory
+17927604,pre-DN-SEZ,DPLc_post_lat,left,,0.0495,0.9503,0.0002,inhibitory
+12089601,PN,BAlc post,left,,0.9998,0.0002,0.0,excitatory
+11717045,unlabeled,BLP12,left,,0.9447,0.0551,0.0002,excitatory
+7529574,RGN,ncc_d,right,,0.999,0.001,0.0,excitatory
+12923749,pre-DN-SEZ,BLAv12_lat,left,,0.4074,0.5923,0.0003,inhibitory
+16444758,pre-DN-SEZ,DPLc_post_med,left,,0.4492,0.5504,0.0004,inhibitory
+13818467,pre-DN-SEZ,unk,left,,0.0223,0.9776,1e-04,inhibitory
+15861524,KC,MBNB A,left,excitatory,0.9999,0.0,0.0,excitatory
+6729443,pre-DN-VNC,BLVa_t,left,,0.9994,0.0005,0.0,excitatory
+17728695,pre-DN-VNC,BAlp_ant,left,,0.8358,0.1639,0.0002,excitatory
+18087179,PN,BAla34,left,,0.9994,0.0005,0.0,excitatory
+17036132,PN,BAmd1,right,,0.9995,0.0004,1e-04,excitatory
+15609885,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+12670738,MB-FFN,BAla12,left,,0.0194,0.9804,0.0002,inhibitory
+12500843,unlabeled,BAla12,left,,0.0468,0.9531,0.0002,inhibitory
+16434560,pre-DN-SEZ,BAla34,left,,0.9948,0.0051,1e-04,excitatory
+14723506,pre-DN-SEZ,BAlp4,left,,0.9914,0.0086,1e-04,excitatory
+16316981,DN-SEZ,BAmas12_dor,right,,0.013,0.9868,1e-04,inhibitory
+4847079,pre-DN-VNC,DALcm12-v,right,,0.0839,0.9158,0.0003,inhibitory
+16445073,pre-DN-VNC,DPLc5,left,,0.0195,0.9802,0.0003,inhibitory
+16959698,unlabeled,CPa,left,,0.9878,0.0121,1e-04,excitatory
+8640212,unlabeled,unk,left,,0.9786,0.0213,1e-04,excitatory
+17360022,pre-DN-VNC,DPlal1-3_lat,left,,0.9977,0.0022,0.0,excitatory
+7168356,pre-DN-VNC,BAlc post,left,,0.977,0.0092,0.0138,excitatory
+17729888,unlabeled,CPa,left,,0.506,0.4936,0.0004,excitatory
+10945581,unlabeled,BLVp2,right,,0.9938,0.0035,0.0027,excitatory
+16852622,DN-VNC,DALcm12-v,left,,0.9961,0.0038,1e-04,excitatory
+16972043,MB-FFN,unk,left,,0.8428,0.157,0.0002,excitatory
+2504517,pre-DN-VNC,CM13_med,right,,0.9983,0.0016,0.0,excitatory
+12422355,pre-DN-VNC,CM13_med,right,,0.9953,0.0046,1e-04,excitatory
+12420898,pre-DN-VNC,BAmv12_ven,left,,0.4078,0.5918,0.0003,inhibitory
+15525858,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15530882,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15658013,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15572414,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+13370624,pre-DN-VNC,DALv1,left,,0.8376,0.13,0.0324,excitatory
+2659504,pre-DN-VNC,CM4-dm,right,,0.2974,0.0461,0.6565,modulatory
+19167389,pre-DN-VNC,unk ventral,right,,0.9849,0.0029,0.0122,excitatory
+10568310,unlabeled,DPMm1,left,,0.9445,0.0553,0.0002,excitatory
+7439909,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+16348875,pre-DN-SEZ,DALl1,left,,0.1303,0.8695,0.0002,inhibitory
+15605301,pre-DN-SEZ,DALl1,left,,0.7844,0.0786,0.137,excitatory
+8974428,LHN,DPLc_post_lat,left,,0.2509,0.7477,0.0013,inhibitory
+16945771,ascending,unk,right,,0.0375,0.9623,0.0003,inhibitory
+15560623,DN-VNC,DALcm12-v,right,,0.9976,0.0024,1e-04,excitatory
+15656435,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+17244655,LHN,DPLm2,left,,0.9579,0.0419,0.0002,excitatory
+15611791,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+8995807,PN,BAla34,right,,0.9987,0.0013,0.0,excitatory
+7556564,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+8810739,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+16629886,unlabeled,BLAvm ant,right,,0.9876,0.0123,1e-04,excitatory
+17378548,unlabeled,BLVa34,right,,0.159,0.8407,0.0003,inhibitory
+17658927,unlabeled,CPa,right,,0.9991,0.0009,0.0,excitatory
+9845997,unlabeled,DPLam,right,,0.9886,0.0113,1e-04,excitatory
+7485368,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+3071301,sensory,unk,right,,0.9997,0.0003,0.0,excitatory
+15680093,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+17728632,unlabeled,BAlc post,left,,0.999,0.0009,0.0,excitatory
+3727004,RGN,unk,right,,0.9395,0.0603,0.0002,excitatory
+12832017,MB-FFN,CM13_lat,left,,0.0455,0.9543,0.0002,inhibitory
+9239759,pre-DN-VNC,ni-neurons MB,left,,0.756,0.1838,0.0602,excitatory
+16547292,pre-DN-VNC,BAmv12_dor,left,,0.9892,0.0105,0.0003,excitatory
+19091995,pre-DN-VNC,unk ventral,left,,0.0265,0.4827,0.4908,modulatory
+18267838,pre-DN-VNC,DALv23,left,,0.2701,0.7295,0.0003,inhibitory
+10355356,pre-DN-VNC,CM13_med,left,,0.9702,0.0296,1e-04,excitatory
+8801736,pre-DN-VNC,DPMl_ant_dor,left,,0.0042,0.029,0.9668,modulatory
+8801715,pre-DN-VNC,unk ventral,left,,0.0118,0.0318,0.9563,modulatory
+17587734,DN-SEZ,BAmv12_ven,right,,0.0146,0.9852,0.0002,inhibitory
+13007383,DN-SEZ,BAmv12_dor,right,,0.0128,0.9871,1e-04,inhibitory
+5163599,unlabeled,DPMpm1,right,,0.9992,0.0007,0.0,excitatory
+10317031,pre-DN-VNC,CM13_med,left,,0.9415,0.0225,0.036,excitatory
+17354403,DN-VNC,DPMl_ant_dor,left,,0.9991,0.0009,0.0,excitatory
+10238739,pre-DN-VNC,CM13_lat,left,,0.9944,0.0056,0.0,excitatory
+17334530,unlabeled,DPLc_post_med,left,,0.0119,0.9878,0.0003,inhibitory
+16267292,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+17629213,unlabeled,BAlp_ant,right,,0.6331,0.3665,0.0004,excitatory
+10875178,pre-DN-VNC,BLP34,right,,0.1737,0.0498,0.7764,modulatory
+16342197,pre-DN-VNC,DPMm2,left,,0.0207,0.2472,0.7321,modulatory
+7955278,DN-SEZ,DPMm2,left,,0.9699,0.03,1e-04,excitatory
+15595607,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+11029359,CN,BLVa34,left,,0.0618,0.9379,0.0002,inhibitory
+7283193,unlabeled,ni-neurons 2 MB,left,,0.2199,0.7798,0.0003,inhibitory
+15589738,pre-DN-VNC,BAmv12_dor,right,,0.9982,0.0017,0.0,excitatory
+9094797,unlabeled,ni-neurons 2 MB,right,,0.5474,0.4522,0.0004,excitatory
+8059283,ascending,unk,left,,0.0206,0.9792,0.0002,inhibitory
+8142831,pre-DN-VNC,unk,left,,0.0516,0.586,0.3625,inhibitory
+13986477,LHN,BLVa_t,right,,0.0907,0.9071,0.0022,inhibitory
+17777981,pre-DN-VNC,unk ventral,left,,0.053,0.1547,0.7923,modulatory
+5116861,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+5095269,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+17360282,pre-DN-VNC,DALv1,left,,0.0525,0.0376,0.9099,modulatory
+19298644,DN-VNC,CM4-vm,left,,0.9781,0.0216,0.0002,excitatory
+17328580,pre-DN-SEZ,BAla34,right,,0.9994,0.0005,0.0,excitatory
+3043970,unlabeled,DPMl_ant_ven,left,,0.074,0.0151,0.9109,modulatory
+11717030,unlabeled,BLP12,left,,0.9867,0.0132,1e-04,excitatory
+15700147,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+15714330,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+15711289,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+17658907,unlabeled,CPa,right,,0.993,0.0069,1e-04,excitatory
+12551020,pre-DN-VNC,DALv1,left,,0.0202,0.9794,0.0005,inhibitory
+17360296,LN,DALv1,left,,0.0031,0.9968,1e-04,inhibitory
+21590958,pre-DN-VNC,BLP34,right,,0.7679,0.2318,0.0003,excitatory
+17728723,unlabeled,BAlp_ant,left,,0.8815,0.1182,0.0002,excitatory
+19880680,unlabeled,BLAl,left,,0.7305,0.2692,0.0003,excitatory
+16188942,PN,BAmas12_ven,right,,0.9995,0.0004,0.0,excitatory
+18088813,pre-DN-VNC,CM4-vm,left,,0.9852,0.0147,1e-04,excitatory
+17355860,unlabeled,BAla34,right,,0.9834,0.0166,1e-04,excitatory
+12030078,DN-VNC,DPMm2,right,,0.5628,0.4368,0.0004,excitatory
+11157622,PN,BAmd1,left,,0.9994,0.0006,0.0,excitatory
+13242336,unlabeled,BAla12,right,,0.027,0.9728,0.0002,inhibitory
+17729167,unlabeled,BLDc,left,,0.0252,0.9746,0.0002,inhibitory
+17362538,pre-DN-VNC,BLVa_t,right,,0.9646,0.0353,1e-04,excitatory
+16366055,pre-DN-VNC,BLAvm ant,left,,0.9937,0.0062,1e-04,excitatory
+15713374,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15730645,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+19051631,unlabeled,BLP34,left,,0.6719,0.3278,0.0003,excitatory
+17933822,unlabeled,BLVa12,left,,0.987,0.0129,1e-04,excitatory
+17660233,pre-DN-VNC,CM4-vm,right,,0.234,0.7657,0.0003,inhibitory
+16501652,unlabeled,BLVa12,left,,0.9913,0.0087,1e-04,excitatory
+19929273,unlabeled,BLP34,left,,0.9233,0.0765,0.0002,excitatory
+16547297,pre-DN-VNC,BAmv12_dor,left,,0.5154,0.4843,0.0003,excitatory
+8809171,unlabeled,BAlp_ant,left,,0.1377,0.862,0.0004,inhibitory
+20911961,DN-VNC,unk ventral  3,right,,0.9993,0.0006,0.0,excitatory
+8790590,MB-FFN,unk,right,,0.998,0.002,0.0,excitatory
+5855343,unlabeled,CM13_lat,right,,0.2798,0.7198,0.0004,inhibitory
+17298108,unlabeled,CM13_med,right,,0.9828,0.0171,1e-04,excitatory
+2964760,pre-DN-VNC,DPLd,left,,0.8822,0.1176,0.0002,excitatory
+17654519,DN-SEZ,BAlp_ant,right,,0.1163,0.8834,0.0003,inhibitory
+17587710,unlabeled,BAla34,right,,0.934,0.0658,0.0002,excitatory
+11891098,pre-DN-VNC,BAla34,right,,0.9996,0.0003,1e-04,excitatory
+19884188,unlabeled,BLVp2,left,,0.9868,0.0131,1e-04,excitatory
+16443509,pre-DN-VNC,BAla12,right,,0.0448,0.955,0.0002,inhibitory
+17937991,pre-DN-VNC,BLVa_t,right,,0.9995,0.0004,0.0,excitatory
+11468088,pre-DN-VNC,DALv23,left,,0.5651,0.4346,0.0004,excitatory
+16427492,MB-FBN,DALv23,left,,0.0719,0.9278,0.0003,inhibitory
+13644685,pre-DN-VNC,BAlp4,right,,0.9995,0.0005,0.0,excitatory
+15589591,pre-DN-VNC,BAlp4,right,,0.9996,0.0004,0.0,excitatory
+17484564,unlabeled,DPMl_ant_dor,left,,0.1643,0.8345,0.0012,inhibitory
+9154024,pre-DN-VNC,DALv23,left,,0.8607,0.1391,0.0002,excitatory
+15512408,pre-DN-VNC,DALcm12-v,left,,0.0242,0.9757,1e-04,inhibitory
+5162462,pre-DN-VNC,BAmv12_ven,right,,0.875,0.1248,0.0003,excitatory
+10596949,pre-DN-VNC,DPMm1,left,,0.9645,0.0354,0.0002,excitatory
+17587730,DN-VNC,BAmv12_ven,right,,0.9989,0.001,0.0,excitatory
+15674269,MB-FFN,BAlp4,right,,0.9994,0.0006,0.0,excitatory
+17304269,DN-SEZ,DPMpl3,right,,0.0492,0.9506,0.0002,inhibitory
+8348277,pre-DN-VNC,BLVa_t,left,,0.7884,0.2113,0.0003,excitatory
+19361427,DN-VNC,DALd,left,,0.9979,0.0021,1e-04,excitatory
+16561224,DN-SEZ,BAmd2_v,left,,0.0029,0.997,1e-04,inhibitory
+16950097,pre-DN-VNC,DALcm12-v,left,,0.0998,0.8999,0.0002,inhibitory
+17378648,DN-VNC,DPMl12_post,right,,0.9835,0.0163,1e-04,excitatory
+13167730,pre-DN-VNC,BAla12,right,,0.2736,0.726,0.0004,inhibitory
+18187865,unlabeled,BAlp_ant,right,,0.9578,0.042,0.0002,excitatory
+7439913,DN-VNC,BAlp_ant,left,,0.9987,0.0013,0.0,excitatory
+17659014,DN-SEZ,CM4-dm,right,,0.1649,0.8348,0.0003,inhibitory
+15068806,PN-somato,BLVp2,right,,0.9989,0.0011,0.0,excitatory
+6252764,PN,BAlc post,right,,0.9996,0.0003,0.0,excitatory
+15398807,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+9577562,unlabeled,BLVp2,left,,0.7919,0.104,0.104,excitatory
+12420377,pre-DN-VNC,BLP12,left,,0.9379,0.0619,0.0002,excitatory
+17732071,unlabeled,DPLal1-3,left,,0.6444,0.3552,0.0003,excitatory
+15629759,pre-DN-VNC,CM4-dm,left,,0.1005,0.0365,0.8631,modulatory
+4110483,DN-VNC,BAmv12_ven,left,,0.9987,0.0013,0.0,excitatory
+17360262,LN,DALv1,left,,0.0071,0.9928,1e-04,inhibitory
+15541976,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15531916,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+16341507,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+17728781,pre-DN-VNC,BAlp4,left,,0.999,0.001,0.0,excitatory
+15672263,DN-VNC,DPMpl12,right,,0.9996,0.0004,0.0,excitatory
+17736755,DN-VNC,unk ventral  3,left,,0.9983,0.0017,0.0,excitatory
+17736748,DN-VNC,unk ventral  3,left,,0.9995,0.0005,0.0,excitatory
+17736641,DN-VNC,unk ventral  3,left,,0.1533,0.8463,0.0003,inhibitory
+11022546,pre-DN-VNC,DPMpl12,left,,0.0405,0.9593,0.0002,inhibitory
+17574013,pre-DN-VNC,ni-neurons 2 MB,left,,0.9997,0.0002,0.0,excitatory
+14638686,pre-DN-VNC,BAla34,left,,0.9934,0.0065,1e-04,excitatory
+17025508,DN-VNC,DPMl12_post,right,,0.9991,0.0008,0.0,excitatory
+15728017,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15934458,DN-VNC,BAlp_ant,right,,0.9974,0.0026,1e-04,excitatory
+19190681,DN-VNC,BAmd2_v,right,,0.8654,0.1344,0.0002,excitatory
+11003696,unlabeled,BLVa12,left,,0.9869,0.013,1e-04,excitatory
+13835439,pre-DN-VNC,BAla34,right,,0.9947,0.005,0.0003,excitatory
+17656886,DN-VNC,DPMpl12,right,,0.998,0.0019,0.0,excitatory
+13760954,DN-VNC,BAmd2_v,right,,0.9159,0.0839,0.0002,excitatory
+15547235,PN,BAmd1,left,,0.9988,0.001,1e-04,excitatory
+13634759,PN,BAla34,right,,0.9971,0.0028,1e-04,excitatory
+17729195,PN-somato,BLDc,left,,0.8599,0.1398,0.0003,excitatory
+17132009,unlabeled,BLVp2,right,,0.9947,0.003,0.0023,excitatory
+5167842,pre-DN-VNC,BAmv12_dor,right,,0.999,0.001,0.0,excitatory
+17658948,pre-DN-VNC,CPf,right,,0.9994,0.0006,0.0,excitatory
+20911955,DN-VNC,unk ventral  3,right,,0.2697,0.7299,0.0004,inhibitory
+15506094,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+16115501,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+18620885,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+18625446,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15564661,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15595823,sensory,unk,right,,0.9997,0.0002,0.0,excitatory
+15589362,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15651438,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+14492880,pre-DN-VNC,DPMl12_post,right,,0.9096,0.0381,0.0523,excitatory
+17587452,PN,BAla12,right,,0.994,0.006,1e-04,excitatory
+10018150,DN-VNC,CM4-dm,left,,0.9995,0.0004,0.0,excitatory
+10473853,pre-DN-VNC,DPMpl12,left,,0.1266,0.8731,0.0003,inhibitory
+10523825,pre-DN-VNC,BLVp2,left,,0.0304,0.9695,0.0002,inhibitory
+16863538,pre-DN-VNC,unk,left,,0.9901,0.0098,1e-04,excitatory
+14579509,pre-DN-VNC,TRdl post,left,,0.1752,0.4471,0.3777,inhibitory
+8723983,DN-VNC,CM13_lat,left,,0.9993,0.0007,0.0,excitatory
+8810141,pre-DN-VNC,CM13_med,left,,0.9888,0.011,1e-04,excitatory
+17655000,pre-DN-VNC,BLP12,right,,0.9818,0.0176,0.0006,excitatory
+10382824,pre-DN-VNC,DPMpl12,left,,0.9891,0.0107,1e-04,excitatory
+15409328,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+17589475,DN-VNC,CM4-dm,right,,0.9993,0.0006,1e-04,excitatory
+5768240,pre-DN-SEZ,unk,left,,0.7051,0.2946,0.0003,excitatory
+17356442,pre-DN-VNC,BAla12,left,,0.0105,0.9893,0.0002,inhibitory
+19785305,unlabeled,ni-neurons 2 MB,left,,0.3892,0.6103,0.0004,inhibitory
+16545101,pre-DN-VNC,BAmv12_ven,left,,0.6891,0.2962,0.0147,excitatory
+5689639,unlabeled,CM13_lat,left,,0.1706,0.8291,0.0003,inhibitory
+16690648,unlabeled,CM13_med,right,,0.0124,0.9874,1e-04,inhibitory
+16937799,pre-DN-VNC,unk,left,,0.2444,0.7528,0.0029,inhibitory
+15653432,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+16952671,DN-VNC,DALd,left,,0.9997,0.0003,0.0,excitatory
+16693923,pre-DN-VNC,unk,left,,0.9711,0.0287,1e-04,excitatory
+13724377,unlabeled,BAla34,right,,0.6799,0.3196,0.0005,excitatory
+14570370,unlabeled,BAla34,left,,0.8898,0.11,0.0003,excitatory
+15461769,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15507888,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+17732346,DN-VNC,DPMl,left,,0.9954,0.0046,1e-04,excitatory
+14651659,DN-VNC,BAmd2_v,left,,0.5444,0.4552,0.0004,excitatory
+11876076,pre-DN-VNC,BAlp4,left,,0.9991,0.0009,0.0,excitatory
+20379247,pre-DN-VNC,unk,left,,0.3494,0.6265,0.0241,inhibitory
+18123575,DN-VNC,BAla34,left,,0.9975,0.0025,0.0,excitatory
+16856369,PN-somato,DALv23,left,,0.5387,0.4609,0.0004,excitatory
+12998937,ascending,unk,left,,0.0156,0.9842,0.0002,inhibitory
+16141217,LHN,BLAv12_ant,left,,0.083,0.9167,0.0003,inhibitory
+14938436,ascending,unk,right,,0.0236,0.9762,0.0002,inhibitory
+17352824,pre-DN-VNC,DPlal1-3_lat,left,,0.993,0.007,1e-04,excitatory
+11013583,DN-VNC,CM4-dm,left,,0.9989,0.0011,0.0,excitatory
+17654991,pre-DN-VNC,BLP12,right,,0.961,0.0388,0.0002,excitatory
+12654063,pre-DN-SEZ,DPMl34_post,left,,0.9574,0.0425,0.0002,excitatory
+14039007,DN-VNC,BAlp_ant,right,,0.9989,0.0011,0.0,excitatory
+16547268,pre-DN-SEZ,BAmv12_dor,left,,0.9127,0.087,0.0002,excitatory
+15995958,pre-DN-VNC,BAlp4,left,,0.9987,0.0013,0.0,excitatory
+16950321,unlabeled,BLP34,left,,0.9916,0.0083,1e-04,excitatory
+17358891,DN-VNC,BAmd2_v,left,,0.4578,0.5418,0.0004,inhibitory
+11362589,PN-somato,DPMpl3,right,,0.2643,0.735,0.0008,inhibitory
+15998218,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+16952642,DN-VNC,DALd,left,,0.9995,0.0004,0.0,excitatory
+13775497,ascending,unk,right,,0.1873,0.8124,0.0002,inhibitory
+15532105,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+5577650,unlabeled,BLAl,left,,0.9101,0.0897,0.0002,excitatory
+17728730,unlabeled,BAlp_ant,left,,0.2877,0.7119,0.0004,inhibitory
+4059758,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15717229,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15725673,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+17732256,DN-VNC,DPMpl12,left,,0.9976,0.0023,0.0,excitatory
+17358864,DN-SEZ,BAmd2_v,left,,0.0032,0.9967,1e-04,inhibitory
+15671848,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+10792336,unlabeled,DPMpm1,left,,0.9989,0.0011,1e-04,excitatory
+16675987,DN-VNC,DPMl_ant_ven,left,,0.9987,0.0013,0.0,excitatory
+17736654,DN-VNC,unk ventral  3,left,,0.9984,0.0015,0.0,excitatory
+16856617,LN,DALv23,left,,0.022,0.9778,0.0002,inhibitory
+18458734,ascending,unk,left,inhibitory,0.999,0.001,0.0,excitatory
+15640425,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+17728896,unlabeled,BLAv12_ant,left,,0.8334,0.1663,0.0003,excitatory
+14913093,ascending,unk,right,,0.0226,0.9771,0.0002,inhibitory
+15653927,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+18695745,DN-SEZ,BAmv12_dor,left,,0.003,0.9969,1e-04,inhibitory
+15669682,pre-DN-VNC,BLVp1,left,,0.9881,0.0118,1e-04,excitatory
+20172310,LN,ni-neurons 2 MB,left,,0.0168,0.983,1e-04,inhibitory
+17075832,DN-VNC,BAlp_ant,left,,0.999,0.001,0.0,excitatory
+15639548,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+16547287,pre-DN-VNC,BAmv12_dor,left,,0.9995,0.0004,0.0,excitatory
+17543765,DN-VNC,BAla34,right,,0.9993,0.0007,0.0,excitatory
+20242957,unlabeled,BAla34,right,,0.9962,0.0038,0.0,excitatory
+19835787,pre-DN-VNC,DPMl12,left,,0.9987,0.0012,0.0,excitatory
+15445198,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15618756,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15671481,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15505837,sensory,unk,right,excitatory,0.9999,0.0,0.0,excitatory
+17877682,DN-VNC,BAmd2_v,right,,0.9919,0.008,1e-04,excitatory
+8070872,pre-DN-SEZ,BLP12,left,,0.012,0.9879,1e-04,inhibitory
+15508475,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15594038,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15629241,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+12026822,DN-SEZ,DPMm2,right,,0.961,0.0389,1e-04,excitatory
+13774384,ascending,unk,right,,0.0237,0.9762,1e-04,inhibitory
+15762568,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15620606,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15618976,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15617459,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15607180,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15610387,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15629355,sensory,unk,right,,0.9997,0.0002,0.0,excitatory
+15611642,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+4096703,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+15743905,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15672153,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15724520,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+18785124,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15914721,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15672957,sensory,unk,right,,0.9998,1e-04,0.0,excitatory
+15640567,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15615305,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+4030526,sensory,unk,right,excitatory,1.0,0.0,0.0,excitatory
+4044654,sensory,unk,right,excitatory,0.9999,1e-04,0.0,excitatory
+15715151,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15674083,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15680710,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15677030,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15727304,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15714845,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+19180425,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15713206,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15679484,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15678849,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15711222,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15715796,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+18305476,DN-SEZ,BAmv12_ven,left,,0.0066,0.9932,1e-04,inhibitory
+14531828,ascending,unk,right,,0.7394,0.2604,0.0003,excitatory
+11717025,unlabeled,BLP12,left,,0.998,0.0019,0.0,excitatory
+17356467,unlabeled,BAla34,left,,0.6622,0.3375,0.0003,excitatory
+15998899,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15996271,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15714173,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+15698623,sensory,unk,left,,0.9998,1e-04,0.0,excitatory
+5120097,sensory,unk,left,excitatory,1.0,0.0,0.0,excitatory
+15690955,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15629888,sensory,unk,right,,0.9998,0.0002,0.0,excitatory
+15998913,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+15730680,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15712024,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15690392,sensory,unk,left,,0.9998,0.0002,0.0,excitatory
+15690711,sensory,unk,left,,0.9997,0.0002,0.0,excitatory
+5120990,sensory,unk,left,excitatory,0.9999,1e-04,0.0,excitatory
+11717035,unlabeled,BLP12,left,,0.998,0.002,0.0,excitatory

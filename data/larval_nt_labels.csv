@@ -1,0 +1,810 @@
+skid,gt_name,nt_positive,nt_negative,evidence,source,in_brain_connectome
+7527710,13a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+4073353,13a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+4493199,13a PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8244823,13a PN right,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+2611805,1a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+2582391,1a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7865696,1a PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8252067,1a PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+40045,22c ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3954014,22c ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7865652,22c PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8248631,22c PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3592997,24a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3865952,24a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7198338,24a PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8245869,24a PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3768025,30a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+2584838,30a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7916593,30a PN left,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8256186,30a PN right,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3708875,33a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3872653,33a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+8021456,33a PN left,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+13589251,33a PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3465659,35a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3840345,35a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7934904,35a PN bilateral left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+7935088,35a PN bilateral right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3464773,42a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3827211,42a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3486381,42a PN left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8244723,42a PN right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3410499,42b ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+2608843,42b ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7873135,42b PN left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8245692,42b PN right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3716797,45a ORN left,acetylcholine,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3963891,45a ORN right,acetylcholine,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7852250,45a PN left,acetylcholine,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8247451,45a PN right,acetylcholine,,0,"Barnes et al. 2022, Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+5090549,45b ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3813723,45b ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7107433,45b PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8253413,45b PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3694515,47a & 33b ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3896629,47a & 33b ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7092417,47a & 33b PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8246750,47a & 33b PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017, Miroschnikow et al. 2018",True
+3771794,49a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7658146,49a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7515491,49a PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+11279244,49a PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+6340439,59a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+4076389,59a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7864823,59a PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8245014,59a PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+7952981,5thLN;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+8717219,5thLN;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+3158543,63a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7719547,63a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7845346,63a PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8245513,63a PN right,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+6791927,67b ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3790004,67b ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+16259595,67b PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8246081,67b PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+7542938,74a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3885215,74a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7843730,74a PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8140109,74a PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3774568,82a ORN left,acetylcholine,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3980315,82a ORN right,acetylcholine,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7851153,82a PN left,acetylcholine,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8245146,82a PN right,acetylcholine,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3547397,83a ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+2571761,83a ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+7865767,83a PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+8243455,83a PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3410506,85c ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3893195,85c ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+4354933,85c PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+14604028,85c PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3511996,94a & 94b ORN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+3958234,94a & 94b ORN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+8399890,94a & 94b PN left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+4651929,94a & 94b PN right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+4113533,A01c1_a1l,acetylcholine,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019, Mark et al. 2019",False
+4936149,A01c1_a1r,acetylcholine,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019, Burgos et al 2018",False
+3995976,A01d3_a1l,acetylcholine,,0,"Zarin, Mark et al. 2019, Mark et al. 2019, Burgos et al 2018",False
+17872154,A01d3_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019, Burgos et al 2018",False
+9544992,A01x3_a1l,acetylcholine,,0,"Zarin, Mark et al. 2019, Mark et al. 2019, Fushiki et al. 2016",False
+6811349,A01x3_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019, Fushiki et al. 2016",False
+13004884,A02a- looper-1_a1l,glutamate,,0,Mark et al. 2019,False
+6578062,A02b_a1l ,glutamate,,0,"Zarin, Mark et al. 2019, Mark et al. 2019",False
+15233041,A02b_a1r ,glutamate,,0,"Zarin, Mark et al. 2019",False
+3504632,A02c?_a1l ,glutamate,,0,Mark et al. 2019,False
+14046279,A02d_a1l ,glutamate,,0,"Mark et al. 2019, Fushiki et al. 2016",False
+14046294,A02d_a1r,glutamate,,0,Fushiki et al. 2016,False
+7992966,A02e_a1l,glutamate,,0,"Zarin, Mark et al. 2019, Mark et al. 2019, Burgos et al 2018",False
+14858626,A02e_a1r,glutamate,,0,"Zarin, Mark et al. 2019, Burgos et al 2018",False
+4071032,A02f_a1l ,glutamate,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019, Mark et al. 2019",False
+12953345,A02f_a1r,glutamate,,0,"Zarin, Mark et al. 2019, Zwart et al. 2016",False
+14866842,A02g_a1l,glutamate,,0,"Zarin, Mark et al. 2019, Mark et al. 2019, Burgos et al 2018",False
+18145093,A02g_a1r,glutamate,,0,"Burgos et al 2018, Zarin, Mark et al. 2019",False
+12820178,A02h_a1l,glutamate,,0,"Zarin, Mark et al. 2019, Mark et al. 2019",False
+14866379,A02h_a1r,glutamate,,0,"Zarin, Mark et al. 2019",False
+2798040,A02i_a1l,glutamate,,0,"Zarin, Mark et al. 2019, Mark et al. 2019",False
+5057361,A02i_a1r,glutamate,,0,"Zarin, Mark et al. 2019",False
+18769231,A02j_a1l,glutamate,,0,Mark et al. 2019,False
+4715415,A02k Pseudolooper-1_a1l ,glutamate,,0,Mark et al. 2019,False
+4778439,A02m_a1l Pseudolooper-3,glutamate,,0,"Zarin, Mark et al. 2019, Mark et al. 2019, Ohyama, Schneider-Mizell et al. 2015, Gerhard et al. 2017",False
+3546334,A02m_a1r Pseudolooper-3,glutamate,,0,"Zarin, Mark et al. 2019, Ohyama, Schneider-Mizell et al. 2015, Gerhard et al. 2017",False
+3546835,A02n_a1l Pseudolooper-4,glutamate,,0,"Zarin, Mark et al. 2019, Mark et al. 2019, Ohyama, Schneider-Mizell et al. 2015, Gerhard et al. 2017",False
+2637812,A02n_a1r Pseudolooper-4,glutamate,,0,"Zarin, Mark et al. 2019, Ohyama, Schneider-Mizell et al. 2015, Gerhard et al. 2017",False
+16531827,A03 (upstream of A08m)_a1l,acetylcholine,,0,Mark et al. 2019,False
+16272893,A03 ipsilateral local_a1l,acetylcholine,,0,Mark et al. 2019,False
+12014775,A03_preA08m_a1l,acetylcholine,,0,Mark et al. 2019,False
+4728865,A03a1_a1l (pre dMNs) ,acetylcholine,,0,"Zarin, Mark et al. 2019",False
+4541716,A03a1_a1r (pre dMNs) ,acetylcholine,,0,"Zarin, Mark et al. 2019",False
+12704772,A03a3_a1l (pre dMNs) ,acetylcholine,,0,"Zarin, Mark et al. 2019",False
+12683525,A03a3_a1r (pre dMNs),acetylcholine,,0,"Zarin, Mark et al. 2019",False
+8688631,A03a4_a1l,acetylcholine,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019, Mark et al. 2019",False
+4543281,A03a4_a1r,acetylcholine,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019",False
+5904833,A03a5_a1l,acetylcholine,,0,"Zarin, Mark et al. 2019, Takagi et al. 2017",False
+5297998,A03a5_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019, Takagi et al. 2017",False
+10089193,A03a6_a1l ,acetylcholine,,0,"Zarin, Mark et al. 2019, Fushiki et al. 2016",False
+16257962,A03a6_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019, Fushiki et al. 2016",False
+10273060,A03d?_a2l,acetylcholine,,0,Mark et al. 2019,False
+6570401,a03d/e_a1l,acetylcholine,,0,"Zarin, Mark et al. 2019, Mark et al. 2019",False
+8263821,a03d/e_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019",False
+5309932,A03g_a1l,acetylcholine,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019, Burgos et al 2018",False
+10855206,A03g_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019, Zwart et al. 2016, Burgos et al 2018",False
+4302562,A03o_a1l,acetylcholine,,0,"Zarin, Mark et al. 2019, Mark et al. 2019, Ohyama, Schneider-Mizell et al. 2015",False
+3180525,A03o_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019, Ohyama, Schneider-Mizell et al. 2015",False
+4039711,A03xyz_a2l,acetylcholine,,0,Mark et al. 2019,False
+18509063,A06 (pre B5 01)_a1l,gaba,,0,Mark et al. 2019,False
+10858401,A06a_a1l,gaba,,0,"Zarin, Mark et al. 2019, Mark et al. 2019",False
+4034528,A06a_a1r,gaba,,0,"Zarin, Mark et al. 2019",False
+12809976,A06c_a1l,gaba,,0,"Zarin, Mark et al. 2019, Mark et al. 2019",False
+7280270,A06c_a1r,gaba,,0,"Zarin, Mark et al. 2019",False
+10474936,A06e_a1l (Saaghi-3),gaba,,0,"Mark et al. 2019, Heckscher et al. 2015",False
+11958584,A06e_a1r (Saaghi-3),gaba,,0,Heckscher et al. 2015,False
+4386719,A06f_a1l (Saaghi-2),gaba,,0,"Zarin, Mark et al. 2019, Mark et al. 2019",False
+12036009,A06f_a1r (Saaghi-2),gaba,,0,"Zarin, Mark et al. 2019",False
+12039793,A06g2_a1l (Saaghi-5),gaba,,0,Mark et al. 2019,False
+18458734,A06k_a1l,gaba,,0,"Winding, Pedigo et al. 2023, Mark et al. 2019",True
+18418512,A06l_a1l (Saaghi-1),gaba,,0,"Zarin, Mark et al. 2019, Mark et al. 2019, Fushiki et al. 2016, Heckscher et al. 2015",False
+17435371,A06l_a1r (Saaghi-1),gaba,,0,"Zarin, Mark et al. 2019, Fushiki et al. 2016, Heckscher et al. 2015",False
+8235049,A06m_a1l,gaba,,0,Mark et al. 2019,False
+4542822,A06x1_a1l,gaba,,0,"Zarin, Mark et al. 2019, Mark et al. 2019",False
+4478328,A06x1_a1r,gaba,,0,"Zarin, Mark et al. 2019",False
+7876385,A08e1_a1l ,acetylcholine,,0,"Zarin, Mark et al. 2019, Mark et al. 2019, Heckscher et al. 2015",False
+8198957,A08e1_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019, Heckscher et al. 2015",False
+3041612,A09a a1l Basin-2,acetylcholine,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016, Gerhard et al. 2017, Burgos et al 2018",False
+3074106,A09a a1r Basin-2,acetylcholine,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016, Gerhard et al. 2017",False
+3034133,A09b a1l Basin-1,acetylcholine,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016, Gerhard et al. 2017",False
+3282869,A09b a1r Basin-1,acetylcholine,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016, Gerhard et al. 2017",False
+3040481,A09c a1l Basin-4,acetylcholine,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016, Gerhard et al. 2017, Burgos et al 2018",False
+4049878,A09c a1r Basin-4,acetylcholine,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016, Gerhard et al. 2017, Burgos et al 2018",False
+3091943,A09g a1r Basin-3,acetylcholine,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016, Burgos et al 2018",False
+12468812,A09l_a1l (Down-and-back-1),acetylcholine,,0,"Zarin, Mark et al. 2019, Gerhard et al. 2017, Burgos et al 2018",False
+4102844,A09l_a1r (Down-and-back-1),acetylcholine,,0,"Zarin, Mark et al. 2019, Gerhard et al. 2017, Burgos et al 2018",False
+12820277,A14a_a1l,gaba,,0,"Zarin, Mark et al. 2019, Zwart et al. 2016, Mark et al. 2019",False
+5298032,A14a_a1r,gaba,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019",False
+10642320,A18a_a1l ,acetylcholine,,0,"Zarin, Mark et al. 2019",False
+4991402,A18a_a1r ,acetylcholine,,0,"Zarin, Mark et al. 2019",False
+4542433,A18b_a1l,acetylcholine,,0,"Carreira-Rosario, Arzan Zarin, Clark et al. 2018, Zarin, Mark et al. 2019",False
+4727546,A18b_a1r,acetylcholine,,0,"Carreira-Rosario, Arzan Zarin, Clark et al. 2018, Zarin, Mark et al. 2019",False
+4730042,A18b3_a1l,acetylcholine,,0,"Zarin, Mark et al. 2019",False
+16515841,A18b3_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019",False
+5078760,A18j_a1l,acetylcholine,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019",False
+16690920,A18j_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019, Zwart et al. 2016",False
+6330796,A19b a1l,gaba,,0,Mark et al. 2019,False
+4081479,A19c_a1l,gaba,,0,"Ohyama, Schneider-Mizell et al. 2015",False
+5336476,A19c_a1r,gaba,,0,"Ohyama, Schneider-Mizell et al. 2015",False
+5358138,A19l_a1l,gaba,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019",False
+4978454,A19l_a1r,gaba,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019",False
+10054666,A19x a1l,gaba,,0,Mark et al. 2019,False
+4538738,A23a_a1l,gaba,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019",False
+4729046,A23a_a1r,gaba,,0,"Zwart et al. 2016, Zarin, Mark et al. 2019",False
+13258642,A26f_a1l,gaba,,0,"Zarin, Mark et al. 2019, Zwart et al. 2016",False
+17071666,A26f_a1r,gaba,,0,"Zarin, Mark et al. 2019, Zwart et al. 2016",False
+10223572,A27h_a1l,acetylcholine,,0,"Zarin, Mark et al. 2019, Carreira-Rosario, Arzan Zarin, Clark et al. 2018, Fushiki et al. 2016",False
+10398171,A27h_a1r,acetylcholine,,0,"Zarin, Mark et al. 2019, Fushiki et al. 2016",False
+17904627,A27j_a1l,gaba,,0,"Burgos et al 2018, Zarin, Mark et al. 2019",False
+10015769,A27j_a1r,gaba,,0,"Zarin, Mark et al. 2019, Burgos et al 2018",False
+15504369,A27j2_a1l_GABA,gaba,,0,Fushiki et al. 2016,False
+15504376,A27j2_a1r_GABA,gaba,,0,Fushiki et al. 2016,False
+4213417,A27k_a1l,acetylcholine,,0,"Carreira-Rosario, Arzan Zarin, Clark et al. 2018, Fushiki et al. 2016, Burgos et al 2018",False
+10004243,A27k_a1r,acetylcholine,,0,"Carreira-Rosario, Arzan Zarin, Clark et al. 2018, Fushiki et al. 2016, Burgos et al 2018",False
+10219170,A27l_a1l,gaba,,0,"Carreira-Rosario, Arzan Zarin, Clark et al. 2018, Zarin, Mark et al. 2019",False
+10499711,A27l_a1r,gaba,,0,"Carreira-Rosario, Arzan Zarin, Clark et al. 2018, Zarin, Mark et al. 2019",False
+12705004,A31b_a1l ,gaba,,0,"Zarin, Mark et al. 2019",False
+8899200,A31b_a1r ,gaba,,0,"Zarin, Mark et al. 2019",False
+12809152,A31d_a1l,gaba,,0,"Zarin, Mark et al. 2019, Fushiki et al. 2016",False
+12873722,A31d_a1r,gaba,,0,"Zarin, Mark et al. 2019, Fushiki et al. 2016",False
+13095126,A31f_a1l?,gaba,,0,Fushiki et al. 2016,False
+10492059,A31f_a1r?,gaba,,0,Fushiki et al. 2016,False
+15571023,A31k_a1l,gaba,,0,"Zarin, Mark et al. 2019",False
+12944478,A31k_a1r,gaba,,0,"Zarin, Mark et al. 2019",False
+2284021,AN-L-Sens-B1-ACa-01,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+13744425,AN-L-Sens-B1-ACa-02,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15770032,AN-L-Sens-B1-ACa-03,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1367171,AN-L-Sens-B1-ACa-04,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1398253,AN-L-Sens-B1-ACa-05,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1392771,AN-L-Sens-B1-ACa-06,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1377586,AN-L-Sens-B1-ACa-07,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15769419,AN-L-Sens-B1-ACa-08,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1405493,AN-L-Sens-B1-ACa-09,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+40152,AN-L-Sens-B1-ACa-10,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1395971,AN-L-Sens-B1-ACa-11,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1400725,AN-L-Sens-B1-ACa-12,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+9838294,AN-L-Sens-B1-ACa-13,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1406463,AN-L-Sens-B1-ACa-14,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1391179,AN-L-Sens-B1-ACa-15,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1414206,AN-L-Sens-B1-AVa-16,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1375101,AN-L-Sens-B1-AVa-17,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1432836,AN-L-Sens-B1-AVa-18,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15769680,AN-L-Sens-B1-AVa-19,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1429969,AN-L-Sens-B1-AVa-20,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1435466,AN-L-Sens-B1-AVa-21,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1428271,AN-L-Sens-B1-AVa-22,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15984797,AN-L-Sens-B1-AVa-23,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15770904,AN-L-Sens-B1-AVa-24,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15770945,AN-L-Sens-B1-AVa-25,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1415168,AN-L-Sens-B1-AVa-26,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1431256,AN-L-Sens-B1-AVa-27,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15982306,AN-L-Sens-B1-AVa-28,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+9820270,AN-L-Sens-B1-AVa-29,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020",True
+7424178,AN-L-Sens-B1-AVa-30,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1419315,AN-L-Sens-B1-AVa-31,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1427012,AN-L-Sens-B1-AVa-32,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+17380936,AN-L-Sens-B1-AVa-33,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15983225,AN-L-Sens-B1-AVa-34,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15984231,AN-L-Sens-B1-AVa-35,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15994926,AN-L-Sens-B1-AVa-36,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020",True
+15995327,AN-L-Sens-B1-AVa-37,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020",True
+15766999,AN-L-Sens-B1-AVa-38,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15983156,AN-L-Sens-B1-AVa-39,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1351125,AN-L-Sens-B1-AVa-40,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15997666,AN-L-Sens-B2-ACp-01,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1011675,AN-L-Sens-B2-ACp-02,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+7439909,AN-L-Sens-B2-ACp-03,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998782,AN-L-Sens-B2-ACp-04,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998469,AN-L-Sens-B2-ACp-05,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15997983,AN-L-Sens-B2-ACp-06,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15590761,AN-L-Sens-B2-ACp-07,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998218,AN-L-Sens-B2-ACp-08,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998768,AN-L-Sens-B2-ACp-09,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998307,AN-L-Sens-B2-ACp-10,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15996518,AN-L-Sens-B2-ACp-11,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998817,AN-L-Sens-B2-ACp-12,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998100,AN-L-Sens-B2-ACp-13,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15997645,AN-L-Sens-B2-ACp-14,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998261,AN-L-Sens-B2-ACp-15,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15997807,AN-L-Sens-B2-ACp-16,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1715990,AN-L-Sens-B2-ACp-17,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15997692,AN-L-Sens-B2-ACp-18,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1706716,AN-L-Sens-B2-ACp-19,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15995929,AN-L-Sens-B2-ACp-20,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+11671564,AN-L-Sens-B2-ACp-21,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020",True
+15995404,AN-L-Sens-B2-ACp-22,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15997929,AN-L-Sens-B2-ACp-23,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+1709802,AN-L-Sens-B2-AVa-24 (PPS mechano),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998753,AN-L-Sens-B2-AVa-25 (PPS mechano),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+1347886,AN-L-Sens-B2-AVp-01,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998899,AN-L-Sens-B2-AVp-02,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15996160,AN-L-Sens-B2-AVp-03,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998913,AN-L-Sens-B2-VM-04,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15998319,AN-L-Sens-B2-VM-05,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",False
+15996271,AN-L-Sens-B2-VM-06,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+17608754,AN-L-Sens-B2-VM-07,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020",True
+15995861,AN-L-Sens-B2-VM-08,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3608397,AN-L-Sens-B3-ACal-01 (temp sensing left neuron alone),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3639968,AN-L-Sens-B3-ACal-02 (temp sensing left neuron together 2),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3609202,AN-L-Sens-B3-ACal-03 (temp sensing left neuron together 1),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+5093516,AN-L-Sens-B3-ACal-04 (Non-ORN 2),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+2610744,AN-L-Sens-B3-ACal-05 (Non-ORN 1),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+5116147,AN-L-Sens-B3-ACal-06 (degraded alone temperature partner neuron),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3586984,AN-L-Sens-B3-ACal-07 (upstream of Multig. Olfactory PN 3) ,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3652587,AN-L-Sens-B3-ACp-08,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+5186461,AN-L-Sens-B3-ACp-09 (gustatory pheromone neuron),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+5088293,AN-L-Sens-B3-ACpl-10,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+5057916,AN-L-Sens-B3-VM-11,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+5120097,AN-L-Sens-B3-VM-12,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+5120990,AN-L-Sens-B3-VM-13,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+5095269,AN-L-Sens-B3-VM-14,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+5116861,AN-L-Sens-B3-VM-15,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+2456826,AN-R-Sens-B1-ACa-01,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+2340336,AN-R-Sens-B1-ACa-02,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+3556191,AN-R-Sens-B1-ACa-03,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15559195,AN-R-Sens-B1-ACa-04,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15563553,AN-R-Sens-B1-ACa-05,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15574199,AN-R-Sens-B1-ACa-06,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15562137,AN-R-Sens-B1-ACa-07,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15574231,AN-R-Sens-B1-ACa-08,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15573396,AN-R-Sens-B1-ACa-09,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15548694,AN-R-Sens-B1-ACa-10,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15586536,AN-R-Sens-B1-ACa-11,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15573381,AN-R-Sens-B1-ACa-12,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15561413,AN-R-Sens-B1-ACa-13,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15573450,AN-R-Sens-B1-ACa-14,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15548107,AN-R-Sens-B1-ACa-17,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15574328,AN-R-Sens-B1-AVa-15,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+6883831,AN-R-Sens-B1-AVa-16,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+9748269,AN-R-Sens-B1-AVa-18,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+9716858,AN-R-Sens-B1-AVa-19,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+16442344,AN-R-Sens-B1-AVa-20,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15543068,AN-R-Sens-B1-AVa-21,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15564807,AN-R-Sens-B1-AVa-22,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15564782,AN-R-Sens-B1-AVa-23,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15564706,AN-R-Sens-B1-AVa-24,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15572414,AN-R-Sens-B1-AVa-25,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15575327,AN-R-Sens-B1-AVa-26,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15564911,AN-R-Sens-B1-AVa-27,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15569561,AN-R-Sens-B1-AVa-28,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020",True
+15564661,AN-R-Sens-B1-AVa-29,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15546924,AN-R-Sens-B1-AVa-30,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15543394,AN-R-Sens-B1-AVa-31,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+17951153,AN-R-Sens-B1-AVa-32,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020",True
+15547732,AN-R-Sens-B1-AVa-33,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15574941,AN-R-Sens-B1-AVa-34,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15575232,AN-R-Sens-B1-AVa-35,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15575052,AN-R-Sens-B1-AVa-36,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15564882,AN-R-Sens-B1-AVa-37,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15574508,AN-R-Sens-B1-AVa-38,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15587166,AN-R-Sens-B1-AVa-39,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15576194,AN-R-Sens-B1-AVa-40,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15567466,AN-R-Sens-B1-AVa-41,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15542354,AN-R-Sens-B1-AVa-42,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15748726,AN-R-Sens-B1-AVa-43,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+945309,AN-R-Sens-B1-AVa-44,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+18231999,AN-R-Sens-B1-AVa-45,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020",True
+15542199,AN-R-Sens-B2-?-00,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018",False
+15508735,AN-R-Sens-B2-ACp-01,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15541944,AN-R-Sens-B2-ACp-02,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15531033,AN-R-Sens-B2-ACp-03,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15531916,AN-R-Sens-B2-ACp-04,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+16341507,AN-R-Sens-B2-ACp-05,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15434200,AN-R-Sens-B2-ACp-06,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+16341966,AN-R-Sens-B2-ACp-07,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15409328,AN-R-Sens-B2-ACp-08,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15451084,AN-R-Sens-B2-ACp-09,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15458316,AN-R-Sens-B2-ACp-10,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15592696,AN-R-Sens-B2-ACp-11,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3795498,AN-R-Sens-B2-ACp-12,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15573283,AN-R-Sens-B2-ACp-13,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15525858,AN-R-Sens-B2-ACp-14,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15530882,AN-R-Sens-B2-ACp-15,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15573331,AN-R-Sens-B2-ACp-16,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15398807,AN-R-Sens-B2-ACp-17,acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020",True
+15506094,AN-R-Sens-B2-ACp-18,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15541976,AN-R-Sens-B2-ACp-19,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+15507888,AN-R-Sens-B2-ACp-20,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15522777,AN-R-Sens-B2-ACp-21,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15461769,AN-R-Sens-B2-ACp-22,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+18620885,AN-R-Sens-B2-ACp-23,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15532105,AN-R-Sens-B2-AVa-24 (PPS mechano),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+3192952,AN-R-Sens-B2-AVa-25 (PPS mechano),acetylcholine,,0,"Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Schlegel et al. 2016",True
+7160160,AN-R-Sens-B2-AVp-01,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15533421,AN-R-Sens-B2-AVp-02,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15605657,AN-R-Sens-B2-AVp-03,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15505837,AN-R-Sens-B2-AVp-06,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15508475,AN-R-Sens-B2-VM-04,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15594038,AN-R-Sens-B2-VM-05,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+16362243,AN-R-Sens-B2-VM-07,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+15445198,AN-R-Sens-B2-VM-08,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3650600,AN-R-Sens-B3-ACal-01 (temp sensing right neuron alone),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+18630153,AN-R-Sens-B3-ACal-02 (temp sensing right neuron together 2),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3487306,AN-R-Sens-B3-ACal-03 (temp sensing right neuron together 1),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+4023881,AN-R-Sens-B3-ACal-04 (Non-ORN 2),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3985829,AN-R-Sens-B3-ACal-05 (Non-ORN 1),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+4017089,AN-R-Sens-B3-ACal-06 (Degraded? Temp?),acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Miroschnikow et al. 2018",True
+3966683,AN-R-Sens-B3-ACal-07 (upstream of Multig. Olfactory PN 3) right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+3822523,AN-R-Sens-B3-ACp-08,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Miroschnikow et al. 2018",True
+9853425,AN-R-Sens-B3-ACp-09 (gustatory pheromone neuron),acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+4097554,AN-R-Sens-B3-ACpl-10,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+16115501,AN-R-Sens-B3-VM-11,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+4096703,AN-R-Sens-B3-VM-12,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Hueckesfeld et al. 2020",True
+4044654,AN-R-Sens-B3-VM-13,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Miroschnikow et al. 2018",True
+4030526,AN-R-Sens-B3-VM-14,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Miroschnikow et al. 2018",True
+4059758,AN-R-Sens-B3-VM-15,acetylcholine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Miroschnikow et al. 2018",True
+6591182,bilateral L,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020, Winding, Pedigo et al. 2023",True
+6597872,bilateral R,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020, Winding, Pedigo et al. 2023, Imambocus et al",True
+17176767,bilateral-3 L,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020, Winding, Pedigo et al. 2023",True
+17176781,bilateral-3 R,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020, Winding, Pedigo et al. 2023",True
+15612283,BK: DALcl12 v d 19_left,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+15736398,BK: DALcl12 v d 19_right,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+15524629,BK1;DALcl12 v d 20_left,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+8912726,BK1;DALcl12 v d 20_right,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+7026287,BN ; DALcm12 L m ant lat 3_left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+7980369,BN ; DALcm12 L m ant lat 3_right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+7941652,broad D1 left,gaba,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8198416,broad D1 right,gaba,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+7941642,broad D2 left,gaba,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8198513,broad D2 right,gaba,,0,"Barnes et al. 2022, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+7939979,broad T1 left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8198317,broad T1 right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8311264,broad T2 left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8198238,broad T2 right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+7939890,broad T3 left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+6557581,broad T3 right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+13764822,BSD; BAmd2 ven desc lat 5_right,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+8357933,BT; BAmd2 ven desc lat 5_left,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+17414715,ChalOLP;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+8247641,ChalOLP;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7394271,choosy 1 left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8231264,choosy 1 right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8273369,choosy 2 left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+4247099,choosy 2 right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+13849557,CSD left,serotonin,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+6143930,CSD right,serotonin,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+9238937,DA_left,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+9103732,DA_right,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+13671419,dbd_a1l,acetylcholine,,0,Heckscher et al. 2015,False
+6195521,dbd_a1r,acetylcholine,,0,Heckscher et al. 2015,False
+12960217,ddaD_a1l (class I),acetylcholine,,0,Heckscher et al. 2015,False
+6280151,ddaD_a1r (class I),acetylcholine,,0,Heckscher et al. 2015,False
+5681132,DE: CPe 1_left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+7574701,DE: CPe 1_right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+14260575,DPMpl lat 4 loSMpl_left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+16987409,DPMpl lat 4 loSMpl_right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+6207232,Drunken-1 a1l,gaba,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Jovanic, Schneider-Mizell et al. 2016",False
+4096366,Drunken-1 a1r,gaba,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Jovanic, Schneider-Mizell et al. 2016",False
+8398900,FLON;left,glutamate,,0,"Winding, Pedigo et al. 2023",True
+1869592,FLON;right,glutamate,,0,"Winding, Pedigo et al. 2023",True
+8700125,GlulOLP;left,glutamate,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7897051,GlulOLP;right,glutamate,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7195651,Griddle-1 a1l,gaba,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Mark et al. 2019, Jovanic, Schneider-Mizell et al. 2016",False
+4824878,Griddle-1 a1r,gaba,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Jovanic, Schneider-Mizell et al. 2016",False
+10804041,Griddle-2 a1l,gaba,,0,"Barnes et al. 2022, Mark et al. 2019, Valdes-Aleman et al. 2021, Jovanic, Schneider-Mizell et al. 2016",False
+7683401,Griddle-2 a1r,gaba,,0,"Barnes et al. 2022, Valdes-Aleman et al. 2021, Jovanic, Schneider-Mizell et al. 2016",False
+9527333,Headphone_left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Winding, Pedigo et al. 2023",True
+13210358,Headphone_right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Winding, Pedigo et al. 2023",True
+29,KC #0,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8318678,KC no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+11691640,KC no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+14255342,KC no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15691114,KC no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15722306,KC no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16627950,KC no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3819157,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3819171,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4134539,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4411505,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4412036,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4518546,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+6702830,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8177991,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8248706,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8262503,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8263140,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8263285,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8393981,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8513389,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8864096,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8865199,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9983191,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+11785627,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+12217572,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+14319960,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+14460113,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+14519048,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+14522124,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+14898295,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15721919,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15734988,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15861524,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16015738,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16017113,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16210988,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16435965,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16438190,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16440649,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16440704,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16444327,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16627773,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16627861,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16629757,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16629931,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16630024,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16630385,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16631222,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16631248,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+17147410,KC no pair,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15741782,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15939179,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15995074,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16053650,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16054240,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16443548,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16443747,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+17454963,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+17476873,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+17476916,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+17476920,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+17476934,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+17476964,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+17476975,KC very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+10450307,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15691122,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15734666,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15741951,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15788419,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15828093,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15939130,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16026042,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16053670,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16435406,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16443532,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16443536,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16443544,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16448926,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16448934,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16448954,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16448967,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16448983,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16464614,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16628000,KC young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15691118,KC young no claw,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+10455234,KC young no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15764960,KC young no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+15788431,KC young no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16220042,KC young no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16448930,KC young no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16448971,KC young no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+16448979,KC young no claws,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+677717,KC1,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4227304,KC10,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+11813287,KC100,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16058860,KC100,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16145456,KC101 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+7215582,KC103 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8247315,KC104 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+4227544,KC11,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4230061,KC12,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+11725127,KC12,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4230739,KC13,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+14898816,KC13,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4241192,KC14,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16039470,KC14,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4414426,KC15,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4415241,KC16,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+12726582,KC16,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4444354,KC17,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+11691603,KC17,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4919895,KC18 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+4982172,KC19,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3347708,KC2,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4412315,KC2/24,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5019924,KC20,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5051342,KC21,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8262302,KC21,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5835799,KC22,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16630941,KC22,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5835815,KC23,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5836035,KC24,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5836163,KC25,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16630264,KC25,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5836181,KC26,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5836197,KC27,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5836206,KC28,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5836387,KC29,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3347834,KC3,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16625432,KC30,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7196392,KC31,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+14547259,KC32,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+7690945,KC33,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7786053,KC34,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16629788,KC34,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7828725,KC35,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7829784,KC36,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7838405,KC37,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7840203,KC38,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7868195,KC39,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3497901,KC4,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7891312,KC40,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8066411,KC41 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8066542,KC42,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+11725803,KC42,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8259179,KC43 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8259192,KC44 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8259199,KC45 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8260011,KC46 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8260935,KC47 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8274902,KC48,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8413663,KC49,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16627838,KC49?,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3522293,KC5,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8419602,KC50,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8427677,KC51,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8504660,KC52,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8509987,KC53,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+6704232,KC54,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8559607,KC54,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8723397,KC55 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8761400,KC56 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8764750,KC57 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8765865,KC58 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8766921,KC59 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+3565102,KC6 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8773165,KC60 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8773716,KC61 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8773879,KC62 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8792120,KC63 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8835968,KC64,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5937084,KC65;_42a left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8850802,KC65;_42a right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8891315,KC66,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8924186,KC67,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16939375,KC67,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8957325,KC68 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+8978117,KC69 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+3587612,KC7,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8997281,KC70,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9012340,KC71 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+4117305,KC72,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16720240,KC72,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16850888,KC73,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9511772,KC74 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+9517477,KC75 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+9525492,KC76,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9531722,KC77,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9556700,KC78,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16631114,KC78?,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9574259,KC79 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+3605630,KC8 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+9578602,KC80 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+9606354,KC81 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+9609048,KC82,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15722867,KC82,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9707941,KC83,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9730873,KC84,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9741463,KC85 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+9766793,KC86,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9769559,KC87 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+9770016,KC88 very young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+9782026,KC89 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+3679411,KC9 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+9796812,KC90,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16977881,KC90,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9809626,KC91,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9813188,KC92,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9847388,KC93,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9889095,KC94,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9897223,KC95,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+10056280,KC96,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+10169396,KC97,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+10246566,KC98 young,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",False
+10259967,KC99,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5030808,keystone left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+10831005,keystone right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+17068730,Ladder (olfactory) ant.,octopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+3813487,Ladder (olfactory) post.,octopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016, Eichler, Li, Litwin-Kumar et al. 2017",True
+7764785,lch5-1 a1l,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+7732444,lch5-1 a1r,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+159280,lch5-2/4 a1l,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+162293,lch5-2/4 a1l,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+6276557,lch5-2/4 a1r,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+7577773,lch5-2/4 a1r,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+8031834,lch5-3 a1l,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+7686464,lch5-3 a1r,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+7763691,lch5-5 a1l,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+7694722,lch5-5 a1r,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+16486385,LH bilateral axon 4_left; BLVa12 b 4,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+11178891,LH bilateral axon 4_right; BLVa12 b 4,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+8262372,LON KC left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8068173,LON KC right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+10202724,LP: BAmas d 3_left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+5480553,LP: BAmas d 3_right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+17147698,MBE11a left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017",True
+8094859,MBE11a right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017",True
+16782830,MBE11b left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+9469519,MBE11b right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15571194,MBE12 left,gaba,,0,"Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3234817,MBE12 right,gaba,,0,"Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8338584,MBE13a left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4195012,MBE13a right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8798010,MBE13b left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4230749,MBE13b right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4401350,MBE15a left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4598363,MBE15a right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5395823,MBE15b left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+11524047,MBE15b right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8922644,MBE16 left,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017",True
+8297018,MBE16 right,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017",True
+16223537,MBE18 left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017",True
+8980589,MBE18 right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+12871993,MBE1b left,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4884579,MBE1b right,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7057894,MBE1c left,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+6611894,MBE1c right,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4414163,MBE1d left,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4414184,MBE1d right,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+17016974,MBE20 left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4022539,MBE20 right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+11525714,MBE22 left,octopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+12805363,MBE22 right,octopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15421363,MBE2a left,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3299214,MBE2a right,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7901791,MBE4a left,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+2506050,MBE4a right,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4381377,MBE4f left,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+10673895,MBE4f right,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15592096,MBE4g left,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16240569,MBE4g right,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3886356,MBE4h left,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+5966099,MBE4h right,dopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7802210,MBE5a left,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16797672,MBE5a right,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16846805,MBE5b left,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017",True
+18028397,MBE5b right,glutamate,acetylcholine;gaba,0,"Eschbach, Fushiki et al. 2020b, Miroschnikow et al. 2018, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7055857,MBE6 left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4241237,MBE6 right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+8877158,MBE7a left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+10163418,MBE7a right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+17355757,MBE7b left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+15617305,MBE7b right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7983899,MBE9a left,octopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7616956,MBE9a right,octopamine,,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+14082322,MBE9b left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017",True
+7840791,MBE9b right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017",True
+10728333,MDNa_left; pair 1 left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Carreira-Rosario, Arzan Zarin, Clark et al. 2018",True
+18464581,MDNa_right; pair 2 right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Carreira-Rosario, Arzan Zarin, Clark et al. 2018",True
+10728328,MDNb_left; pair 2 left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Carreira-Rosario, Arzan Zarin, Clark et al. 2018",True
+13557064,MDNb_right; pair 1 right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Carreira-Rosario, Arzan Zarin, Clark et al. 2018",True
+9119558,mPN iACT VUM L,octopamine,,0,"Winding, Pedigo et al. 2023, Hueckesfeld et al. 2020, Berck, Khandelwal et al. 2016",True
+8864785,N_left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+4617479,N_right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+14522404,NB5-2 lineage 6 (HMD X?)_a1l,gaba,,0,"Winding, Pedigo et al. 2023, Mark et al. 2019",True
+8111135,nc1;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017, Larderet, Fritsch et al. 2017",True
+7555968,nc1;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Miroschnikow et al. 2018, Eichler, Li, Litwin-Kumar et al. 2017, Larderet, Fritsch et al. 2017",True
+8340950,nc2;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+8270683,nc2;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+6446394,PDM-DN_left,acetylcholine,,0,"Tastekin et al. 2018, Winding, Pedigo et al. 2023",True
+5462159,PDM-DN_right,acetylcholine,,0,"Tastekin et al. 2018, Winding, Pedigo et al. 2023",True
+5291791,picky 0 left,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+5291791,picky 0 left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8199671,picky 0 right,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8199671,picky 0 right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8102935,picky 1 left,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8102935,picky 1 left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+7600311,picky 1 right,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+7600311,picky 1 right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8877971,picky 2 left,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8877971,picky 2 left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+3806573,picky 2 right,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+3806573,picky 2 right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8274021,picky 3 left,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+8274021,picky 3 left,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+11051276,picky 3 right,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+11051276,picky 3 right,gaba,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+10555409,picky 4 left,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+5247102,picky 4 right,glutamate,,0,"Winding, Pedigo et al. 2023, Berck, Khandelwal et al. 2016",True
+9940382,pOLP;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+9567051,PVL09 left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+9539868,PVL09 right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7480731,Rh5PR-1;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+766246,Rh5PR-1;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2216187,Rh5PR-2;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+902877,Rh5PR-2;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7483922,Rh5PR-3;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7485368,Rh5PR-3;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2209091,Rh5PR-4;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2552701,Rh5PR-4;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7568455,Rh5PR-5;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7778722,Rh5PR-6;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2216445,Rh6PR-1;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+900032,Rh6PR-1;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+8447845,Rh6PR-10;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2200028,Rh6PR-2;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7555204,Rh6PR-2;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2206279,Rh6PR-3;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+902038,Rh6PR-3;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2215447,Rh6PR-4;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+1856512,Rh6PR-4;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+10241716,Rh6PR-5;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2544902,Rh6PR-5;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2216131,Rh6PR-6;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2532841,Rh6PR-6;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2215247,Rh6PR-7;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+7566199,Rh6PR-7;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+2215622,Rh6PR-8;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+946481,Rh6PR-8;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+37365,Rh6PR-9;left,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+16267292,Rh6PR-9;right,acetylcholine,,0,"Winding, Pedigo et al. 2023, Larderet, Fritsch et al. 2017",True
+9057998,S ; Convergence Sibling AB Left; DALcm12 L m ant lat 2_left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+14214039,S ; Convergence Sibling AB Right; DALcm12 m ant lat 2_right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+12040460,Saaghi-4_a1l (AAZ4  (A06g)),gaba,,0,Mark et al. 2019,False
+12042425,Saaghi-6_a1l (AAZ6  (A06b)),gaba,,0,Mark et al. 2019,False
+9251793,SJ: DALv23 L LAL dor pos 2_left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+4190567,SJ: DALv23 L LAL dor pos 2_right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+7982896,SP2-1;left,serotonin,,0,"Winding, Pedigo et al. 2023",True
+8177199,SP2-1;right,serotonin,,0,"Winding, Pedigo et al. 2023",True
+8118474,Thermo KC A_Left   -   Mushroom Body  Right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+4229950,Thermo KC A_Right - Mushroom Body  Left,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+7187384,Thermo KC B_left - mbi2 - unknown,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+3664102,Thermo KC B_right - mbi2 - unknown,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023, Eichler, Li, Litwin-Kumar et al. 2017",True
+16405545,Tomato Vine_right,acetylcholine,glutamate;gaba,0,"Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+14000746,U ; Convergence Sibling; DALcm12 m ant lat 12_left,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+16699958,U ; Convergence Sibling; DALcm12 m ant lat 12_right,gaba,acetylcholine;glutamate,0,"Eschbach, Fushiki et al. 2020, Eschbach, Fushiki et al. 2020b, Winding, Pedigo et al. 2023",True
+7801255,v'ch a1l,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+7628068,v'ch a1r,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+8419064,vbd_a1l_,acetylcholine,,0,Heckscher et al. 2015,False
+14493979,vbd_a1r,acetylcholine,,0,Heckscher et al. 2015,False
+7790597,vchA/B a1l,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+7796832,vchA/B a1l,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+7746883,vchA/B a1r,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False
+9771412,vchA/B a1r,acetylcholine,,0,"Barnes et al. 2022, Jovanic et al. 2019, Valdes-Aleman et al. 2021, Ohyama, Schneider-Mizell et al. 2015, Jovanic, Schneider-Mizell et al. 2016",False

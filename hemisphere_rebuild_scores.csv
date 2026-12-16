@@ -1,0 +1,31 @@
+direction,wiring,method,AUROC,found_all,found_strong
+right rebuilt from left,same side,copy,0.7576776777401925,0.5181102362204725,0.8976049982644915
+right rebuilt from left,same side,cell-type rule,0.8247451090044391,0.15616797900262466,0.24557445331482125
+right rebuilt from left,same side,smoothed copy,0.9164480125227799,0.45219347581552305,0.7664005553627212
+right rebuilt from left,same side,GNN,0.9564270565271465,0.3732283464566929,0.6011801457827143
+right rebuilt from left,same side,copy + GNN,0.9647756261666681,0.5181102362204725,0.8976049982644915
+right rebuilt from left,crossing (lost side sends),copy,0.6730350355748557,0.3581091237035924,0.5612244897959183
+right rebuilt from left,crossing (lost side sends),cell-type rule,0.7964261699517744,0.13723132421464002,0.20775510204081632
+right rebuilt from left,crossing (lost side sends),smoothed copy,0.857745363856259,0.2802495114985721,0.47346938775510206
+right rebuilt from left,crossing (lost side sends),GNN,0.9053351818442241,0.20915376521869833,0.30775510204081635
+right rebuilt from left,crossing (lost side sends),copy + GNN,0.9133089009079264,0.3581091237035924,0.5612244897959183
+right rebuilt from left,crossing (lost side receives),copy,0.6593889180888042,0.33144845585036975,0.5296752519596865
+right rebuilt from left,crossing (lost side receives),cell-type rule,0.7913102234755309,0.13273887197332174,0.19708846584546472
+right rebuilt from left,crossing (lost side receives),smoothed copy,0.8554171230676407,0.2632303900246484,0.43859649122807015
+right rebuilt from left,crossing (lost side receives),GNN,0.9021964174291314,0.20204436711613746,0.3042179917879806
+right rebuilt from left,crossing (lost side receives),copy + GNN,0.9089419728456857,0.33144845585036975,0.5296752519596865
+left rebuilt from right,same side,copy,0.7743037574149398,0.5548729068786893,0.9245766049625836
+left rebuilt from right,same side,cell-type rule,0.8217728829738394,0.16797173031361684,0.2640803465931469
+left rebuilt from right,same side,smoothed copy,0.9225759429090628,0.48978034774926715,0.7916502560063017
+left rebuilt from right,same side,GNN,0.956976223817576,0.40308396578725453,0.6246553761323356
+left rebuilt from right,same side,copy + GNN,0.9659713744551673,0.5548729068786893,0.9245766049625836
+left rebuilt from right,crossing (lost side sends),copy,0.6717409066659545,0.3597941133826301,0.543859649122807
+left rebuilt from right,crossing (lost side sends),cell-type rule,0.7946055081693387,0.1352037117587357,0.20044792833146696
+left rebuilt from right,crossing (lost side sends),smoothed copy,0.8524801960147804,0.27917935334203275,0.43896976483762595
+left rebuilt from right,crossing (lost side sends),GNN,0.9035559764068996,0.2250253733507322,0.3195222097797686
+left rebuilt from right,crossing (lost side sends),copy + GNN,0.9111236814581648,0.3597941133826301,0.543859649122807
+left rebuilt from right,crossing (lost side receives),copy,0.6648632953184787,0.34736209228919285,0.5375510204081633
+left rebuilt from right,crossing (lost side receives),cell-type rule,0.7987864130054374,0.13956110025552382,0.20938775510204083
+left rebuilt from right,crossing (lost side receives),smoothed copy,0.8516186119847938,0.2815271306177664,0.4506122448979592
+left rebuilt from right,crossing (lost side receives),GNN,0.9055955624814055,0.2289944385991282,0.31551020408163266
+left rebuilt from right,crossing (lost side receives),copy + GNN,0.9122919637790444,0.34736209228919285,0.5375510204081633
